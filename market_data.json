@@ -1,9 +1,9 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30 22:01",
+  "updated_at": "2026-12-01 07:01",
   "fng": 29,
   "fng_label": "fear",
-  "fng_prev": 25,
+  "fng_prev": 29,
   "kospi_index": 4915.68,
   "kospi_chg": 4.34,
   "nasdaq_index": 24479.21,
@@ -614,7 +614,7 @@
       "sector": "빅테크",
       "close": 295.16,
       "chg_pct": 7.35,
-      "vol_surge": 1.7,
+      "vol_surge": 1.8,
       "streak": 2,
       "hist5": [
         6.34,
@@ -623,7 +623,7 @@
         0.68,
         7.35
       ],
-      "momentum": 25.5
+      "momentum": 25.9
     },
     {
       "name": "Micron",
@@ -682,7 +682,7 @@
       "sector": "빅테크",
       "close": 44.65,
       "chg_pct": 4.42,
-      "vol_surge": 0.9,
+      "vol_surge": 1.0,
       "streak": 3,
       "hist5": [
         17.38,
@@ -691,7 +691,7 @@
         4.75,
         4.42
       ],
-      "momentum": 18.4
+      "momentum": 18.8
     },
     {
       "name": "Okta",
@@ -733,7 +733,7 @@
       "sector": "반도체",
       "close": 145.97,
       "chg_pct": 3.63,
-      "vol_surge": 1.1,
+      "vol_surge": 1.2,
       "streak": 3,
       "hist5": [
         14.96,
@@ -742,7 +742,7 @@
         4.96,
         3.63
       ],
-      "momentum": 17.7
+      "momentum": 18.1
     },
     {
       "name": "Fortinet",
@@ -831,22 +831,6 @@
       "momentum": -10.9
     },
     {
-      "name": "SanDisk",
-      "ticker": "SNDK",
-      "sector": "반도체",
-      "close": 89.83,
-      "chg_pct": -4.84,
-      "vol_surge": 1.0,
-      "streak": -4,
-      "hist5": [
-        -1.47,
-        -2.64,
-        -2.71,
-        -4.84
-      ],
-      "momentum": -13.7
-    },
-    {
       "name": "Qualcomm",
       "ticker": "QCOM",
       "sector": "반도체",
@@ -903,7 +887,7 @@
       "sector": "소비재/유통",
       "close": 34.11,
       "chg_pct": -3.78,
-      "vol_surge": 2.6,
+      "vol_surge": 2.7,
       "streak": -3,
       "hist5": [
         1.69,
@@ -912,7 +896,7 @@
         -0.51,
         -3.78
       ],
-      "momentum": -3.2
+      "momentum": -2.8
     },
     {
       "name": "Copart",
@@ -1032,6 +1016,21 @@
         -2.92
       ],
       "momentum": -3.4
+    },
+    {
+      "name": "SanDisk",
+      "ticker": "SNDK",
+      "sector": "반도체",
+      "close": 94.39,
+      "chg_pct": -2.71,
+      "vol_surge": 1.0,
+      "streak": -3,
+      "hist5": [
+        -1.47,
+        -2.64,
+        -2.71
+      ],
+      "momentum": -7.4
     }
   ],
   "kospi_sectors": [
@@ -3174,7 +3173,7 @@
   "nasdaq_sectors": [
     {
       "sector": "반도체",
-      "avg_chg": 2.08,
+      "avg_chg": 2.19,
       "stocks": [
         {
           "name": "Seagate",
@@ -3233,7 +3232,7 @@
           "sector": "반도체",
           "close": 145.97,
           "chg_pct": 3.63,
-          "vol_surge": 1.1,
+          "vol_surge": 1.2,
           "streak": 3,
           "hist5": [
             14.96,
@@ -3242,7 +3241,7 @@
             4.96,
             3.63
           ],
-          "momentum": 17.7
+          "momentum": 18.1
         },
         {
           "name": "TSMC",
@@ -3386,7 +3385,7 @@
           "sector": "반도체",
           "close": 350.87,
           "chg_pct": 1.41,
-          "vol_surge": 0.9,
+          "vol_surge": 1.0,
           "streak": 3,
           "hist5": [
             9.49,
@@ -3395,7 +3394,7 @@
             3.87,
             1.41
           ],
-          "momentum": 12.4
+          "momentum": 12.8
         },
         {
           "name": "NVIDIA",
@@ -3483,6 +3482,21 @@
           "momentum": -0.3
         },
         {
+          "name": "SanDisk",
+          "ticker": "SNDK",
+          "sector": "반도체",
+          "close": 94.39,
+          "chg_pct": -2.71,
+          "vol_surge": 1.0,
+          "streak": -3,
+          "hist5": [
+            -1.47,
+            -2.64,
+            -2.71
+          ],
+          "momentum": -7.4
+        },
+        {
           "name": "Qualcomm",
           "ticker": "QCOM",
           "sector": "반도체",
@@ -3498,22 +3512,6 @@
             -4.76
           ],
           "momentum": -5.9
-        },
-        {
-          "name": "SanDisk",
-          "ticker": "SNDK",
-          "sector": "반도체",
-          "close": 89.83,
-          "chg_pct": -4.84,
-          "vol_surge": 1.0,
-          "streak": -4,
-          "hist5": [
-            -1.47,
-            -2.64,
-            -2.71,
-            -4.84
-          ],
-          "momentum": -13.7
         }
       ]
     },
@@ -3527,7 +3525,7 @@
           "sector": "빅테크",
           "close": 295.16,
           "chg_pct": 7.35,
-          "vol_surge": 1.7,
+          "vol_surge": 1.8,
           "streak": 2,
           "hist5": [
             6.34,
@@ -3536,7 +3534,7 @@
             0.68,
             7.35
           ],
-          "momentum": 25.5
+          "momentum": 25.9
         },
         {
           "name": "HPE",
@@ -3544,7 +3542,7 @@
           "sector": "빅테크",
           "close": 44.65,
           "chg_pct": 4.42,
-          "vol_surge": 0.9,
+          "vol_surge": 1.0,
           "streak": 3,
           "hist5": [
             17.38,
@@ -3553,7 +3551,7 @@
             4.75,
             4.42
           ],
-          "momentum": 18.4
+          "momentum": 18.8
         },
         {
           "name": "Oracle",
@@ -3561,7 +3559,7 @@
           "sector": "빅테크",
           "close": 110.44,
           "chg_pct": 3.09,
-          "vol_surge": 1.0,
+          "vol_surge": 1.1,
           "streak": 2,
           "hist5": [
             12.34,
@@ -3570,7 +3568,7 @@
             3.13,
             3.09
           ],
-          "momentum": 14.2
+          "momentum": 14.6
         },
         {
           "name": "Amazon",
@@ -3805,7 +3803,7 @@
           "sector": "AI/소프트웨어",
           "close": 170.86,
           "chg_pct": 3.08,
-          "vol_surge": 1.1,
+          "vol_surge": 1.2,
           "streak": 2,
           "hist5": [
             7.4,
@@ -3814,7 +3812,7 @@
             4.74,
             3.08
           ],
-          "momentum": 14.6
+          "momentum": 15.0
         },
         {
           "name": "MongoDB",
@@ -3941,7 +3939,7 @@
           "sector": "AI/소프트웨어",
           "close": 87.99,
           "chg_pct": -1.62,
-          "vol_surge": 1.1,
+          "vol_surge": 1.2,
           "streak": -1,
           "hist5": [
             5.87,
@@ -3950,7 +3948,7 @@
             0.99,
             -1.62
           ],
-          "momentum": -0.8
+          "momentum": -0.4
         },
         {
           "name": "Palantir",
@@ -4082,7 +4080,7 @@
           "sector": "전기차/에너지",
           "close": 413.73,
           "chg_pct": 3.43,
-          "vol_surge": 1.2,
+          "vol_surge": 1.3,
           "streak": 2,
           "hist5": [
             11.46,
@@ -4091,7 +4089,7 @@
             5.22,
             3.43
           ],
-          "momentum": 15.7
+          "momentum": 16.1
         },
         {
           "name": "Enphase",
@@ -4224,7 +4222,7 @@
           "sector": "미디어/통신",
           "close": 169.1,
           "chg_pct": -0.64,
-          "vol_surge": 1.3,
+          "vol_surge": 1.6,
           "streak": -1,
           "hist5": [
             0.46,
@@ -4233,7 +4231,7 @@
             2.37,
             -0.64
           ],
-          "momentum": 1.9
+          "momentum": 3.1
         },
         {
           "name": "Fastenal",
@@ -4349,7 +4347,7 @@
           "sector": "바이오/헬스",
           "close": 175.06,
           "chg_pct": -1.1,
-          "vol_surge": 1.9,
+          "vol_surge": 2.0,
           "streak": -1,
           "hist5": [
             2.5,
@@ -4358,7 +4356,7 @@
             0.15,
             -1.1
           ],
-          "momentum": 3.4
+          "momentum": 3.8
         },
         {
           "name": "Biogen",
@@ -4381,7 +4379,7 @@
           "name": "IDEXX Labs",
           "ticker": "IDXX",
           "sector": "바이오/헬스",
-          "close": 709.23,
+          "close": 709.24,
           "chg_pct": -1.39,
           "vol_surge": 2.3,
           "streak": -1,
@@ -4542,7 +4540,7 @@
           "sector": "금융/핀테크",
           "close": 315.16,
           "chg_pct": -1.34,
-          "vol_surge": 2.1,
+          "vol_surge": 2.2,
           "streak": -1,
           "hist5": [
             0.13,
@@ -4551,7 +4549,7 @@
             0.86,
             -1.34
           ],
-          "momentum": 3.7
+          "momentum": 4.1
         },
         {
           "name": "Paychex",
@@ -4735,7 +4733,7 @@
           "sector": "소비재/유통",
           "close": 66.96,
           "chg_pct": -1.2,
-          "vol_surge": 1.0,
+          "vol_surge": 1.1,
           "streak": -2,
           "hist5": [
             -0.05,
@@ -4744,7 +4742,7 @@
             -0.06,
             -1.2
           ],
-          "momentum": -2.4
+          "momentum": -2.0
         },
         {
           "name": "Costco",
@@ -4786,7 +4784,7 @@
           "sector": "소비재/유통",
           "close": 94.6,
           "chg_pct": -1.74,
-          "vol_surge": 1.8,
+          "vol_surge": 1.9,
           "streak": -2,
           "hist5": [
             1.05,
@@ -4795,7 +4793,7 @@
             -0.42,
             -1.74
           ],
-          "momentum": -0.3
+          "momentum": 0.1
         },
         {
           "name": "Ross Stores",
@@ -4854,7 +4852,7 @@
           "sector": "소비재/유통",
           "close": 34.11,
           "chg_pct": -3.78,
-          "vol_surge": 2.6,
+          "vol_surge": 2.7,
           "streak": -3,
           "hist5": [
             1.69,
@@ -4863,7 +4861,7 @@
             -0.51,
             -3.78
           ],
-          "momentum": -3.2
+          "momentum": -2.8
         },
         {
           "name": "Lululemon",
