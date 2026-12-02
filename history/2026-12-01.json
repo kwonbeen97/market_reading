@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-02 03:48",
+  "updated_at": "2026-12-02 07:01",
   "fng": 35,
   "fng_label": "fear",
-  "fng_prev": 29,
+  "fng_prev": 35,
   "kospi_index": 5221.17,
   "kospi_chg": 6.21,
   "nasdaq_index": 24800.05,
@@ -866,6 +866,21 @@
       "momentum": -6.2
     },
     {
+      "name": "SanDisk",
+      "ticker": "SNDK",
+      "sector": "반도체",
+      "close": 94.39,
+      "chg_pct": -2.71,
+      "vol_surge": 1.0,
+      "streak": -3,
+      "hist5": [
+        -1.47,
+        -2.64,
+        -2.71
+      ],
+      "momentum": -7.4
+    },
+    {
       "name": "Workday",
       "ticker": "WDAY",
       "sector": "AI/소프트웨어",
@@ -1017,23 +1032,6 @@
         -1.45
       ],
       "momentum": -3.3
-    },
-    {
-      "name": "Oracle",
-      "ticker": "ORCL",
-      "sector": "빅테크",
-      "close": 109.23,
-      "chg_pct": -1.1,
-      "vol_surge": 0.9,
-      "streak": -1,
-      "hist5": [
-        -3.68,
-        -5.13,
-        3.13,
-        3.09,
-        -1.1
-      ],
-      "momentum": -0.6
     }
   ],
   "kospi_sectors": [
@@ -3267,7 +3265,7 @@
     },
     {
       "sector": "반도체",
-      "avg_chg": 4.53,
+      "avg_chg": 4.17,
       "stocks": [
         {
           "name": "AMD",
@@ -3474,23 +3472,6 @@
           "momentum": 17.9
         },
         {
-          "name": "SanDisk",
-          "ticker": "SNDK",
-          "sector": "반도체",
-          "close": 93.87,
-          "chg_pct": 4.5,
-          "vol_surge": 1.2,
-          "streak": 3,
-          "hist5": [
-            -11.13,
-            -5.57,
-            15.96,
-            5.24,
-            4.5
-          ],
-          "momentum": 19.8
-        },
-        {
           "name": "Applied Materials",
           "ticker": "AMAT",
           "sector": "반도체",
@@ -3608,6 +3589,21 @@
             -0.04
           ],
           "momentum": -1.7
+        },
+        {
+          "name": "SanDisk",
+          "ticker": "SNDK",
+          "sector": "반도체",
+          "close": 94.39,
+          "chg_pct": -2.71,
+          "vol_surge": 1.0,
+          "streak": -3,
+          "hist5": [
+            -1.47,
+            -2.64,
+            -2.71
+          ],
+          "momentum": -7.4
         }
       ]
     },
