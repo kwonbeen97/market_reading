@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-03 07:01",
+  "updated_at": "2026-12-03 08:29",
   "fng": 32,
   "fng_label": "fear",
   "fng_prev": 32,
@@ -849,23 +849,6 @@
       "momentum": -7.1
     },
     {
-      "name": "SanDisk",
-      "ticker": "SNDK",
-      "sector": "반도체",
-      "close": 90.07,
-      "chg_pct": -4.05,
-      "vol_surge": 1.0,
-      "streak": -1,
-      "hist5": [
-        -5.57,
-        15.96,
-        5.24,
-        4.5,
-        -4.05
-      ],
-      "momentum": -6.1
-    },
-    {
       "name": "Microchip Tech",
       "ticker": "MCHP",
       "sector": "반도체",
@@ -1034,6 +1017,23 @@
         -2.78
       ],
       "momentum": -4.4
+    },
+    {
+      "name": "Seagate",
+      "ticker": "STX",
+      "sector": "반도체",
+      "close": 577.38,
+      "chg_pct": -2.74,
+      "vol_surge": 0.8,
+      "streak": -1,
+      "hist5": [
+        -2.1,
+        7.9,
+        10.58,
+        5.33,
+        -2.74
+      ],
+      "momentum": -4.3
     }
   ],
   "kospi_sectors": [
@@ -4544,7 +4544,7 @@
     },
     {
       "sector": "반도체",
-      "avg_chg": -2.77,
+      "avg_chg": -2.7,
       "stocks": [
         {
           "name": "Marvell",
@@ -4681,6 +4681,20 @@
             -2.5
           ],
           "momentum": -3.0
+        },
+        {
+          "name": "SanDisk",
+          "ticker": "SNDK",
+          "sector": "반도체",
+          "close": 94.39,
+          "chg_pct": -2.71,
+          "vol_surge": 1.0,
+          "streak": -2,
+          "hist5": [
+            -2.64,
+            -2.71
+          ],
+          "momentum": -5.4
         },
         {
           "name": "Seagate",
@@ -4834,23 +4848,6 @@
             -4.02
           ],
           "momentum": -6.8
-        },
-        {
-          "name": "SanDisk",
-          "ticker": "SNDK",
-          "sector": "반도체",
-          "close": 90.07,
-          "chg_pct": -4.05,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            -5.57,
-            15.96,
-            5.24,
-            4.5,
-            -4.05
-          ],
-          "momentum": -6.1
         },
         {
           "name": "Applied Materials",
