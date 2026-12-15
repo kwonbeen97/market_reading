@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14 22:01",
+  "updated_at": "2026-12-15 03:00",
   "fng": 24,
   "fng_label": "extreme fear",
   "fng_prev": 24,
@@ -750,7 +750,7 @@
       "sector": "바이오/헬스",
       "close": 529.5,
       "chg_pct": 1.56,
-      "vol_surge": 1.4,
+      "vol_surge": 1.5,
       "streak": 1,
       "hist5": [
         -1.11,
@@ -759,7 +759,7 @@
         -0.61,
         1.56
       ],
-      "momentum": 10.7
+      "momentum": 11.1
     },
     {
       "name": "Atlassian",
@@ -934,23 +934,6 @@
       "momentum": -6.4
     },
     {
-      "name": "Meta",
-      "ticker": "META",
-      "sector": "빅테크",
-      "close": 659.14,
-      "chg_pct": -4.1,
-      "vol_surge": 1.0,
-      "streak": -1,
-      "hist5": [
-        1.54,
-        -1.43,
-        -0.28,
-        5.85,
-        -4.1
-      ],
-      "momentum": -6.2
-    },
-    {
       "name": "Applied Materials",
       "ticker": "AMAT",
       "sector": "반도체",
@@ -966,6 +949,23 @@
         -4.07
       ],
       "momentum": -5.3
+    },
+    {
+      "name": "Meta",
+      "ticker": "META",
+      "sector": "빅테크",
+      "close": 659.14,
+      "chg_pct": -4.03,
+      "vol_surge": 1.0,
+      "streak": -1,
+      "hist5": [
+        1.54,
+        -1.43,
+        -0.28,
+        5.85,
+        -4.03
+      ],
+      "momentum": -6.1
     },
     {
       "name": "Netflix",
@@ -1007,7 +1007,7 @@
       "sector": "반도체",
       "close": 326.83,
       "chg_pct": -3.48,
-      "vol_surge": 0.8,
+      "vol_surge": 0.9,
       "streak": -1,
       "hist5": [
         -0.31,
@@ -1016,7 +1016,7 @@
         3.27,
         -3.48
       ],
-      "momentum": -5.8
+      "momentum": -5.4
     },
     {
       "name": "Moderna",
@@ -3354,7 +3354,7 @@
           "sector": "AI/소프트웨어",
           "close": 86.84,
           "chg_pct": -0.45,
-          "vol_surge": 0.7,
+          "vol_surge": 0.8,
           "streak": -4,
           "hist5": [
             7.56,
@@ -3363,7 +3363,7 @@
             -1.22,
             -0.45
           ],
-          "momentum": -6.1
+          "momentum": -5.7
         },
         {
           "name": "Intuit",
@@ -3541,7 +3541,7 @@
           "sector": "AI/소프트웨어",
           "close": 168.37,
           "chg_pct": -2.74,
-          "vol_surge": 0.6,
+          "vol_surge": 0.7,
           "streak": -1,
           "hist5": [
             9.6,
@@ -3550,7 +3550,7 @@
             1.0,
             -2.74
           ],
-          "momentum": -5.1
+          "momentum": -4.7
         },
         {
           "name": "DraftKings",
@@ -3689,7 +3689,7 @@
           "sector": "바이오/헬스",
           "close": 529.5,
           "chg_pct": 1.56,
-          "vol_surge": 1.4,
+          "vol_surge": 1.5,
           "streak": 1,
           "hist5": [
             -1.11,
@@ -3698,7 +3698,7 @@
             -0.61,
             1.56
           ],
-          "momentum": 10.7
+          "momentum": 11.1
         },
         {
           "name": "Illumina",
@@ -4103,7 +4103,7 @@
           "sector": "소비재/유통",
           "close": 62.98,
           "chg_pct": -2.49,
-          "vol_surge": 1.4,
+          "vol_surge": 1.5,
           "streak": -4,
           "hist5": [
             0.92,
@@ -4112,7 +4112,7 @@
             -1.15,
             -2.49
           ],
-          "momentum": -7.4
+          "momentum": -7.0
         },
         {
           "name": "Booking",
@@ -4385,7 +4385,7 @@
     },
     {
       "sector": "빅테크",
-      "avg_chg": -1.4,
+      "avg_chg": -1.39,
       "stocks": [
         {
           "name": "Oracle",
@@ -4393,7 +4393,7 @@
           "sector": "빅테크",
           "close": 98.6,
           "chg_pct": 1.46,
-          "vol_surge": 1.9,
+          "vol_surge": 2.0,
           "streak": 2,
           "hist5": [
             2.51,
@@ -4402,7 +4402,7 @@
             0.43,
             1.46
           ],
-          "momentum": 14.5
+          "momentum": 14.9
         },
         {
           "name": "Amazon",
@@ -4427,7 +4427,7 @@
           "sector": "빅테크",
           "close": 266.59,
           "chg_pct": -0.84,
-          "vol_surge": 0.9,
+          "vol_surge": 1.0,
           "streak": -5,
           "hist5": [
             -1.11,
@@ -4436,7 +4436,7 @@
             -1.15,
             -0.84
           ],
-          "momentum": -8.1
+          "momentum": -7.7
         },
         {
           "name": "HPE",
@@ -4444,7 +4444,7 @@
           "sector": "빅테크",
           "close": 41.45,
           "chg_pct": -1.64,
-          "vol_surge": 0.9,
+          "vol_surge": 1.0,
           "streak": -3,
           "hist5": [
             7.3,
@@ -4453,7 +4453,7 @@
             -3.7,
             -1.64
           ],
-          "momentum": -5.7
+          "momentum": -5.3
         },
         {
           "name": "IBM",
@@ -4528,7 +4528,7 @@
           "ticker": "META",
           "sector": "빅테크",
           "close": 659.14,
-          "chg_pct": -4.1,
+          "chg_pct": -4.03,
           "vol_surge": 1.0,
           "streak": -1,
           "hist5": [
@@ -4536,9 +4536,9 @@
             -1.43,
             -0.28,
             5.85,
-            -4.1
+            -4.03
           ],
-          "momentum": -6.2
+          "momentum": -6.1
         }
       ]
     },
@@ -4722,7 +4722,7 @@
           "sector": "반도체",
           "close": 326.83,
           "chg_pct": -3.48,
-          "vol_surge": 0.8,
+          "vol_surge": 0.9,
           "streak": -1,
           "hist5": [
             -0.31,
@@ -4731,7 +4731,7 @@
             3.27,
             -3.48
           ],
-          "momentum": -5.8
+          "momentum": -5.4
         },
         {
           "name": "Applied Materials",
