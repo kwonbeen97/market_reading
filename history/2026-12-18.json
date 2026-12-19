@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-19 01:00",
+  "updated_at": "2026-12-19 07:01",
   "fng": 40,
   "fng_label": "fear",
   "fng_prev": 32,
-  "kospi_index": 5153.66,
-  "kospi_chg": 2.26,
+  "kospi_index": 5150.48,
+  "kospi_chg": -0.06,
   "nasdaq_index": 24888.18,
   "nasdaq_chg": 1.92,
   "kospi_up": [
@@ -541,46 +541,12 @@
       "momentum": 32.4
     },
     {
-      "name": "Robinhood",
-      "ticker": "HOOD",
-      "sector": "금융/핀테크",
-      "close": 72.43,
-      "chg_pct": 12.12,
-      "vol_surge": 1.5,
-      "streak": 2,
-      "hist5": [
-        -2.99,
-        -0.27,
-        -4.51,
-        1.05,
-        12.12
-      ],
-      "momentum": 30.0
-    },
-    {
-      "name": "Coinbase",
-      "ticker": "COIN",
-      "sector": "금융/핀테크",
-      "close": 92.87,
-      "chg_pct": 7.28,
-      "vol_surge": 1.1,
-      "streak": 1,
-      "hist5": [
-        -3.04,
-        -2.91,
-        -4.64,
-        -4.13,
-        7.28
-      ],
-      "momentum": 21.0
-    },
-    {
       "name": "SentinelOne",
       "ticker": "S",
       "sector": "AI/소프트웨어",
       "close": 34.01,
       "chg_pct": 6.08,
-      "vol_surge": 1.9,
+      "vol_surge": 2.0,
       "streak": 4,
       "hist5": [
         -2.38,
@@ -589,7 +555,7 @@
         0.66,
         6.08
       ],
-      "momentum": 27.8
+      "momentum": 28.2
     },
     {
       "name": "CrowdStrike",
@@ -660,6 +626,23 @@
       "momentum": 21.2
     },
     {
+      "name": "T-Mobile",
+      "ticker": "TMUS",
+      "sector": "미디어/통신",
+      "close": 164.96,
+      "chg_pct": 5.42,
+      "vol_surge": 2.6,
+      "streak": 2,
+      "hist5": [
+        -0.37,
+        -1.16,
+        -1.15,
+        1.56,
+        5.42
+      ],
+      "momentum": 25.2
+    },
+    {
       "name": "Okta",
       "ticker": "OKTA",
       "sector": "AI/소프트웨어",
@@ -699,7 +682,7 @@
       "sector": "AI/소프트웨어",
       "close": 487.45,
       "chg_pct": 4.61,
-      "vol_surge": 2.2,
+      "vol_surge": 2.3,
       "streak": 4,
       "hist5": [
         -2.2,
@@ -708,7 +691,7 @@
         2.35,
         4.61
       ],
-      "momentum": 26.0
+      "momentum": 26.4
     },
     {
       "name": "Tesla",
@@ -731,35 +714,35 @@
       "name": "Cisco",
       "ticker": "CSCO",
       "sector": "미디어/통신",
-      "close": 125.22,
-      "chg_pct": 4.22,
-      "vol_surge": 1.6,
-      "streak": 2,
+      "close": 130.97,
+      "chg_pct": 4.59,
+      "vol_surge": 2.6,
+      "streak": 3,
       "hist5": [
-        1.29,
         1.22,
         -0.48,
         1.44,
-        4.22
+        4.22,
+        4.59
       ],
-      "momentum": 18.8
+      "momentum": 25.6
     },
     {
-      "name": "Amazon",
-      "ticker": "AMZN",
-      "sector": "소비재/유통",
-      "close": 259.43,
-      "chg_pct": 3.65,
-      "vol_surge": 1.2,
+      "name": "Comcast",
+      "ticker": "CMCSA",
+      "sector": "미디어/통신",
+      "close": 26.62,
+      "chg_pct": 4.23,
+      "vol_surge": 2.7,
       "streak": 1,
       "hist5": [
-        1.0,
-        0.35,
-        -0.95,
-        -0.23,
-        3.65
+        -1.02,
+        -1.23,
+        -0.78,
+        -0.2,
+        4.23
       ],
-      "momentum": 14.1
+      "momentum": 21.3
     },
     {
       "name": "Snowflake",
@@ -777,6 +760,23 @@
         3.45
       ],
       "momentum": 13.7
+    },
+    {
+      "name": "Booking",
+      "ticker": "BKNG",
+      "sector": "소비재/유통",
+      "close": 153.22,
+      "chg_pct": 3.38,
+      "vol_surge": 2.1,
+      "streak": 2,
+      "hist5": [
+        -2.62,
+        -3.23,
+        -0.29,
+        1.45,
+        3.38
+      ],
+      "momentum": 19.2
     }
   ],
   "nasdaq_down": [
@@ -786,7 +786,7 @@
       "sector": "AI/소프트웨어",
       "close": 7.98,
       "chg_pct": -12.31,
-      "vol_surge": 1.7,
+      "vol_surge": 1.8,
       "streak": -6,
       "hist5": [
         -1.36,
@@ -795,7 +795,7 @@
         -4.41,
         -12.31
       ],
-      "momentum": -23.2
+      "momentum": -22.8
     },
     {
       "name": "Micron",
@@ -849,21 +849,21 @@
       "momentum": -0.3
     },
     {
-      "name": "eBay",
-      "ticker": "EBAY",
+      "name": "Lululemon",
+      "ticker": "LULU",
       "sector": "소비재/유통",
-      "close": 99.63,
-      "chg_pct": -1.55,
-      "vol_surge": 1.1,
+      "close": 90.66,
+      "chg_pct": -1.85,
+      "vol_surge": 1.5,
       "streak": -1,
       "hist5": [
-        4.14,
-        -1.97,
-        -3.16,
-        0.93,
-        -1.55
+        -2.19,
+        -3.33,
+        0.04,
+        2.07,
+        -1.85
       ],
-      "momentum": -0.7
+      "momentum": 0.3
     },
     {
       "name": "Lam Research",
@@ -900,6 +900,23 @@
       "momentum": -3.3
     },
     {
+      "name": "O'Reilly Auto",
+      "ticker": "ORLY",
+      "sector": "소비재/유통",
+      "close": 86.23,
+      "chg_pct": -1.0,
+      "vol_surge": 2.3,
+      "streak": -1,
+      "hist5": [
+        -0.68,
+        -4.6,
+        0.12,
+        1.36,
+        -1.0
+      ],
+      "momentum": 5.2
+    },
+    {
       "name": "Atlassian",
       "ticker": "TEAM",
       "sector": "AI/소프트웨어",
@@ -915,23 +932,6 @@
         -0.97
       ],
       "momentum": 3.3
-    },
-    {
-      "name": "Verisk",
-      "ticker": "VRSK",
-      "sector": "금융/핀테크",
-      "close": 204.88,
-      "chg_pct": -0.96,
-      "vol_surge": 0.9,
-      "streak": -3,
-      "hist5": [
-        -0.11,
-        0.37,
-        -1.91,
-        -0.22,
-        -0.96
-      ],
-      "momentum": -4.3
     },
     {
       "name": "Marvell",
@@ -954,18 +954,18 @@
       "name": "Copart",
       "ticker": "CPRT",
       "sector": "소비재/유통",
-      "close": 32.57,
-      "chg_pct": -0.82,
-      "vol_surge": 1.0,
-      "streak": -1,
+      "close": 32.31,
+      "chg_pct": -0.8,
+      "vol_surge": 2.0,
+      "streak": -2,
       "hist5": [
-        0.22,
         2.19,
         0.03,
         0.34,
-        -0.82
+        -0.82,
+        -0.8
       ],
-      "momentum": 0.4
+      "momentum": 2.4
     },
     {
       "name": "Vertex",
@@ -3266,110 +3266,127 @@
       ]
     },
     {
-      "sector": "금융/핀테크",
-      "avg_chg": 3.45,
+      "sector": "미디어/통신",
+      "avg_chg": 2.78,
       "stocks": [
         {
-          "name": "Robinhood",
-          "ticker": "HOOD",
-          "sector": "금융/핀테크",
-          "close": 72.43,
-          "chg_pct": 12.12,
-          "vol_surge": 1.5,
+          "name": "T-Mobile",
+          "ticker": "TMUS",
+          "sector": "미디어/통신",
+          "close": 164.96,
+          "chg_pct": 5.42,
+          "vol_surge": 2.6,
           "streak": 2,
           "hist5": [
-            -2.99,
-            -0.27,
-            -4.51,
-            1.05,
-            12.12
+            -0.37,
+            -1.16,
+            -1.15,
+            1.56,
+            5.42
           ],
-          "momentum": 30.0
+          "momentum": 25.2
         },
         {
-          "name": "Coinbase",
-          "ticker": "COIN",
-          "sector": "금융/핀테크",
-          "close": 92.87,
-          "chg_pct": 7.28,
-          "vol_surge": 1.1,
+          "name": "Cisco",
+          "ticker": "CSCO",
+          "sector": "미디어/통신",
+          "close": 130.97,
+          "chg_pct": 4.59,
+          "vol_surge": 2.6,
+          "streak": 3,
+          "hist5": [
+            1.22,
+            -0.48,
+            1.44,
+            4.22,
+            4.59
+          ],
+          "momentum": 25.6
+        },
+        {
+          "name": "Comcast",
+          "ticker": "CMCSA",
+          "sector": "미디어/통신",
+          "close": 26.62,
+          "chg_pct": 4.23,
+          "vol_surge": 2.7,
           "streak": 1,
           "hist5": [
-            -3.04,
-            -2.91,
-            -4.64,
-            -4.13,
-            7.28
+            -1.02,
+            -1.23,
+            -0.78,
+            -0.2,
+            4.23
           ],
-          "momentum": 21.0
+          "momentum": 21.3
         },
         {
-          "name": "PayPal",
-          "ticker": "PYPL",
-          "sector": "금융/핀테크",
-          "close": 54.24,
-          "chg_pct": 1.06,
-          "vol_surge": 0.8,
+          "name": "PACCAR",
+          "ticker": "PCAR",
+          "sector": "미디어/통신",
+          "close": 103.61,
+          "chg_pct": 2.12,
+          "vol_surge": 2.2,
           "streak": 2,
           "hist5": [
-            1.7,
-            -1.98,
-            -2.46,
+            -0.64,
+            -2.66,
+            -0.45,
+            0.18,
+            2.12
+          ],
+          "momentum": 17.0
+        },
+        {
+          "name": "Netflix",
+          "ticker": "NFLX",
+          "sector": "미디어/통신",
+          "close": 61.53,
+          "chg_pct": 1.74,
+          "vol_surge": 1.8,
+          "streak": 3,
+          "hist5": [
+            -4.01,
+            -1.41,
+            1.76,
+            1.48,
+            1.74
+          ],
+          "momentum": 16.7
+        },
+        {
+          "name": "Old Dominion",
+          "ticker": "ODFL",
+          "sector": "미디어/통신",
+          "close": 168.94,
+          "chg_pct": 0.75,
+          "vol_surge": 8.2,
+          "streak": 2,
+          "hist5": [
+            -1.79,
+            -1.67,
+            -0.56,
+            3.24,
+            0.75
+          ],
+          "momentum": 25.5
+        },
+        {
+          "name": "Fastenal",
+          "ticker": "FAST",
+          "sector": "미디어/통신",
+          "close": 52.16,
+          "chg_pct": 0.62,
+          "vol_surge": 2.1,
+          "streak": 2,
+          "hist5": [
+            -1.11,
+            -0.98,
+            -0.16,
             1.17,
-            1.06
+            0.62
           ],
-          "momentum": 9.3
-        },
-        {
-          "name": "Paychex",
-          "ticker": "PAYX",
-          "sector": "금융/핀테크",
-          "close": 107.84,
-          "chg_pct": 0.66,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            -1.83,
-            -1.21,
-            -2.65,
-            0.71,
-            0.66
-          ],
-          "momentum": 8.9
-        },
-        {
-          "name": "ADP",
-          "ticker": "ADP",
-          "sector": "금융/핀테크",
-          "close": 306.51,
-          "chg_pct": 0.53,
-          "vol_surge": 1.1,
-          "streak": 2,
-          "hist5": [
-            -1.01,
-            -0.93,
-            -2.49,
-            1.39,
-            0.53
-          ],
-          "momentum": 9.5
-        },
-        {
-          "name": "Verisk",
-          "ticker": "VRSK",
-          "sector": "금융/핀테크",
-          "close": 204.88,
-          "chg_pct": -0.96,
-          "vol_surge": 0.9,
-          "streak": -3,
-          "hist5": [
-            -0.11,
-            0.37,
-            -1.91,
-            -0.22,
-            -0.96
-          ],
-          "momentum": -4.3
+          "momentum": 13.6
         }
       ]
     },
@@ -3383,7 +3400,7 @@
           "sector": "빅테크",
           "close": 452.15,
           "chg_pct": 2.95,
-          "vol_surge": 2.0,
+          "vol_surge": 2.1,
           "streak": 3,
           "hist5": [
             -2.66,
@@ -3392,7 +3409,7 @@
             4.0,
             2.95
           ],
-          "momentum": 19.9
+          "momentum": 20.3
         },
         {
           "name": "Apple",
@@ -3417,7 +3434,7 @@
           "sector": "빅테크",
           "close": 48.32,
           "chg_pct": 2.48,
-          "vol_surge": 1.3,
+          "vol_surge": 1.4,
           "streak": 4,
           "hist5": [
             -1.64,
@@ -3426,7 +3443,7 @@
             6.29,
             2.48
           ],
-          "momentum": 18.2
+          "momentum": 18.6
         },
         {
           "name": "Super Micro",
@@ -3502,7 +3519,7 @@
           "sector": "빅테크",
           "close": 282.49,
           "chg_pct": 0.92,
-          "vol_surge": 1.6,
+          "vol_surge": 1.7,
           "streak": 3,
           "hist5": [
             -0.84,
@@ -3511,7 +3528,7 @@
             5.23,
             0.92
           ],
-          "momentum": 14.2
+          "momentum": 14.6
         },
         {
           "name": "Oracle",
@@ -3542,7 +3559,7 @@
           "sector": "AI/소프트웨어",
           "close": 34.01,
           "chg_pct": 6.08,
-          "vol_surge": 1.9,
+          "vol_surge": 2.0,
           "streak": 4,
           "hist5": [
             -2.38,
@@ -3551,7 +3568,7 @@
             0.66,
             6.08
           ],
-          "momentum": 27.8
+          "momentum": 28.2
         },
         {
           "name": "CrowdStrike",
@@ -3644,7 +3661,7 @@
           "sector": "AI/소프트웨어",
           "close": 487.45,
           "chg_pct": 4.61,
-          "vol_surge": 2.2,
+          "vol_surge": 2.3,
           "streak": 4,
           "hist5": [
             -2.2,
@@ -3653,7 +3670,7 @@
             2.35,
             4.61
           ],
-          "momentum": 26.0
+          "momentum": 26.4
         },
         {
           "name": "Snowflake",
@@ -3916,7 +3933,7 @@
           "sector": "AI/소프트웨어",
           "close": 7.98,
           "chg_pct": -12.31,
-          "vol_surge": 1.7,
+          "vol_surge": 1.8,
           "streak": -6,
           "hist5": [
             -1.36,
@@ -3925,427 +3942,410 @@
             -4.41,
             -12.31
           ],
-          "momentum": -23.2
+          "momentum": -22.8
         }
       ]
     },
     {
-      "sector": "미디어/통신",
-      "avg_chg": 1.66,
+      "sector": "금융/핀테크",
+      "avg_chg": 1.37,
       "stocks": [
         {
-          "name": "Cisco",
-          "ticker": "CSCO",
-          "sector": "미디어/통신",
-          "close": 125.22,
-          "chg_pct": 4.22,
-          "vol_surge": 1.6,
-          "streak": 2,
+          "name": "PayPal",
+          "ticker": "PYPL",
+          "sector": "금융/핀테크",
+          "close": 55.37,
+          "chg_pct": 2.08,
+          "vol_surge": 2.4,
+          "streak": 3,
           "hist5": [
-            1.29,
-            1.22,
-            -0.48,
-            1.44,
-            4.22
+            -1.98,
+            -2.46,
+            1.17,
+            1.06,
+            2.08
           ],
-          "momentum": 18.8
+          "momentum": 19.8
         },
         {
-          "name": "Old Dominion",
-          "ticker": "ODFL",
-          "sector": "미디어/통신",
-          "close": 167.68,
-          "chg_pct": 3.24,
-          "vol_surge": 1.2,
-          "streak": 1,
+          "name": "Paychex",
+          "ticker": "PAYX",
+          "sector": "금융/핀테크",
+          "close": 109.81,
+          "chg_pct": 1.83,
+          "vol_surge": 2.4,
+          "streak": 3,
           "hist5": [
-            0.22,
-            -1.79,
-            -1.67,
-            -0.56,
-            3.24
+            -1.21,
+            -2.65,
+            0.71,
+            0.66,
+            1.83
           ],
-          "momentum": 13.3
+          "momentum": 19.3
         },
         {
-          "name": "T-Mobile",
-          "ticker": "TMUS",
-          "sector": "미디어/통신",
-          "close": 156.48,
-          "chg_pct": 1.56,
-          "vol_surge": 0.9,
-          "streak": 1,
+          "name": "ADP",
+          "ticker": "ADP",
+          "sector": "금융/핀테크",
+          "close": 311.02,
+          "chg_pct": 1.47,
+          "vol_surge": 2.5,
+          "streak": 3,
           "hist5": [
-            -1.96,
-            -0.37,
-            -1.16,
-            -1.15,
-            1.56
-          ],
-          "momentum": 8.7
-        },
-        {
-          "name": "Netflix",
-          "ticker": "NFLX",
-          "sector": "미디어/통신",
-          "close": 60.48,
-          "chg_pct": 1.48,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            3.17,
-            -4.01,
-            -1.41,
-            1.76,
-            1.48
-          ],
-          "momentum": 10.6
-        },
-        {
-          "name": "Fastenal",
-          "ticker": "FAST",
-          "sector": "미디어/통신",
-          "close": 51.84,
-          "chg_pct": 1.17,
-          "vol_surge": 0.8,
-          "streak": 1,
-          "hist5": [
+            -0.93,
+            -2.49,
             1.39,
-            -1.11,
-            -0.98,
-            -0.16,
-            1.17
+            0.53,
+            1.47
           ],
-          "momentum": 7.5
+          "momentum": 18.9
         },
         {
-          "name": "PACCAR",
-          "ticker": "PCAR",
-          "sector": "미디어/통신",
-          "close": 103.26,
-          "chg_pct": 0.18,
-          "vol_surge": 0.8,
+          "name": "Verisk",
+          "ticker": "VRSK",
+          "sector": "금융/핀테크",
+          "close": 206.91,
+          "chg_pct": 0.99,
+          "vol_surge": 1.7,
           "streak": 1,
           "hist5": [
-            0.29,
-            -0.64,
-            -2.66,
-            -0.45,
-            0.18
+            0.37,
+            -1.91,
+            -0.22,
+            -0.96,
+            0.99
           ],
-          "momentum": 5.6
+          "momentum": 10.8
         },
         {
-          "name": "Comcast",
-          "ticker": "CMCSA",
-          "sector": "미디어/통신",
-          "close": 25.54,
-          "chg_pct": -0.2,
-          "vol_surge": 1.0,
-          "streak": -4,
+          "name": "Robinhood",
+          "ticker": "HOOD",
+          "sector": "금융/핀테크",
+          "close": 73.14,
+          "chg_pct": 0.98,
+          "vol_surge": 1.1,
+          "streak": 3,
           "hist5": [
-            0.38,
-            -1.02,
-            -1.23,
-            -0.78,
-            -0.2
+            -0.27,
+            -4.51,
+            1.05,
+            12.12,
+            0.98
           ],
-          "momentum": -4.4
+          "momentum": 12.4
+        },
+        {
+          "name": "Coinbase",
+          "ticker": "COIN",
+          "sector": "금융/핀테크",
+          "close": 93.67,
+          "chg_pct": 0.86,
+          "vol_surge": 1.3,
+          "streak": 2,
+          "hist5": [
+            -2.91,
+            -4.64,
+            -4.13,
+            7.28,
+            0.86
+          ],
+          "momentum": 10.9
         }
       ]
     },
     {
       "sector": "소비재/유통",
-      "avg_chg": 0.86,
+      "avg_chg": 1.08,
       "stocks": [
-        {
-          "name": "Amazon",
-          "ticker": "AMZN",
-          "sector": "소비재/유통",
-          "close": 259.43,
-          "chg_pct": 3.65,
-          "vol_surge": 1.2,
-          "streak": 1,
-          "hist5": [
-            1.0,
-            0.35,
-            -0.95,
-            -0.23,
-            3.65
-          ],
-          "momentum": 14.1
-        },
-        {
-          "name": "Starbucks",
-          "ticker": "SBUX",
-          "sector": "소비재/유통",
-          "close": 102.78,
-          "chg_pct": 2.16,
-          "vol_surge": 1.0,
-          "streak": 1,
-          "hist5": [
-            -1.37,
-            1.63,
-            -1.47,
-            -2.23,
-            2.16
-          ],
-          "momentum": 10.3
-        },
-        {
-          "name": "Lululemon",
-          "ticker": "LULU",
-          "sector": "소비재/유통",
-          "close": 92.37,
-          "chg_pct": 2.07,
-          "vol_surge": 0.6,
-          "streak": 2,
-          "hist5": [
-            1.59,
-            -2.19,
-            -3.33,
-            0.04,
-            2.07
-          ],
-          "momentum": 10.5
-        },
-        {
-          "name": "MercadoLibre",
-          "ticker": "MELI",
-          "sector": "소비재/유통",
-          "close": 1445.32,
-          "chg_pct": 1.9,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            2.55,
-            -2.22,
-            -2.04,
-            1.68,
-            1.9
-          ],
-          "momentum": 11.4
-        },
-        {
-          "name": "Expedia",
-          "ticker": "EXPE",
-          "sector": "소비재/유통",
-          "close": 233.66,
-          "chg_pct": 1.64,
-          "vol_surge": 0.7,
-          "streak": 2,
-          "hist5": [
-            3.17,
-            -6.02,
-            -4.93,
-            0.45,
-            1.64
-          ],
-          "momentum": 10.1
-        },
         {
           "name": "Booking",
           "ticker": "BKNG",
           "sector": "소비재/유통",
-          "close": 148.21,
-          "chg_pct": 1.45,
-          "vol_surge": 1.2,
-          "streak": 1,
+          "close": 153.22,
+          "chg_pct": 3.38,
+          "vol_surge": 2.1,
+          "streak": 2,
           "hist5": [
-            2.85,
             -2.62,
             -3.23,
             -0.29,
-            1.45
+            1.45,
+            3.38
           ],
-          "momentum": 9.7
-        },
-        {
-          "name": "Keurig Dr Pepper",
-          "ticker": "KDP",
-          "sector": "소비재/유통",
-          "close": 32.78,
-          "chg_pct": 1.39,
-          "vol_surge": 0.8,
-          "streak": 2,
-          "hist5": [
-            -0.45,
-            0.09,
-            -2.03,
-            0.09,
-            1.39
-          ],
-          "momentum": 10.0
-        },
-        {
-          "name": "O'Reilly Auto",
-          "ticker": "ORLY",
-          "sector": "소비재/유통",
-          "close": 87.1,
-          "chg_pct": 1.36,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            -0.4,
-            -0.68,
-            -4.6,
-            0.12,
-            1.36
-          ],
-          "momentum": 10.3
-        },
-        {
-          "name": "Costco",
-          "ticker": "COST",
-          "sector": "소비재/유통",
-          "close": 1019.7,
-          "chg_pct": 0.61,
-          "vol_surge": 0.8,
-          "streak": 2,
-          "hist5": [
-            -1.64,
-            -1.17,
-            -2.39,
-            0.17,
-            0.61
-          ],
-          "momentum": 8.4
+          "momentum": 19.2
         },
         {
           "name": "Dollar Tree",
           "ticker": "DLTR",
           "sector": "소비재/유통",
-          "close": 147.5,
-          "chg_pct": 0.54,
-          "vol_surge": 0.8,
-          "streak": 2,
+          "close": 151.14,
+          "chg_pct": 2.47,
+          "vol_surge": 2.1,
+          "streak": 3,
           "hist5": [
-            2.28,
             -1.32,
             -2.43,
             3.04,
-            0.54
+            0.54,
+            2.47
           ],
-          "momentum": 8.3
+          "momentum": 19.3
         },
         {
           "name": "PepsiCo",
           "ticker": "PEP",
           "sector": "소비재/유통",
-          "close": 136.47,
-          "chg_pct": 0.27,
-          "vol_surge": 0.8,
-          "streak": 1,
+          "close": 139.37,
+          "chg_pct": 2.13,
+          "vol_surge": 2.6,
+          "streak": 2,
           "hist5": [
-            -0.15,
             3.61,
             -1.04,
             -0.92,
-            0.27
+            0.27,
+            2.13
           ],
-          "momentum": 5.7
+          "momentum": 18.7
         },
         {
-          "name": "Airbnb",
-          "ticker": "ABNB",
+          "name": "Costco",
+          "ticker": "COST",
           "sector": "소비재/유통",
-          "close": 182.45,
-          "chg_pct": 0.13,
-          "vol_surge": 0.8,
-          "streak": 2,
+          "close": 1041.02,
+          "chg_pct": 2.09,
+          "vol_surge": 2.2,
+          "streak": 3,
           "hist5": [
-            3.01,
-            -2.02,
-            -3.05,
-            1.16,
-            0.13
+            -1.17,
+            -2.39,
+            0.17,
+            0.61,
+            2.09
           ],
-          "momentum": 7.5
+          "momentum": 19.0
         },
         {
-          "name": "Ross Stores",
-          "ticker": "ROST",
+          "name": "Starbucks",
+          "ticker": "SBUX",
           "sector": "소비재/유통",
-          "close": 198.21,
-          "chg_pct": 0.11,
-          "vol_surge": 0.9,
+          "close": 104.88,
+          "chg_pct": 2.04,
+          "vol_surge": 1.8,
           "streak": 2,
           "hist5": [
-            0.19,
-            1.38,
+            1.63,
+            -1.47,
+            -2.23,
+            2.16,
+            2.04
+          ],
+          "momentum": 15.3
+        },
+        {
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "sector": "소비재/유통",
+          "close": 264.38,
+          "chg_pct": 1.91,
+          "vol_surge": 2.1,
+          "streak": 2,
+          "hist5": [
+            0.35,
+            -0.95,
             -0.23,
-            2.85,
-            0.11
+            3.65,
+            1.91
           ],
-          "momentum": 7.8
+          "momentum": 16.2
         },
         {
-          "name": "Mondelez",
-          "ticker": "MDLZ",
+          "name": "Keurig Dr Pepper",
+          "ticker": "KDP",
           "sector": "소비재/유통",
-          "close": 62.62,
-          "chg_pct": 0.05,
-          "vol_surge": 0.9,
-          "streak": 1,
+          "close": 33.32,
+          "chg_pct": 1.65,
+          "vol_surge": 2.1,
+          "streak": 3,
           "hist5": [
-            -1.15,
-            -2.49,
-            0.54,
-            -1.15,
-            0.05
+            0.09,
+            -2.03,
+            0.09,
+            1.39,
+            1.65
           ],
-          "momentum": 5.7
-        },
-        {
-          "name": "Monster Beverage",
-          "ticker": "MNST",
-          "sector": "소비재/유통",
-          "close": 43.81,
-          "chg_pct": -0.3,
-          "vol_surge": 1.2,
-          "streak": -1,
-          "hist5": [
-            -0.19,
-            0.44,
-            1.09,
-            1.24,
-            -0.3
-          ],
-          "momentum": 2.2
-        },
-        {
-          "name": "Copart",
-          "ticker": "CPRT",
-          "sector": "소비재/유통",
-          "close": 32.57,
-          "chg_pct": -0.82,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            0.22,
-            2.19,
-            0.03,
-            0.34,
-            -0.82
-          ],
-          "momentum": 0.4
+          "momentum": 17.7
         },
         {
           "name": "eBay",
           "ticker": "EBAY",
           "sector": "소비재/유통",
-          "close": 99.63,
-          "chg_pct": -1.55,
-          "vol_surge": 1.1,
-          "streak": -1,
+          "close": 101.08,
+          "chg_pct": 1.46,
+          "vol_surge": 1.4,
+          "streak": 1,
           "hist5": [
-            4.14,
             -1.97,
             -3.16,
             0.93,
-            -1.55
+            -1.55,
+            1.46
           ],
-          "momentum": -0.7
+          "momentum": 10.5
+        },
+        {
+          "name": "Monster Beverage",
+          "ticker": "MNST",
+          "sector": "소비재/유통",
+          "close": 44.3,
+          "chg_pct": 1.12,
+          "vol_surge": 3.1,
+          "streak": 1,
+          "hist5": [
+            0.44,
+            1.09,
+            1.24,
+            -0.3,
+            1.12
+          ],
+          "momentum": 16.6
+        },
+        {
+          "name": "Airbnb",
+          "ticker": "ABNB",
+          "sector": "소비재/유통",
+          "close": 184.37,
+          "chg_pct": 1.05,
+          "vol_surge": 2.3,
+          "streak": 3,
+          "hist5": [
+            -2.02,
+            -3.05,
+            1.16,
+            0.13,
+            1.05
+          ],
+          "momentum": 17.3
+        },
+        {
+          "name": "MercadoLibre",
+          "ticker": "MELI",
+          "sector": "소비재/유통",
+          "close": 1456.64,
+          "chg_pct": 0.78,
+          "vol_surge": 1.1,
+          "streak": 3,
+          "hist5": [
+            -2.22,
+            -2.04,
+            1.68,
+            1.9,
+            0.78
+          ],
+          "momentum": 12.0
+        },
+        {
+          "name": "Mondelez",
+          "ticker": "MDLZ",
+          "sector": "소비재/유통",
+          "close": 63.11,
+          "chg_pct": 0.78,
+          "vol_surge": 1.8,
+          "streak": 2,
+          "hist5": [
+            -2.49,
+            0.54,
+            -1.15,
+            0.05,
+            0.78
+          ],
+          "momentum": 12.8
+        },
+        {
+          "name": "Expedia",
+          "ticker": "EXPE",
+          "sector": "소비재/유통",
+          "close": 234.95,
+          "chg_pct": 0.55,
+          "vol_surge": 2.2,
+          "streak": 3,
+          "hist5": [
+            -6.02,
+            -4.93,
+            0.45,
+            1.64,
+            0.55
+          ],
+          "momentum": 15.9
+        },
+        {
+          "name": "Ross Stores",
+          "ticker": "ROST",
+          "sector": "소비재/유통",
+          "close": 199.29,
+          "chg_pct": 0.54,
+          "vol_surge": 1.5,
+          "streak": 3,
+          "hist5": [
+            1.38,
+            -0.23,
+            2.85,
+            0.11,
+            0.54
+          ],
+          "momentum": 13.1
+        },
+        {
+          "name": "Copart",
+          "ticker": "CPRT",
+          "sector": "소비재/유통",
+          "close": 32.31,
+          "chg_pct": -0.8,
+          "vol_surge": 2.0,
+          "streak": -2,
+          "hist5": [
+            2.19,
+            0.03,
+            0.34,
+            -0.82,
+            -0.8
+          ],
+          "momentum": 2.4
+        },
+        {
+          "name": "O'Reilly Auto",
+          "ticker": "ORLY",
+          "sector": "소비재/유통",
+          "close": 86.23,
+          "chg_pct": -1.0,
+          "vol_surge": 2.3,
+          "streak": -1,
+          "hist5": [
+            -0.68,
+            -4.6,
+            0.12,
+            1.36,
+            -1.0
+          ],
+          "momentum": 5.2
+        },
+        {
+          "name": "Lululemon",
+          "ticker": "LULU",
+          "sector": "소비재/유통",
+          "close": 90.66,
+          "chg_pct": -1.85,
+          "vol_surge": 1.5,
+          "streak": -1,
+          "hist5": [
+            -2.19,
+            -3.33,
+            0.04,
+            2.07,
+            -1.85
+          ],
+          "momentum": 0.3
         }
       ]
     },
@@ -4393,7 +4393,7 @@
           "sector": "바이오/헬스",
           "close": 156.56,
           "chg_pct": 1.29,
-          "vol_surge": 2.2,
+          "vol_surge": 2.3,
           "streak": 1,
           "hist5": [
             -3.98,
@@ -4402,7 +4402,7 @@
             -0.44,
             1.29
           ],
-          "momentum": 13.4
+          "momentum": 13.8
         },
         {
           "name": "Illumina",
@@ -4495,7 +4495,7 @@
           "sector": "바이오/헬스",
           "close": 79.15,
           "chg_pct": -0.44,
-          "vol_surge": 7.6,
+          "vol_surge": 7.7,
           "streak": -1,
           "hist5": [
             -0.13,
