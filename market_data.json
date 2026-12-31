@@ -1,782 +1,270 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-31 07:01",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31 14:59",
   "fng": 44,
   "fng_label": "fear",
   "fng_prev": 44,
-  "kospi_index": 5177.8,
-  "kospi_chg": -1.16,
-  "nasdaq_index": 24729.82,
-  "nasdaq_chg": -0.83,
-  "kospi_up": [
-    {
-      "name": "오리엔트바이오",
-      "ticker": "311690.KS",
-      "sector": "바이오/제약",
-      "close": 4100.0,
-      "chg_pct": 12.79,
-      "vol_surge": 4.7,
-      "streak": 3,
-      "hist5": [
-        0.67,
-        -0.5,
-        9.18,
-        11.16,
-        12.79
-      ],
-      "momentum": 44.8
-    },
-    {
-      "name": "에코프로비엠",
-      "ticker": "247540.KS",
-      "sector": "이차전지",
-      "close": 114800.0,
-      "chg_pct": 9.96,
-      "vol_surge": 3.4,
-      "streak": 3,
-      "hist5": [
-        -0.83,
-        -1.26,
-        2.65,
-        7.85,
-        9.96
-      ],
-      "momentum": 39.5
-    },
-    {
-      "name": "하이브",
-      "ticker": "352820.KS",
-      "sector": "게임/엔터",
-      "close": 191700.0,
-      "chg_pct": 8.86,
-      "vol_surge": 2.5,
-      "streak": 2,
-      "hist5": [
-        0.57,
-        -0.34,
-        -1.7,
-        1.32,
-        8.86
-      ],
-      "momentum": 31.7
-    },
-    {
-      "name": "삼성바이오로직스",
-      "ticker": "207940.KS",
-      "sector": "바이오/제약",
-      "close": 1591000.0,
-      "chg_pct": 8.45,
-      "vol_surge": 2.5,
-      "streak": 3,
-      "hist5": [
-        2.49,
-        -0.97,
-        2.66,
-        0.2,
-        8.45
-      ],
-      "momentum": 32.9
-    },
-    {
-      "name": "포스코인터내셔널",
-      "ticker": "047050.KS",
-      "sector": "소재/에너지",
-      "close": 58000.0,
-      "chg_pct": 5.65,
-      "vol_surge": 1.6,
-      "streak": 2,
-      "hist5": [
-        11.07,
-        -2.56,
-        0.0,
-        3.0,
-        5.65
-      ],
-      "momentum": 21.7
-    },
-    {
-      "name": "SK바이오사이언스",
-      "ticker": "302440.KS",
-      "sector": "바이오/제약",
-      "close": 39600.0,
-      "chg_pct": 5.46,
-      "vol_surge": 2.6,
-      "streak": 3,
-      "hist5": [
-        1.73,
-        -3.15,
-        0.81,
-        0.81,
-        5.46
-      ],
-      "momentum": 27.3
-    },
-    {
-      "name": "카카오페이",
-      "ticker": "293490.KS",
-      "sector": "IT/플랫폼",
-      "close": 13480.0,
-      "chg_pct": 4.74,
-      "vol_surge": 1.7,
-      "streak": 3,
-      "hist5": [
-        0.59,
-        -0.92,
-        6.61,
-        2.31,
-        4.74
-      ],
-      "momentum": 22.3
-    },
-    {
-      "name": "데브시스터즈",
-      "ticker": "194480.KS",
-      "sector": "게임/엔터",
-      "close": 10350.0,
-      "chg_pct": 4.23,
-      "vol_surge": 0.8,
-      "streak": 2,
-      "hist5": [
-        0.62,
-        0.1,
-        -2.15,
-        3.76,
-        4.23
-      ],
-      "momentum": 15.7
-    },
-    {
-      "name": "HMM",
-      "ticker": "011200.KS",
-      "sector": "조선/해운/항공",
-      "close": 24700.0,
-      "chg_pct": 4.22,
-      "vol_surge": 2.9,
-      "streak": 2,
-      "hist5": [
-        1.69,
-        -0.62,
-        -1.05,
-        0.21,
-        4.22
-      ],
-      "momentum": 24.0
-    },
-    {
-      "name": "이마트",
-      "ticker": "139480.KS",
-      "sector": "통신/건설/유통",
-      "close": 77200.0,
-      "chg_pct": 4.18,
-      "vol_surge": 2.5,
-      "streak": 7,
-      "hist5": [
-        1.99,
-        0.14,
-        0.28,
-        2.63,
-        4.18
-      ],
-      "momentum": 28.4
-    },
-    {
-      "name": "셀트리온",
-      "ticker": "068270.KS",
-      "sector": "바이오/제약",
-      "close": 232500.0,
-      "chg_pct": 3.56,
-      "vol_surge": 1.6,
-      "streak": 3,
-      "hist5": [
-        1.17,
-        -1.85,
-        4.72,
-        1.13,
-        3.56
-      ],
-      "momentum": 19.5
-    },
-    {
-      "name": "GS리테일",
-      "ticker": "007070.KS",
-      "sector": "통신/건설/유통",
-      "close": 21850.0,
-      "chg_pct": 3.55,
-      "vol_surge": 1.7,
-      "streak": 2,
-      "hist5": [
-        2.63,
-        -1.63,
-        -0.24,
-        0.24,
-        3.55
-      ],
-      "momentum": 17.9
-    },
-    {
-      "name": "POSCO홀딩스",
-      "ticker": "005490.KS",
-      "sector": "소재/철강/화학",
-      "close": 292500.0,
-      "chg_pct": 3.54,
-      "vol_surge": 1.5,
-      "streak": 2,
-      "hist5": [
-        2.01,
-        -0.36,
-        -0.36,
-        1.99,
-        3.54
-      ],
-      "momentum": 17.1
-    },
-    {
-      "name": "LG에너지솔루션",
-      "ticker": "373220.KS",
-      "sector": "이차전지",
-      "close": 367000.0,
-      "chg_pct": 3.53,
-      "vol_surge": 1.5,
-      "streak": 3,
-      "hist5": [
-        -0.29,
-        -3.15,
-        1.03,
-        3.65,
-        3.53
-      ],
-      "momentum": 19.1
-    },
-    {
-      "name": "포스코퓨처엠",
-      "ticker": "003670.KS",
-      "sector": "이차전지",
-      "close": 185800.0,
-      "chg_pct": 3.45,
-      "vol_surge": 1.4,
-      "streak": 3,
-      "hist5": [
-        -0.58,
-        -2.55,
-        0.36,
-        6.27,
-        3.45
-      ],
-      "momentum": 18.5
-    }
-  ],
-  "kospi_down": [
-    {
-      "name": "키움증권",
-      "ticker": "039490.KS",
-      "sector": "금융/보험",
-      "close": 224000.0,
-      "chg_pct": -6.08,
-      "vol_surge": 1.3,
-      "streak": -1,
-      "hist5": [
-        0.0,
-        1.8,
-        -1.77,
-        3.02,
-        -6.08
-      ],
-      "momentum": -9.0
-    },
-    {
-      "name": "삼성전기",
-      "ticker": "009150.KS",
-      "sector": "반도체",
-      "close": 888000.0,
-      "chg_pct": -3.58,
-      "vol_surge": 1.3,
-      "streak": -1,
-      "hist5": [
-        -1.48,
-        1.18,
-        -2.45,
-        0.44,
-        -3.58
-      ],
-      "momentum": -4.0
-    },
-    {
-      "name": "삼성물산",
-      "ticker": "028260.KS",
-      "sector": "통신/건설/유통",
-      "close": 299000.0,
-      "chg_pct": -3.55,
-      "vol_surge": 1.3,
-      "streak": -3,
-      "hist5": [
-        1.59,
-        0.78,
-        -2.02,
-        -1.43,
-        -3.55
-      ],
-      "momentum": -7.9
-    },
-    {
-      "name": "한화에어로스페이스",
-      "ticker": "012450.KS",
-      "sector": "방산/전력",
-      "close": 752000.0,
-      "chg_pct": -3.22,
-      "vol_surge": 0.7,
-      "streak": -1,
-      "hist5": [
-        2.2,
-        -0.67,
-        -0.27,
-        5.71,
-        -3.22
-      ],
-      "momentum": -5.6
-    },
-    {
-      "name": "효성중공업",
-      "ticker": "298040.KS",
-      "sector": "방산/전력",
-      "close": 2231000.0,
-      "chg_pct": -3.13,
-      "vol_surge": 1.0,
-      "streak": -1,
-      "hist5": [
-        0.14,
-        -0.63,
-        -1.32,
-        6.28,
-        -3.13
-      ],
-      "momentum": -4.3
-    },
-    {
-      "name": "LS ELECTRIC",
-      "ticker": "010120.KS",
-      "sector": "방산/전력",
-      "close": 156600.0,
-      "chg_pct": -3.09,
-      "vol_surge": 0.9,
-      "streak": -1,
-      "hist5": [
-        1.1,
-        0.26,
-        -1.86,
-        5.48,
-        -3.09
-      ],
-      "momentum": -4.6
-    },
-    {
-      "name": "SK하이닉스",
-      "ticker": "000660.KS",
-      "sector": "반도체",
-      "close": 1124000.0,
-      "chg_pct": -2.85,
-      "vol_surge": 0.8,
-      "streak": -1,
-      "hist5": [
-        -0.42,
-        0.08,
-        -3.74,
-        2.03,
-        -2.85
-      ],
-      "momentum": -4.5
-    },
-    {
-      "name": "삼성전자",
-      "ticker": "005930.KS",
-      "sector": "반도체",
-      "close": 176100.0,
-      "chg_pct": -2.76,
-      "vol_surge": 0.7,
-      "streak": -1,
-      "hist5": [
-        1.06,
-        1.6,
-        -2.72,
-        1.34,
-        -2.76
-      ],
-      "momentum": -4.7
-    },
-    {
-      "name": "현대건설",
-      "ticker": "000720.KS",
-      "sector": "통신/건설/유통",
-      "close": 90800.0,
-      "chg_pct": -2.68,
-      "vol_surge": 0.6,
-      "streak": -1,
-      "hist5": [
-        8.55,
-        -0.98,
-        -2.76,
-        6.02,
-        -2.68
-      ],
-      "momentum": -5.0
-    },
-    {
-      "name": "GS",
-      "ticker": "078930.KS",
-      "sector": "소재/에너지",
-      "close": 70900.0,
-      "chg_pct": -2.48,
-      "vol_surge": 1.1,
-      "streak": -1,
-      "hist5": [
-        5.45,
-        -1.77,
-        -1.94,
-        2.68,
-        -2.48
-      ],
-      "momentum": -2.6
-    },
-    {
-      "name": "효성첨단소재",
-      "ticker": "298050.KS",
-      "sector": "이차전지",
-      "close": 183200.0,
-      "chg_pct": -2.45,
-      "vol_surge": 0.5,
-      "streak": -3,
-      "hist5": [
-        0.63,
-        0.94,
-        -1.3,
-        -1.42,
-        -2.45
-      ],
-      "momentum": -8.9
-    },
-    {
-      "name": "LS",
-      "ticker": "006260.KS",
-      "sector": "소재/철강/화학",
-      "close": 231000.0,
-      "chg_pct": -2.33,
-      "vol_surge": 0.4,
-      "streak": -1,
-      "hist5": [
-        5.62,
-        0.21,
-        -4.25,
-        4.88,
-        -2.33
-      ],
-      "momentum": -5.1
-    },
-    {
-      "name": "한국타이어앤테크놀로지",
-      "ticker": "000240.KS",
-      "sector": "자동차/부품",
-      "close": 21400.0,
-      "chg_pct": -2.28,
-      "vol_surge": 0.7,
-      "streak": -4,
-      "hist5": [
-        1.29,
-        -2.34,
-        -1.09,
-        -3.52,
-        -2.28
-      ],
-      "momentum": -9.8
-    },
-    {
-      "name": "대우건설",
-      "ticker": "047040.KS",
-      "sector": "통신/건설/유통",
-      "close": 11720.0,
-      "chg_pct": -2.09,
-      "vol_surge": 0.7,
-      "streak": -1,
-      "hist5": [
-        3.8,
-        1.19,
-        -4.87,
-        5.74,
-        -2.09
-      ],
-      "momentum": -3.4
-    },
-    {
-      "name": "한국항공우주",
-      "ticker": "047810.KS",
-      "sector": "방산/전력",
-      "close": 111300.0,
-      "chg_pct": -1.94,
-      "vol_surge": 0.6,
-      "streak": -1,
-      "hist5": [
-        2.72,
-        -1.01,
-        -1.75,
-        6.67,
-        -1.94
-      ],
-      "momentum": -3.5
-    }
-  ],
+  "kospi_index": null,
+  "kospi_chg": null,
+  "nasdaq_index": 24584.03,
+  "nasdaq_chg": -0.59,
+  "kospi_up": [],
+  "kospi_down": [],
   "nasdaq_up": [
     {
-      "name": "SentinelOne",
-      "ticker": "S",
+      "name": "ANSYS",
+      "ticker": "ANSS",
       "sector": "AI/소프트웨어",
-      "close": 39.41,
-      "chg_pct": 7.74,
-      "vol_surge": 4.9,
-      "streak": 5,
+      "close": 8.18,
+      "chg_pct": 4.34,
+      "vol_surge": 0.3,
+      "streak": 1,
       "hist5": [
-        0.88,
-        0.73,
-        0.75,
-        5.02,
-        7.74
+        -2.78,
+        1.82,
+        2.56,
+        -2.24,
+        4.34
       ],
-      "momentum": 45.1
-    },
-    {
-      "name": "Cloudflare",
-      "ticker": "NET",
-      "sector": "AI/소프트웨어",
-      "close": 417.01,
-      "chg_pct": 4.9,
-      "vol_surge": 2.3,
-      "streak": 2,
-      "hist5": [
-        1.74,
-        0.39,
-        -0.78,
-        0.94,
-        4.9
-      ],
-      "momentum": 23.0
-    },
-    {
-      "name": "Okta",
-      "ticker": "OKTA",
-      "sector": "AI/소프트웨어",
-      "close": 254.05,
-      "chg_pct": 4.76,
-      "vol_surge": 3.2,
-      "streak": 3,
-      "hist5": [
-        2.27,
-        -0.26,
-        0.22,
-        4.99,
-        4.76
-      ],
-      "momentum": 28.3
+      "momentum": 11.9
     },
     {
       "name": "Datadog",
       "ticker": "DDOG",
       "sector": "AI/소프트웨어",
-      "close": 202.44,
-      "chg_pct": 3.79,
-      "vol_surge": 2.0,
-      "streak": 2,
+      "close": 210.62,
+      "chg_pct": 4.04,
+      "vol_surge": 0.3,
+      "streak": 3,
       "hist5": [
-        -0.64,
         0.84,
         -1.17,
         0.26,
-        3.79
+        3.79,
+        4.04
       ],
-      "momentum": 19.6
+      "momentum": 15.3
     },
     {
-      "name": "Zscaler",
-      "ticker": "ZS",
-      "sector": "AI/소프트웨어",
-      "close": 304.39,
-      "chg_pct": 3.64,
-      "vol_surge": 2.3,
-      "streak": 5,
-      "hist5": [
-        1.59,
-        0.76,
-        0.15,
-        1.33,
-        3.64
-      ],
-      "momentum": 26.5
-    },
-    {
-      "name": "Moderna",
-      "ticker": "MRNA",
-      "sector": "바이오/헬스",
-      "close": 259.88,
-      "chg_pct": 3.54,
-      "vol_surge": 1.0,
-      "streak": 2,
-      "hist5": [
-        1.13,
-        -0.5,
-        -6.39,
-        6.89,
-        3.54
-      ],
-      "momentum": 15.1
-    },
-    {
-      "name": "CrowdStrike",
-      "ticker": "CRWD",
-      "sector": "AI/소프트웨어",
-      "close": 272.1,
-      "chg_pct": 3.41,
-      "vol_surge": 2.0,
-      "streak": 2,
-      "hist5": [
-        1.42,
-        1.0,
-        -0.14,
-        1.48,
-        3.41
-      ],
-      "momentum": 18.8
-    },
-    {
-      "name": "Fortinet",
-      "ticker": "FTNT",
-      "sector": "AI/소프트웨어",
-      "close": 214.82,
-      "chg_pct": 3.27,
-      "vol_surge": 1.6,
-      "streak": 10,
-      "hist5": [
-        1.36,
-        1.37,
-        0.32,
-        2.57,
-        3.27
-      ],
-      "momentum": 22.9
-    },
-    {
-      "name": "Palo Alto",
-      "ticker": "PANW",
-      "sector": "AI/소프트웨어",
-      "close": 522.92,
-      "chg_pct": 3.0,
-      "vol_surge": 1.9,
-      "streak": 2,
-      "hist5": [
-        0.75,
-        0.88,
-        -0.17,
-        1.52,
-        3.0
-      ],
-      "momentum": 17.6
-    },
-    {
-      "name": "Palantir",
-      "ticker": "PLTR",
-      "sector": "AI/소프트웨어",
-      "close": 212.92,
-      "chg_pct": 2.11,
-      "vol_surge": 1.6,
-      "streak": 2,
-      "hist5": [
-        1.01,
-        0.16,
-        -0.64,
-        0.83,
-        2.11
-      ],
-      "momentum": 14.6
-    },
-    {
-      "name": "MongoDB",
-      "ticker": "MDB",
-      "sector": "AI/소프트웨어",
-      "close": 285.37,
-      "chg_pct": 2.04,
-      "vol_surge": 1.1,
+      "name": "Coinbase",
+      "ticker": "COIN",
+      "sector": "금융/핀테크",
+      "close": 96.89,
+      "chg_pct": 3.85,
+      "vol_surge": 0.3,
       "streak": 1,
       "hist5": [
-        -0.13,
-        -0.02,
-        0.01,
-        -0.88,
-        2.04
+        3.55,
+        -3.58,
+        -1.71,
+        -3.22,
+        3.85
       ],
-      "momentum": 10.5
-    },
-    {
-      "name": "DocuSign",
-      "ticker": "DOCU",
-      "sector": "AI/소프트웨어",
-      "close": 82.49,
-      "chg_pct": 1.9,
-      "vol_surge": 1.1,
-      "streak": 2,
-      "hist5": [
-        -1.41,
-        1.62,
-        -0.72,
-        0.86,
-        1.9
-      ],
-      "momentum": 12.2
-    },
-    {
-      "name": "Cisco",
-      "ticker": "CSCO",
-      "sector": "미디어/통신",
-      "close": 137.38,
-      "chg_pct": 1.8,
-      "vol_surge": 0.9,
-      "streak": 2,
-      "hist5": [
-        0.36,
-        1.63,
-        -0.77,
-        2.08,
-        1.8
-      ],
-      "momentum": 11.2
+      "momentum": 10.9
     },
     {
       "name": "Snowflake",
       "ticker": "SNOW",
       "sector": "AI/소프트웨어",
-      "close": 306.89,
-      "chg_pct": 1.08,
-      "vol_surge": 1.2,
-      "streak": 4,
+      "close": 315.58,
+      "chg_pct": 2.83,
+      "vol_surge": 0.2,
+      "streak": 5,
       "hist5": [
-        -0.56,
         1.88,
         1.29,
         0.43,
-        1.08
+        1.08,
+        2.83
       ],
-      "momentum": 15.0
+      "momentum": 16.5
     },
     {
-      "name": "ServiceNow",
-      "ticker": "NOW",
+      "name": "CrowdStrike",
+      "ticker": "CRWD",
       "sector": "AI/소프트웨어",
-      "close": 81.02,
-      "chg_pct": 0.96,
-      "vol_surge": 1.2,
+      "close": 277.77,
+      "chg_pct": 2.08,
+      "vol_surge": 0.3,
+      "streak": 3,
+      "hist5": [
+        1.0,
+        -0.14,
+        1.48,
+        3.41,
+        2.08
+      ],
+      "momentum": 11.4
+    },
+    {
+      "name": "Zscaler",
+      "ticker": "ZS",
+      "sector": "AI/소프트웨어",
+      "close": 310.38,
+      "chg_pct": 1.97,
+      "vol_surge": 0.2,
+      "streak": 6,
+      "hist5": [
+        0.76,
+        0.15,
+        1.33,
+        3.64,
+        1.97
+      ],
+      "momentum": 14.7
+    },
+    {
+      "name": "Palo Alto",
+      "ticker": "PANW",
+      "sector": "AI/소프트웨어",
+      "close": 530.78,
+      "chg_pct": 1.5,
+      "vol_surge": 0.2,
+      "streak": 3,
+      "hist5": [
+        0.88,
+        -0.17,
+        1.52,
+        3.0,
+        1.5
+      ],
+      "momentum": 9.8
+    },
+    {
+      "name": "Okta",
+      "ticker": "OKTA",
+      "sector": "AI/소프트웨어",
+      "close": 257.53,
+      "chg_pct": 1.37,
+      "vol_surge": 0.2,
+      "streak": 4,
+      "hist5": [
+        -0.26,
+        0.22,
+        4.99,
+        4.76,
+        1.37
+      ],
+      "momentum": 11.5
+    },
+    {
+      "name": "SentinelOne",
+      "ticker": "S",
+      "sector": "AI/소프트웨어",
+      "close": 39.95,
+      "chg_pct": 1.37,
+      "vol_surge": 0.2,
+      "streak": 6,
+      "hist5": [
+        0.73,
+        0.75,
+        5.02,
+        7.74,
+        1.37
+      ],
+      "momentum": 13.5
+    },
+    {
+      "name": "Fortinet",
+      "ticker": "FTNT",
+      "sector": "AI/소프트웨어",
+      "close": 217.57,
+      "chg_pct": 1.28,
+      "vol_surge": 0.1,
+      "streak": 10,
+      "hist5": [
+        1.37,
+        0.32,
+        2.57,
+        3.27,
+        1.28
+      ],
+      "momentum": 13.0
+    },
+    {
+      "name": "Cloudflare",
+      "ticker": "NET",
+      "sector": "AI/소프트웨어",
+      "close": 421.68,
+      "chg_pct": 1.12,
+      "vol_surge": 0.2,
+      "streak": 3,
+      "hist5": [
+        0.39,
+        -0.78,
+        0.94,
+        4.9,
+        1.12
+      ],
+      "momentum": 9.0
+    },
+    {
+      "name": "MongoDB",
+      "ticker": "MDB",
+      "sector": "AI/소프트웨어",
+      "close": 287.14,
+      "chg_pct": 0.62,
+      "vol_surge": 0.1,
       "streak": 2,
       "hist5": [
-        -1.04,
-        2.79,
-        -0.8,
-        0.79,
-        0.96
+        -0.02,
+        0.01,
+        -0.88,
+        2.04,
+        0.62
       ],
-      "momentum": 10.7
+      "momentum": 5.6
+    },
+    {
+      "name": "Robinhood",
+      "ticker": "HOOD",
+      "sector": "금융/핀테크",
+      "close": 70.67,
+      "chg_pct": 0.55,
+      "vol_surge": 0.2,
+      "streak": 1,
+      "hist5": [
+        1.16,
+        -3.67,
+        -2.38,
+        -2.48,
+        0.55
+      ],
+      "momentum": 3.9
+    },
+    {
+      "name": "SanDisk",
+      "ticker": "SNDK",
+      "sector": "반도체",
+      "close": 86.01,
+      "chg_pct": 0.54,
+      "vol_surge": 0.2,
+      "streak": 1,
+      "hist5": [
+        0.17,
+        0.27,
+        -1.35,
+        -1.12,
+        0.54
+      ],
+      "momentum": 3.9
+    },
+    {
+      "name": "Copart",
+      "ticker": "CPRT",
+      "sector": "소비재/유통",
+      "close": 33.8,
+      "chg_pct": 0.42,
+      "vol_surge": 0.1,
+      "streak": 1,
+      "hist5": [
+        0.92,
+        -0.53,
+        0.38,
+        -1.26,
+        0.42
+      ],
+      "momentum": 3.2
     }
   ],
   "nasdaq_down": [
@@ -784,4107 +272,1971 @@
       "name": "ChargePoint",
       "ticker": "CHPT",
       "sector": "전기차/에너지",
-      "close": 11.98,
-      "chg_pct": -4.31,
-      "vol_surge": 0.8,
-      "streak": -1,
+      "close": 11.4,
+      "chg_pct": -4.88,
+      "vol_surge": 0.1,
+      "streak": -2,
       "hist5": [
-        -0.55,
         0.39,
         -4.16,
         2.45,
-        -4.31
+        -4.31,
+        -4.88
       ],
-      "momentum": -7.4
+      "momentum": -13.4
     },
     {
-      "name": "eBay",
-      "ticker": "EBAY",
-      "sector": "소비재/유통",
-      "close": 95.34,
-      "chg_pct": -3.56,
-      "vol_surge": 0.9,
-      "streak": -1,
-      "hist5": [
-        -2.8,
-        0.24,
-        -1.09,
-        1.43,
-        -3.56
-      ],
-      "momentum": -5.5
-    },
-    {
-      "name": "Coinbase",
-      "ticker": "COIN",
-      "sector": "금융/핀테크",
-      "close": 93.3,
-      "chg_pct": -3.22,
-      "vol_surge": 1.0,
-      "streak": -3,
-      "hist5": [
-        1.18,
-        3.55,
-        -3.58,
-        -1.71,
-        -3.22
-      ],
-      "momentum": -8.4
-    },
-    {
-      "name": "DraftKings",
-      "ticker": "DKNG",
-      "sector": "AI/소프트웨어",
-      "close": 17.35,
-      "chg_pct": -3.07,
-      "vol_surge": 1.1,
-      "streak": -2,
+      "name": "Plug Power",
+      "ticker": "PLUG",
+      "sector": "전기차/에너지",
+      "close": 1.03,
+      "chg_pct": -2.36,
+      "vol_surge": 0.1,
+      "streak": -5,
       "hist5": [
         0.0,
-        2.61,
-        1.3,
-        -0.17,
-        -3.07
+        -2.7,
+        -0.93,
+        -0.93,
+        -2.36
       ],
-      "momentum": -5.7
+      "momentum": -14.3
     },
     {
-      "name": "Lam Research",
-      "ticker": "LRCX",
-      "sector": "반도체",
-      "close": 175.84,
-      "chg_pct": -2.97,
-      "vol_surge": 1.1,
-      "streak": -2,
+      "name": "Expedia",
+      "ticker": "EXPE",
+      "sector": "소비재/유통",
+      "close": 225.9,
+      "chg_pct": -1.76,
+      "vol_surge": 0.0,
+      "streak": -4,
       "hist5": [
-        0.67,
-        -1.23,
-        3.84,
-        -2.53,
-        -2.97
+        1.2,
+        -1.07,
+        -0.35,
+        -1.11,
+        -1.76
       ],
-      "momentum": -5.5
+      "momentum": -11.5
     },
     {
-      "name": "Robinhood",
-      "ticker": "HOOD",
-      "sector": "금융/핀테크",
-      "close": 70.28,
-      "chg_pct": -2.48,
-      "vol_surge": 0.9,
+      "name": "Airbnb",
+      "ticker": "ABNB",
+      "sector": "소비재/유통",
+      "close": 178.83,
+      "chg_pct": -1.58,
+      "vol_surge": 0.1,
+      "streak": -4,
+      "hist5": [
+        0.56,
+        -1.18,
+        -0.18,
+        -0.23,
+        -1.58
+      ],
+      "momentum": -10.8
+    },
+    {
+      "name": "Starbucks",
+      "ticker": "SBUX",
+      "sector": "소비재/유통",
+      "close": 105.71,
+      "chg_pct": -1.55,
+      "vol_surge": 0.1,
       "streak": -3,
       "hist5": [
-        0.6,
-        1.16,
-        -3.67,
-        -2.38,
-        -2.48
+        1.2,
+        1.15,
+        -0.06,
+        -0.42,
+        -1.55
       ],
-      "momentum": -7.4
+      "momentum": -8.7
     },
     {
-      "name": "NVIDIA",
-      "ticker": "NVDA",
-      "sector": "반도체",
-      "close": 136.67,
-      "chg_pct": -2.46,
-      "vol_surge": 1.0,
-      "streak": -2,
-      "hist5": [
-        4.36,
-        0.72,
-        0.01,
-        -1.23,
-        -2.46
-      ],
-      "momentum": -4.9
-    },
-    {
-      "name": "Cadence",
-      "ticker": "CDNS",
-      "sector": "AI/소프트웨어",
-      "close": 272.15,
-      "chg_pct": -2.46,
-      "vol_surge": 1.0,
-      "streak": -1,
-      "hist5": [
-        0.35,
-        0.34,
-        -0.43,
-        0.22,
-        -2.46
-      ],
-      "momentum": -2.9
-    },
-    {
-      "name": "Arm Holdings",
-      "ticker": "ARM",
-      "sector": "반도체",
-      "close": 175.4,
-      "chg_pct": -2.44,
-      "vol_surge": 1.0,
-      "streak": -2,
-      "hist5": [
-        0.25,
-        -1.5,
-        1.26,
-        -3.92,
-        -2.44
-      ],
-      "momentum": -4.9
-    },
-    {
-      "name": "Meta",
-      "ticker": "META",
+      "name": "Super Micro",
+      "ticker": "SMCI",
       "sector": "빅테크",
-      "close": 705.19,
-      "chg_pct": -2.34,
-      "vol_surge": 1.4,
+      "close": 25.74,
+      "chg_pct": -1.27,
+      "vol_surge": 0.1,
+      "streak": -4,
+      "hist5": [
+        1.02,
+        -3.43,
+        -1.46,
+        -1.03,
+        -1.27
+      ],
+      "momentum": -10.1
+    },
+    {
+      "name": "PayPal",
+      "ticker": "PYPL",
+      "sector": "금융/핀테크",
+      "close": 55.16,
+      "chg_pct": -1.22,
+      "vol_surge": 0.2,
+      "streak": -4,
+      "hist5": [
+        1.33,
+        -0.63,
+        -0.56,
+        -1.15,
+        -1.22
+      ],
+      "momentum": -9.6
+    },
+    {
+      "name": "ON Semi",
+      "ticker": "ON",
+      "sector": "반도체",
+      "close": 65.72,
+      "chg_pct": -1.2,
+      "vol_surge": 0.1,
       "streak": -3,
       "hist5": [
-        -0.25,
-        0.91,
-        -1.06,
-        -0.97,
-        -2.34
-      ],
-      "momentum": -5.1
-    },
-    {
-      "name": "Applied Materials",
-      "ticker": "AMAT",
-      "sector": "반도체",
-      "close": 291.13,
-      "chg_pct": -2.32,
-      "vol_surge": 1.0,
-      "streak": -2,
-      "hist5": [
-        0.72,
+        -0.48,
+        0.29,
+        -2.37,
         -1.52,
-        2.17,
-        -1.96,
-        -2.32
+        -1.2
       ],
-      "momentum": -4.6
-    },
-    {
-      "name": "ANSYS",
-      "ticker": "ANSS",
-      "sector": "AI/소프트웨어",
-      "close": 7.84,
-      "chg_pct": -2.24,
-      "vol_surge": 0.7,
-      "streak": -1,
-      "hist5": [
-        -10.84,
-        -2.78,
-        1.82,
-        2.56,
-        -2.24
-      ],
-      "momentum": -3.7
+      "momentum": -8.0
     },
     {
       "name": "Enphase",
       "ticker": "ENPH",
       "sector": "전기차/에너지",
-      "close": 21.63,
-      "chg_pct": -2.22,
-      "vol_surge": 1.1,
-      "streak": -2,
+      "close": 21.38,
+      "chg_pct": -1.18,
+      "vol_surge": 0.1,
+      "streak": -3,
       "hist5": [
-        -0.14,
         1.4,
         3.17,
         -1.47,
-        -2.22
+        -2.22,
+        -1.18
       ],
-      "momentum": -4.0
+      "momentum": -8.0
     },
     {
-      "name": "Microchip Tech",
-      "ticker": "MCHP",
-      "sector": "반도체",
-      "close": 65.9,
-      "chg_pct": -2.18,
-      "vol_surge": 0.6,
+      "name": "O'Reilly Auto",
+      "ticker": "ORLY",
+      "sector": "소비재/유통",
+      "close": 88.75,
+      "chg_pct": -1.15,
+      "vol_surge": 0.0,
       "streak": -2,
       "hist5": [
+        1.15,
         1.07,
-        0.67,
-        1.1,
-        -0.98,
-        -2.18
+        0.23,
+        -1.17,
+        -1.15
       ],
-      "momentum": -6.0
+      "momentum": -6.3
     },
     {
-      "name": "PepsiCo",
-      "ticker": "PEP",
-      "sector": "소비재/유통",
-      "close": 138.78,
-      "chg_pct": -2.16,
-      "vol_surge": 1.2,
-      "streak": -1,
+      "name": "Fastenal",
+      "ticker": "FAST",
+      "sector": "미디어/통신",
+      "close": 51.27,
+      "chg_pct": -1.12,
+      "vol_surge": 0.1,
+      "streak": -3,
       "hist5": [
-        0.35,
-        1.6,
-        -0.42,
-        0.36,
-        -2.16
+        0.71,
+        0.17,
+        -0.23,
+        -1.05,
+        -1.12
       ],
-      "momentum": -1.5
-    }
-  ],
-  "kospi_sectors": [
-    {
-      "sector": "바이오/제약",
-      "avg_chg": 3.75,
-      "stocks": [
-        {
-          "name": "오리엔트바이오",
-          "ticker": "311690.KS",
-          "sector": "바이오/제약",
-          "close": 4100.0,
-          "chg_pct": 12.79,
-          "vol_surge": 4.7,
-          "streak": 3,
-          "hist5": [
-            0.67,
-            -0.5,
-            9.18,
-            11.16,
-            12.79
-          ],
-          "momentum": 44.8
-        },
-        {
-          "name": "삼성바이오로직스",
-          "ticker": "207940.KS",
-          "sector": "바이오/제약",
-          "close": 1591000.0,
-          "chg_pct": 8.45,
-          "vol_surge": 2.5,
-          "streak": 3,
-          "hist5": [
-            2.49,
-            -0.97,
-            2.66,
-            0.2,
-            8.45
-          ],
-          "momentum": 32.9
-        },
-        {
-          "name": "SK바이오사이언스",
-          "ticker": "302440.KS",
-          "sector": "바이오/제약",
-          "close": 39600.0,
-          "chg_pct": 5.46,
-          "vol_surge": 2.6,
-          "streak": 3,
-          "hist5": [
-            1.73,
-            -3.15,
-            0.81,
-            0.81,
-            5.46
-          ],
-          "momentum": 27.3
-        },
-        {
-          "name": "셀트리온",
-          "ticker": "068270.KS",
-          "sector": "바이오/제약",
-          "close": 232500.0,
-          "chg_pct": 3.56,
-          "vol_surge": 1.6,
-          "streak": 3,
-          "hist5": [
-            1.17,
-            -1.85,
-            4.72,
-            1.13,
-            3.56
-          ],
-          "momentum": 19.5
-        },
-        {
-          "name": "유한양행",
-          "ticker": "000100.KS",
-          "sector": "바이오/제약",
-          "close": 78000.0,
-          "chg_pct": 2.77,
-          "vol_surge": 1.5,
-          "streak": 3,
-          "hist5": [
-            -0.4,
-            -2.12,
-            0.95,
-            1.88,
-            2.77
-          ],
-          "momentum": 17.5
-        },
-        {
-          "name": "한미약품",
-          "ticker": "128940.KS",
-          "sector": "바이오/제약",
-          "close": 451500.0,
-          "chg_pct": 2.61,
-          "vol_surge": 1.1,
-          "streak": 1,
-          "hist5": [
-            -0.33,
-            -1.0,
-            0.68,
-            -1.46,
-            2.61
-          ],
-          "momentum": 11.6
-        },
-        {
-          "name": "SK바이오팜",
-          "ticker": "326030.KS",
-          "sector": "바이오/제약",
-          "close": 91100.0,
-          "chg_pct": 2.13,
-          "vol_surge": 1.4,
-          "streak": 3,
-          "hist5": [
-            0.23,
-            -2.96,
-            3.05,
-            1.59,
-            2.13
-          ],
-          "momentum": 15.9
-        },
-        {
-          "name": "휴젤",
-          "ticker": "145020.KS",
-          "sector": "바이오/제약",
-          "close": 207000.0,
-          "chg_pct": 1.47,
-          "vol_surge": 0.8,
-          "streak": 3,
-          "hist5": [
-            1.0,
-            -3.21,
-            2.81,
-            1.24,
-            1.47
-          ],
-          "momentum": 12.1
-        },
-        {
-          "name": "종근당",
-          "ticker": "185750.KS",
-          "sector": "바이오/제약",
-          "close": 65000.0,
-          "chg_pct": 1.4,
-          "vol_surge": 1.9,
-          "streak": 1,
-          "hist5": [
-            -0.47,
-            -0.16,
-            0.78,
-            -0.62,
-            1.4
-          ],
-          "momentum": 12.4
-        },
-        {
-          "name": "한올바이오파마",
-          "ticker": "009420.KS",
-          "sector": "바이오/제약",
-          "close": 62500.0,
-          "chg_pct": 0.48,
-          "vol_surge": 1.1,
-          "streak": 3,
-          "hist5": [
-            1.23,
-            -0.52,
-            0.35,
-            7.99,
-            0.48
-          ],
-          "momentum": 11.4
-        },
-        {
-          "name": "계양전기",
-          "ticker": "012200.KS",
-          "sector": "바이오/제약",
-          "close": 3040.0,
-          "chg_pct": 0.16,
-          "vol_surge": 0.6,
-          "streak": 2,
-          "hist5": [
-            -0.49,
-            0.17,
-            -1.82,
-            2.02,
-            0.16
-          ],
-          "momentum": 6.7
-        }
-      ]
+      "momentum": -7.8
     },
     {
-      "sector": "게임/엔터",
-      "avg_chg": 2.84,
-      "stocks": [
-        {
-          "name": "하이브",
-          "ticker": "352820.KS",
-          "sector": "게임/엔터",
-          "close": 191700.0,
-          "chg_pct": 8.86,
-          "vol_surge": 2.5,
-          "streak": 2,
-          "hist5": [
-            0.57,
-            -0.34,
-            -1.7,
-            1.32,
-            8.86
-          ],
-          "momentum": 31.7
-        },
-        {
-          "name": "데브시스터즈",
-          "ticker": "194480.KS",
-          "sector": "게임/엔터",
-          "close": 10350.0,
-          "chg_pct": 4.23,
-          "vol_surge": 0.8,
-          "streak": 2,
-          "hist5": [
-            0.62,
-            0.1,
-            -2.15,
-            3.76,
-            4.23
-          ],
-          "momentum": 15.7
-        },
-        {
-          "name": "엔씨소프트",
-          "ticker": "036570.KS",
-          "sector": "게임/엔터",
-          "close": 190400.0,
-          "chg_pct": 1.87,
-          "vol_surge": 1.4,
-          "streak": 3,
-          "hist5": [
-            2.84,
-            -0.81,
-            0.55,
-            1.41,
-            1.87
-          ],
-          "momentum": 15.3
-        },
-        {
-          "name": "넷마블",
-          "ticker": "251270.KS",
-          "sector": "게임/엔터",
-          "close": 32800.0,
-          "chg_pct": 1.86,
-          "vol_surge": 1.4,
-          "streak": 3,
-          "hist5": [
-            2.91,
-            -0.47,
-            0.47,
-            1.26,
-            1.86
-          ],
-          "momentum": 15.3
-        },
-        {
-          "name": "크래프톤",
-          "ticker": "259960.KS",
-          "sector": "게임/엔터",
-          "close": 209500.0,
-          "chg_pct": 1.45,
-          "vol_surge": 0.8,
-          "streak": 3,
-          "hist5": [
-            2.6,
-            -1.99,
-            1.07,
-            3.72,
-            1.45
-          ],
-          "momentum": 12.1
-        },
-        {
-          "name": "펄어비스",
-          "ticker": "263750.KS",
-          "sector": "게임/엔터",
-          "close": 29600.0,
-          "chg_pct": 1.02,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            3.0,
-            -0.17,
-            -0.34,
-            1.03,
-            1.02
-          ],
-          "momentum": 9.6
-        },
-        {
-          "name": "넥슨게임즈",
-          "ticker": "225570.KS",
-          "sector": "게임/엔터",
-          "close": 8150.0,
-          "chg_pct": 0.62,
-          "vol_surge": 0.9,
-          "streak": 7,
-          "hist5": [
-            2.16,
-            4.49,
-            0.13,
-            2.27,
-            0.62
-          ],
-          "momentum": 14.8
-        }
-      ]
-    },
-    {
-      "sector": "이차전지",
-      "avg_chg": 2.1,
-      "stocks": [
-        {
-          "name": "에코프로비엠",
-          "ticker": "247540.KS",
-          "sector": "이차전지",
-          "close": 114800.0,
-          "chg_pct": 9.96,
-          "vol_surge": 3.4,
-          "streak": 3,
-          "hist5": [
-            -0.83,
-            -1.26,
-            2.65,
-            7.85,
-            9.96
-          ],
-          "momentum": 39.5
-        },
-        {
-          "name": "LG에너지솔루션",
-          "ticker": "373220.KS",
-          "sector": "이차전지",
-          "close": 367000.0,
-          "chg_pct": 3.53,
-          "vol_surge": 1.5,
-          "streak": 3,
-          "hist5": [
-            -0.29,
-            -3.15,
-            1.03,
-            3.65,
-            3.53
-          ],
-          "momentum": 19.1
-        },
-        {
-          "name": "포스코퓨처엠",
-          "ticker": "003670.KS",
-          "sector": "이차전지",
-          "close": 185800.0,
-          "chg_pct": 3.45,
-          "vol_surge": 1.4,
-          "streak": 3,
-          "hist5": [
-            -0.58,
-            -2.55,
-            0.36,
-            6.27,
-            3.45
-          ],
-          "momentum": 18.5
-        },
-        {
-          "name": "LG화학",
-          "ticker": "051910.KS",
-          "sector": "이차전지",
-          "close": 288000.0,
-          "chg_pct": 3.04,
-          "vol_surge": 2.4,
-          "streak": 3,
-          "hist5": [
-            -0.56,
-            -1.13,
-            2.29,
-            4.29,
-            3.04
-          ],
-          "momentum": 21.7
-        },
-        {
-          "name": "SK이노베이션",
-          "ticker": "096770.KS",
-          "sector": "이차전지",
-          "close": 99700.0,
-          "chg_pct": 2.78,
-          "vol_surge": 1.2,
-          "streak": 2,
-          "hist5": [
-            1.41,
-            -1.49,
-            -0.43,
-            5.55,
-            2.78
-          ],
-          "momentum": 14.4
-        },
-        {
-          "name": "삼성SDI",
-          "ticker": "006400.KS",
-          "sector": "이차전지",
-          "close": 473500.0,
-          "chg_pct": 0.64,
-          "vol_surge": 0.7,
-          "streak": 2,
-          "hist5": [
-            -2.15,
-            -0.93,
-            -1.64,
-            11.89,
-            0.64
-          ],
-          "momentum": 8.1
-        },
-        {
-          "name": "OCI홀딩스",
-          "ticker": "456040.KS",
-          "sector": "이차전지",
-          "close": 59000.0,
-          "chg_pct": 0.34,
-          "vol_surge": 0.7,
-          "streak": 2,
-          "hist5": [
-            0.54,
-            1.8,
-            -0.18,
-            3.89,
-            0.34
-          ],
-          "momentum": 7.5
-        },
-        {
-          "name": "에코앤드림",
-          "ticker": "272110.KS",
-          "sector": "이차전지",
-          "close": 21350.0,
-          "chg_pct": 0.23,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            -2.02,
-            -0.23,
-            -3.22,
-            1.19,
-            0.23
-          ],
-          "momentum": 8.1
-        },
-        {
-          "name": "SNT모티브",
-          "ticker": "064960.KS",
-          "sector": "이차전지",
-          "close": 26500.0,
-          "chg_pct": -0.56,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            1.14,
-            0.56,
-            -0.93,
-            0.19,
-            -0.56
-          ],
-          "momentum": 0.1
-        },
-        {
-          "name": "효성첨단소재",
-          "ticker": "298050.KS",
-          "sector": "이차전지",
-          "close": 183200.0,
-          "chg_pct": -2.45,
-          "vol_surge": 0.5,
-          "streak": -3,
-          "hist5": [
-            0.63,
-            0.94,
-            -1.3,
-            -1.42,
-            -2.45
-          ],
-          "momentum": -8.9
-        }
-      ]
-    },
-    {
-      "sector": "소재/에너지",
-      "avg_chg": 1.07,
-      "stocks": [
-        {
-          "name": "포스코인터내셔널",
-          "ticker": "047050.KS",
-          "sector": "소재/에너지",
-          "close": 58000.0,
-          "chg_pct": 5.65,
-          "vol_surge": 1.6,
-          "streak": 2,
-          "hist5": [
-            11.07,
-            -2.56,
-            0.0,
-            3.0,
-            5.65
-          ],
-          "momentum": 21.7
-        },
-        {
-          "name": "S-Oil",
-          "ticker": "010950.KS",
-          "sector": "소재/에너지",
-          "close": 99500.0,
-          "chg_pct": 1.12,
-          "vol_surge": 1.2,
-          "streak": 3,
-          "hist5": [
-            3.32,
-            -1.35,
-            1.05,
-            2.18,
-            1.12
-          ],
-          "momentum": 13.0
-        },
-        {
-          "name": "CJ",
-          "ticker": "001040.KS",
-          "sector": "소재/에너지",
-          "close": 124500.0,
-          "chg_pct": 0.0,
-          "vol_surge": 0.7,
-          "streak": -1,
-          "hist5": [
-            3.32,
-            -0.08,
-            -1.05,
-            1.14,
-            0.0
-          ],
-          "momentum": 0.8
-        },
-        {
-          "name": "GS",
-          "ticker": "078930.KS",
-          "sector": "소재/에너지",
-          "close": 70900.0,
-          "chg_pct": -2.48,
-          "vol_surge": 1.1,
-          "streak": -1,
-          "hist5": [
-            5.45,
-            -1.77,
-            -1.94,
-            2.68,
-            -2.48
-          ],
-          "momentum": -2.6
-        }
-      ]
-    },
-    {
-      "sector": "소재/철강/화학",
-      "avg_chg": 0.92,
-      "stocks": [
-        {
-          "name": "POSCO홀딩스",
-          "ticker": "005490.KS",
-          "sector": "소재/철강/화학",
-          "close": 292500.0,
-          "chg_pct": 3.54,
-          "vol_surge": 1.5,
-          "streak": 2,
-          "hist5": [
-            2.01,
-            -0.36,
-            -0.36,
-            1.99,
-            3.54
-          ],
-          "momentum": 17.1
-        },
-        {
-          "name": "롯데케미칼",
-          "ticker": "011170.KS",
-          "sector": "소재/철강/화학",
-          "close": 62000.0,
-          "chg_pct": 2.65,
-          "vol_surge": 1.2,
-          "streak": 6,
-          "hist5": [
-            0.36,
-            2.48,
-            3.46,
-            1.0,
-            2.65
-          ],
-          "momentum": 20.1
-        },
-        {
-          "name": "현대제철",
-          "ticker": "004020.KS",
-          "sector": "소재/철강/화학",
-          "close": 32550.0,
-          "chg_pct": 2.52,
-          "vol_surge": 1.1,
-          "streak": 2,
-          "hist5": [
-            2.09,
-            -0.47,
-            0.0,
-            0.47,
-            2.52
-          ],
-          "momentum": 13.4
-        },
-        {
-          "name": "고려아연",
-          "ticker": "010130.KS",
-          "sector": "소재/철강/화학",
-          "close": 969000.0,
-          "chg_pct": 1.79,
-          "vol_surge": 0.5,
-          "streak": 1,
-          "hist5": [
-            9.18,
-            -8.32,
-            0.51,
-            -3.45,
-            1.79
-          ],
-          "momentum": 7.6
-        },
-        {
-          "name": "금호석유",
-          "ticker": "011780.KS",
-          "sector": "소재/철강/화학",
-          "close": 116100.0,
-          "chg_pct": 0.87,
-          "vol_surge": 1.9,
-          "streak": 3,
-          "hist5": [
-            1.35,
-            -0.29,
-            5.84,
-            4.07,
-            0.87
-          ],
-          "momentum": 15.3
-        },
-        {
-          "name": "세방전지",
-          "ticker": "004490.KS",
-          "sector": "소재/철강/화학",
-          "close": 48050.0,
-          "chg_pct": 0.52,
-          "vol_surge": 1.6,
-          "streak": 2,
-          "hist5": [
-            1.8,
-            0.0,
-            -1.24,
-            0.42,
-            0.52
-          ],
-          "momentum": 11.4
-        },
-        {
-          "name": "CJ대한통운",
-          "ticker": "000120.KS",
-          "sector": "소재/철강/화학",
-          "close": 72600.0,
-          "chg_pct": -0.27,
-          "vol_surge": 0.9,
-          "streak": -1,
-          "hist5": [
-            1.91,
-            3.31,
-            -1.67,
-            3.26,
-            -0.27
-          ],
-          "momentum": 1.1
-        },
-        {
-          "name": "KCC",
-          "ticker": "002380.KS",
-          "sector": "소재/철강/화학",
-          "close": 447500.0,
-          "chg_pct": -1.0,
-          "vol_surge": 1.6,
-          "streak": -3,
-          "hist5": [
-            2.33,
-            1.85,
-            -1.81,
-            -1.85,
-            -1.0
-          ],
-          "momentum": -1.6
-        },
-        {
-          "name": "LS",
-          "ticker": "006260.KS",
-          "sector": "소재/철강/화학",
-          "close": 231000.0,
-          "chg_pct": -2.33,
-          "vol_surge": 0.4,
-          "streak": -1,
-          "hist5": [
-            5.62,
-            0.21,
-            -4.25,
-            4.88,
-            -2.33
-          ],
-          "momentum": -5.1
-        }
-      ]
-    },
-    {
-      "sector": "조선/해운/항공",
-      "avg_chg": 0.51,
-      "stocks": [
-        {
-          "name": "HMM",
-          "ticker": "011200.KS",
-          "sector": "조선/해운/항공",
-          "close": 24700.0,
-          "chg_pct": 4.22,
-          "vol_surge": 2.9,
-          "streak": 2,
-          "hist5": [
-            1.69,
-            -0.62,
-            -1.05,
-            0.21,
-            4.22
-          ],
-          "momentum": 24.0
-        },
-        {
-          "name": "성창기업지주",
-          "ticker": "000180.KS",
-          "sector": "조선/해운/항공",
-          "close": 5740.0,
-          "chg_pct": 0.7,
-          "vol_surge": 1.2,
-          "streak": 3,
-          "hist5": [
-            0.17,
-            -1.75,
-            0.18,
-            1.06,
-            0.7
-          ],
-          "momentum": 12.2
-        },
-        {
-          "name": "한화오션",
-          "ticker": "042660.KS",
-          "sector": "조선/해운/항공",
-          "close": 52900.0,
-          "chg_pct": 0.57,
-          "vol_surge": 0.7,
-          "streak": 2,
-          "hist5": [
-            1.54,
-            -1.14,
-            -3.64,
-            4.57,
-            0.57
-          ],
-          "momentum": 7.9
-        },
-        {
-          "name": "삼성중공업",
-          "ticker": "010140.KS",
-          "sector": "조선/해운/항공",
-          "close": 15910.0,
-          "chg_pct": 0.25,
-          "vol_surge": 0.6,
-          "streak": 2,
-          "hist5": [
-            0.44,
-            -1.74,
-            -4.29,
-            4.61,
-            0.25
-          ],
-          "momentum": 6.9
-        },
-        {
-          "name": "HD한국조선해양",
-          "ticker": "009540.KS",
-          "sector": "조선/해운/항공",
-          "close": 273500.0,
-          "chg_pct": 0.18,
-          "vol_surge": 0.7,
-          "streak": 2,
-          "hist5": [
-            2.63,
-            -0.73,
-            -1.66,
-            2.25,
-            0.18
-          ],
-          "momentum": 7.2
-        },
-        {
-          "name": "아시아나항공",
-          "ticker": "020560.KS",
-          "sector": "조선/해운/항공",
-          "close": 8550.0,
-          "chg_pct": 0.0,
-          "vol_surge": 1.0,
-          "streak": -10,
-          "hist5": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ],
-          "momentum": -6.0
-        },
-        {
-          "name": "HD현대",
-          "ticker": "267250.KS",
-          "sector": "조선/해운/항공",
-          "close": 156700.0,
-          "chg_pct": -0.32,
-          "vol_surge": 0.7,
-          "streak": -1,
-          "hist5": [
-            3.66,
-            1.7,
-            -2.06,
-            3.22,
-            -0.32
-          ],
-          "momentum": 0.2
-        },
-        {
-          "name": "대한항공",
-          "ticker": "003490.KS",
-          "sector": "조선/해운/항공",
-          "close": 29700.0,
-          "chg_pct": -0.34,
-          "vol_surge": 1.4,
-          "streak": -1,
-          "hist5": [
-            0.0,
-            -1.01,
-            -0.17,
-            1.19,
-            -0.34
-          ],
-          "momentum": 2.9
-        },
-        {
-          "name": "현대중공업",
-          "ticker": "329180.KS",
-          "sector": "조선/해운/항공",
-          "close": 281000.0,
-          "chg_pct": -0.71,
-          "vol_surge": 1.1,
-          "streak": -1,
-          "hist5": [
-            0.89,
-            -1.42,
-            -2.51,
-            4.24,
-            -0.71
-          ],
-          "momentum": 1.0
-        }
-      ]
-    },
-    {
-      "sector": "IT/플랫폼",
-      "avg_chg": 0.47,
-      "stocks": [
-        {
-          "name": "카카오페이",
-          "ticker": "293490.KS",
-          "sector": "IT/플랫폼",
-          "close": 13480.0,
-          "chg_pct": 4.74,
-          "vol_surge": 1.7,
-          "streak": 3,
-          "hist5": [
-            0.59,
-            -0.92,
-            6.61,
-            2.31,
-            4.74
-          ],
-          "momentum": 22.3
-        },
-        {
-          "name": "삼성SDS",
-          "ticker": "018260.KS",
-          "sector": "IT/플랫폼",
-          "close": 298000.0,
-          "chg_pct": 0.85,
-          "vol_surge": 1.3,
-          "streak": 1,
-          "hist5": [
-            -1.02,
-            5.52,
-            -0.82,
-            -2.64,
-            0.85
-          ],
-          "momentum": 8.9
-        },
-        {
-          "name": "카카오",
-          "ticker": "035720.KS",
-          "sector": "IT/플랫폼",
-          "close": 31600.0,
-          "chg_pct": 0.8,
-          "vol_surge": 1.4,
-          "streak": 2,
-          "hist5": [
-            0.99,
-            0.65,
-            -0.49,
-            1.95,
-            0.8
-          ],
-          "momentum": 11.2
-        },
-        {
-          "name": "카카오뱅크",
-          "ticker": "950170.KS",
-          "sector": "IT/플랫폼",
-          "close": 3965.0,
-          "chg_pct": -0.13,
-          "vol_surge": 0.1,
-          "streak": -1,
-          "hist5": [
-            -0.63,
-            -0.89,
-            0.26,
-            2.06,
-            -0.13
-          ],
-          "momentum": -1.9
-        },
-        {
-          "name": "LG디스플레이",
-          "ticker": "034220.KS",
-          "sector": "IT/플랫폼",
-          "close": 7030.0,
-          "chg_pct": -0.14,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            0.72,
-            0.57,
-            -1.85,
-            2.18,
-            -0.14
-          ],
-          "momentum": 1.7
-        },
-        {
-          "name": "LG전자",
-          "ticker": "066570.KS",
-          "sector": "IT/플랫폼",
-          "close": 168200.0,
-          "chg_pct": -1.18,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            0.54,
-            5.52,
-            -4.39,
-            0.12,
-            -1.18
-          ],
-          "momentum": -1.2
-        },
-        {
-          "name": "NAVER",
-          "ticker": "035420.KS",
-          "sector": "IT/플랫폼",
-          "close": 155100.0,
-          "chg_pct": -1.65,
-          "vol_surge": 1.5,
-          "streak": -1,
-          "hist5": [
-            0.64,
-            1.08,
-            -2.46,
-            2.01,
-            -1.65
-          ],
-          "momentum": 0.7
-        }
-      ]
-    },
-    {
-      "sector": "지주/기타",
-      "avg_chg": 0.34,
-      "stocks": [
-        {
-          "name": "CJ제일제당",
-          "ticker": "097950.KS",
-          "sector": "지주/기타",
-          "close": 190300.0,
-          "chg_pct": 1.71,
-          "vol_surge": 1.8,
-          "streak": 2,
-          "hist5": [
-            2.06,
-            -1.38,
-            -0.16,
-            1.14,
-            1.71
-          ],
-          "momentum": 14.6
-        },
-        {
-          "name": "농심",
-          "ticker": "004370.KS",
-          "sector": "지주/기타",
-          "close": 366000.0,
-          "chg_pct": 0.83,
-          "vol_surge": 1.2,
-          "streak": 3,
-          "hist5": [
-            2.33,
-            -1.42,
-            4.62,
-            0.28,
-            0.83
-          ],
-          "momentum": 12.5
-        },
-        {
-          "name": "LG",
-          "ticker": "003550.KS",
-          "sector": "지주/기타",
-          "close": 105600.0,
-          "chg_pct": 0.48,
-          "vol_surge": 1.0,
-          "streak": 1,
-          "hist5": [
-            2.01,
-            1.41,
-            -1.57,
-            -1.22,
-            0.48
-          ],
-          "momentum": 7.0
-        },
-        {
-          "name": "한화솔루션",
-          "ticker": "009830.KS",
-          "sector": "지주/기타",
-          "close": 27300.0,
-          "chg_pct": 0.37,
-          "vol_surge": 1.1,
-          "streak": 3,
-          "hist5": [
-            0.0,
-            -0.67,
-            1.79,
-            19.82,
-            0.37
-          ],
-          "momentum": 11.1
-        },
-        {
-          "name": "오리온",
-          "ticker": "271560.KS",
-          "sector": "지주/기타",
-          "close": 118900.0,
-          "chg_pct": 0.34,
-          "vol_surge": 0.8,
-          "streak": 3,
-          "hist5": [
-            1.47,
-            -1.02,
-            1.12,
-            0.77,
-            0.34
-          ],
-          "momentum": 9.9
-        },
-        {
-          "name": "메리츠금융지주",
-          "ticker": "138040.KS",
-          "sector": "지주/기타",
-          "close": 138400.0,
-          "chg_pct": -0.22,
-          "vol_surge": 1.4,
-          "streak": -1,
-          "hist5": [
-            4.48,
-            -1.33,
-            0.6,
-            3.28,
-            -0.22
-          ],
-          "momentum": 3.2
-        },
-        {
-          "name": "SK",
-          "ticker": "034730.KS",
-          "sector": "지주/기타",
-          "close": 520000.0,
-          "chg_pct": -1.14,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            1.71,
-            -0.75,
-            -4.14,
-            3.34,
-            -1.14
-          ],
-          "momentum": -1.1
-        }
-      ]
-    },
-    {
-      "sector": "통신/건설/유통",
-      "avg_chg": 0.12,
-      "stocks": [
-        {
-          "name": "이마트",
-          "ticker": "139480.KS",
-          "sector": "통신/건설/유통",
-          "close": 77200.0,
-          "chg_pct": 4.18,
-          "vol_surge": 2.5,
-          "streak": 7,
-          "hist5": [
-            1.99,
-            0.14,
-            0.28,
-            2.63,
-            4.18
-          ],
-          "momentum": 28.4
-        },
-        {
-          "name": "GS리테일",
-          "ticker": "007070.KS",
-          "sector": "통신/건설/유통",
-          "close": 21850.0,
-          "chg_pct": 3.55,
-          "vol_surge": 1.7,
-          "streak": 2,
-          "hist5": [
-            2.63,
-            -1.63,
-            -0.24,
-            0.24,
-            3.55
-          ],
-          "momentum": 17.9
-        },
-        {
-          "name": "BGF리테일",
-          "ticker": "282330.KS",
-          "sector": "통신/건설/유통",
-          "close": 143900.0,
-          "chg_pct": 3.45,
-          "vol_surge": 0.9,
-          "streak": 1,
-          "hist5": [
-            3.96,
-            -2.11,
-            0.29,
-            -0.14,
-            3.45
-          ],
-          "momentum": 12.5
-        },
-        {
-          "name": "신세계",
-          "ticker": "004170.KS",
-          "sector": "통신/건설/유통",
-          "close": 291000.0,
-          "chg_pct": 1.39,
-          "vol_surge": 0.6,
-          "streak": 2,
-          "hist5": [
-            3.97,
-            -0.87,
-            -2.45,
-            3.05,
-            1.39
-          ],
-          "momentum": 9.2
-        },
-        {
-          "name": "롯데쇼핑",
-          "ticker": "023530.KS",
-          "sector": "통신/건설/유통",
-          "close": 75900.0,
-          "chg_pct": 0.8,
-          "vol_surge": 0.8,
-          "streak": 2,
-          "hist5": [
-            2.71,
-            -1.59,
-            -0.67,
-            1.76,
-            0.8
-          ],
-          "momentum": 8.8
-        },
-        {
-          "name": "현대백화점",
-          "ticker": "069960.KS",
-          "sector": "통신/건설/유통",
-          "close": 81100.0,
-          "chg_pct": 0.37,
-          "vol_surge": 0.8,
-          "streak": 2,
-          "hist5": [
-            3.68,
-            -0.86,
-            -1.48,
-            1.25,
-            0.37
-          ],
-          "momentum": 7.9
-        },
-        {
-          "name": "SK텔레콤",
-          "ticker": "017670.KS",
-          "sector": "통신/건설/유통",
-          "close": 74500.0,
-          "chg_pct": 0.0,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            0.68,
-            3.4,
-            -2.63,
-            0.68,
-            0.0
-          ],
-          "momentum": 1.2
-        },
-        {
-          "name": "한화",
-          "ticker": "000880.KS",
-          "sector": "통신/건설/유통",
-          "close": 98100.0,
-          "chg_pct": -1.21,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            1.45,
-            -0.82,
-            -4.73,
-            7.12,
-            -1.21
-          ],
-          "momentum": -1.2
-        },
-        {
-          "name": "LG유플러스",
-          "ticker": "032640.KS",
-          "sector": "통신/건설/유통",
-          "close": 14960.0,
-          "chg_pct": -1.25,
-          "vol_surge": 1.7,
-          "streak": -1,
-          "hist5": [
-            1.97,
-            0.47,
-            -0.07,
-            0.66,
-            -1.25
-          ],
-          "momentum": 2.3
-        },
-        {
-          "name": "KT",
-          "ticker": "030200.KS",
-          "sector": "통신/건설/유통",
-          "close": 47000.0,
-          "chg_pct": -1.36,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            1.07,
-            0.74,
-            -0.42,
-            0.42,
-            -1.36
-          ],
-          "momentum": -0.7
-        },
-        {
-          "name": "대우건설",
-          "ticker": "047040.KS",
-          "sector": "통신/건설/유통",
-          "close": 11720.0,
-          "chg_pct": -2.09,
-          "vol_surge": 0.7,
-          "streak": -1,
-          "hist5": [
-            3.8,
-            1.19,
-            -4.87,
-            5.74,
-            -2.09
-          ],
-          "momentum": -3.4
-        },
-        {
-          "name": "현대건설",
-          "ticker": "000720.KS",
-          "sector": "통신/건설/유통",
-          "close": 90800.0,
-          "chg_pct": -2.68,
-          "vol_surge": 0.6,
-          "streak": -1,
-          "hist5": [
-            8.55,
-            -0.98,
-            -2.76,
-            6.02,
-            -2.68
-          ],
-          "momentum": -5.0
-        },
-        {
-          "name": "삼성물산",
-          "ticker": "028260.KS",
-          "sector": "통신/건설/유통",
-          "close": 299000.0,
-          "chg_pct": -3.55,
-          "vol_surge": 1.3,
-          "streak": -3,
-          "hist5": [
-            1.59,
-            0.78,
-            -2.02,
-            -1.43,
-            -3.55
-          ],
-          "momentum": -7.9
-        }
-      ]
-    },
-    {
-      "sector": "자동차/부품",
-      "avg_chg": -0.31,
-      "stocks": [
-        {
-          "name": "금호타이어",
-          "ticker": "073240.KS",
-          "sector": "자동차/부품",
-          "close": 5460.0,
-          "chg_pct": 1.11,
-          "vol_surge": 2.2,
-          "streak": 3,
-          "hist5": [
-            1.74,
-            -0.57,
-            0.38,
-            3.05,
-            1.11
-          ],
-          "momentum": 17.0
-        },
-        {
-          "name": "현대위아",
-          "ticker": "011210.KS",
-          "sector": "자동차/부품",
-          "close": 55100.0,
-          "chg_pct": 1.1,
-          "vol_surge": 1.1,
-          "streak": 2,
-          "hist5": [
-            1.11,
-            0.73,
-            -1.82,
-            0.93,
-            1.1
-          ],
-          "momentum": 10.6
-        },
-        {
-          "name": "에이치디씨",
-          "ticker": "010820.KS",
-          "sector": "자동차/부품",
-          "close": 4650.0,
-          "chg_pct": 0.65,
-          "vol_surge": 0.6,
-          "streak": 2,
-          "hist5": [
-            1.47,
-            -1.56,
-            -1.59,
-            6.45,
-            0.65
-          ],
-          "momentum": 7.7
-        },
-        {
-          "name": "현대모비스",
-          "ticker": "012330.KS",
-          "sector": "자동차/부품",
-          "close": 462500.0,
-          "chg_pct": -0.11,
-          "vol_surge": 0.6,
-          "streak": -1,
-          "hist5": [
-            -1.33,
-            3.6,
-            -2.17,
-            2.77,
-            -0.11
-          ],
-          "momentum": 0.2
-        },
-        {
-          "name": "만도",
-          "ticker": "204320.KS",
-          "sector": "자동차/부품",
-          "close": 47350.0,
-          "chg_pct": -0.11,
-          "vol_surge": 0.4,
-          "streak": -1,
-          "hist5": [
-            0.33,
-            1.65,
-            -0.76,
-            3.38,
-            -0.11
-          ],
-          "momentum": -0.6
-        },
-        {
-          "name": "현대차",
-          "ticker": "005380.KS",
-          "sector": "자동차/부품",
-          "close": 317500.0,
-          "chg_pct": -0.16,
-          "vol_surge": 0.5,
-          "streak": -1,
-          "hist5": [
-            0.16,
-            3.16,
-            -4.75,
-            2.25,
-            -0.16
-          ],
-          "momentum": -0.3
-        },
-        {
-          "name": "기아",
-          "ticker": "000270.KS",
-          "sector": "자동차/부품",
-          "close": 108700.0,
-          "chg_pct": -0.37,
-          "vol_surge": 0.5,
-          "streak": -1,
-          "hist5": [
-            2.71,
-            1.46,
-            -2.33,
-            0.18,
-            -0.37
-          ],
-          "momentum": -0.7
-        },
-        {
-          "name": "한온시스템",
-          "ticker": "018880.KS",
-          "sector": "자동차/부품",
-          "close": 3900.0,
-          "chg_pct": -1.14,
-          "vol_surge": 0.4,
-          "streak": -1,
-          "hist5": [
-            5.8,
-            -1.91,
-            0.91,
-            1.54,
-            -1.14
-          ],
-          "momentum": -2.7
-        },
-        {
-          "name": "한국타이어",
-          "ticker": "161390.KS",
-          "sector": "자동차/부품",
-          "close": 64500.0,
-          "chg_pct": -1.83,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            0.93,
-            0.15,
-            -0.31,
-            0.77,
-            -1.83
-          ],
-          "momentum": -1.7
-        },
-        {
-          "name": "한국타이어앤테크놀로지",
-          "ticker": "000240.KS",
-          "sector": "자동차/부품",
-          "close": 21400.0,
-          "chg_pct": -2.28,
-          "vol_surge": 0.7,
-          "streak": -4,
-          "hist5": [
-            1.29,
-            -2.34,
-            -1.09,
-            -3.52,
-            -2.28
-          ],
-          "momentum": -9.8
-        }
-      ]
-    },
-    {
-      "sector": "금융/보험",
-      "avg_chg": -1.14,
-      "stocks": [
-        {
-          "name": "한국금융지주",
-          "ticker": "071050.KS",
-          "sector": "금융/보험",
-          "close": 154100.0,
-          "chg_pct": 0.78,
-          "vol_surge": 1.0,
-          "streak": 2,
-          "hist5": [
-            2.5,
-            0.95,
-            -1.81,
-            4.37,
-            0.78
-          ],
-          "momentum": 9.6
-        },
-        {
-          "name": "삼성화재",
-          "ticker": "000810.KS",
-          "sector": "금융/보험",
-          "close": 604000.0,
-          "chg_pct": 0.33,
-          "vol_surge": 0.9,
-          "streak": 1,
-          "hist5": [
-            2.74,
-            -0.17,
-            0.84,
-            -0.17,
-            0.33
-          ],
-          "momentum": 6.3
-        },
-        {
-          "name": "DGB금융",
-          "ticker": "139130.KS",
-          "sector": "금융/보험",
-          "close": 16150.0,
-          "chg_pct": 0.31,
-          "vol_surge": 1.2,
-          "streak": 2,
-          "hist5": [
-            3.87,
-            1.37,
-            -1.53,
-            0.19,
-            0.31
-          ],
-          "momentum": 9.4
-        },
-        {
-          "name": "DB손보",
-          "ticker": "005830.KS",
-          "sector": "금융/보험",
-          "close": 177500.0,
-          "chg_pct": -0.39,
-          "vol_surge": 0.7,
-          "streak": -2,
-          "hist5": [
-            3.64,
-            -0.79,
-            1.89,
-            -0.06,
-            -0.39
-          ],
-          "momentum": -2.0
-        },
-        {
-          "name": "NH투자증권",
-          "ticker": "005940.KS",
-          "sector": "금융/보험",
-          "close": 25450.0,
-          "chg_pct": -0.39,
-          "vol_surge": 0.9,
-          "streak": -1,
-          "hist5": [
-            2.84,
-            0.2,
-            -1.77,
-            2.4,
-            -0.39
-          ],
-          "momentum": 0.8
-        },
-        {
-          "name": "기업은행",
-          "ticker": "024110.KS",
-          "sector": "금융/보험",
-          "close": 18580.0,
-          "chg_pct": -0.59,
-          "vol_surge": 1.3,
-          "streak": -1,
-          "hist5": [
-            2.69,
-            0.48,
-            -1.06,
-            0.48,
-            -0.59
-          ],
-          "momentum": 2.0
-        },
-        {
-          "name": "BNK금융",
-          "ticker": "138930.KS",
-          "sector": "금융/보험",
-          "close": 13520.0,
-          "chg_pct": -0.73,
-          "vol_surge": 0.7,
-          "streak": -3,
-          "hist5": [
-            2.09,
-            1.1,
-            -1.3,
-            -0.29,
-            -0.73
-          ],
-          "momentum": -4.7
-        },
-        {
-          "name": "한화생명",
-          "ticker": "088350.KS",
-          "sector": "금융/보험",
-          "close": 4130.0,
-          "chg_pct": -0.96,
-          "vol_surge": 0.5,
-          "streak": -1,
-          "hist5": [
-            1.02,
-            1.88,
-            0.62,
-            2.21,
-            -0.96
-          ],
-          "momentum": -1.9
-        },
-        {
-          "name": "하나금융",
-          "ticker": "086790.KS",
-          "sector": "금융/보험",
-          "close": 113800.0,
-          "chg_pct": -1.13,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            1.62,
-            0.71,
-            -0.53,
-            1.86,
-            -1.13
-          ],
-          "momentum": -0.3
-        },
-        {
-          "name": "신한지주",
-          "ticker": "055550.KS",
-          "sector": "금융/보험",
-          "close": 86500.0,
-          "chg_pct": -1.37,
-          "vol_surge": 1.1,
-          "streak": -1,
-          "hist5": [
-            2.15,
-            0.35,
-            0.12,
-            1.86,
-            -1.37
-          ],
-          "momentum": -0.3
-        },
-        {
-          "name": "삼성증권",
-          "ticker": "016360.KS",
-          "sector": "금융/보험",
-          "close": 79200.0,
-          "chg_pct": -1.37,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            0.37,
-            1.36,
-            -2.08,
-            0.38,
-            -1.37
-          ],
-          "momentum": -0.7
-        },
-        {
-          "name": "한화손해보험",
-          "ticker": "000370.KS",
-          "sector": "금융/보험",
-          "close": 7710.0,
-          "chg_pct": -1.53,
-          "vol_surge": 0.5,
-          "streak": -2,
-          "hist5": [
-            5.07,
-            -2.16,
-            4.29,
-            -2.49,
-            -1.53
-          ],
-          "momentum": -5.1
-        },
-        {
-          "name": "삼성생명",
-          "ticker": "032830.KS",
-          "sector": "금융/보험",
-          "close": 270000.0,
-          "chg_pct": -1.64,
-          "vol_surge": 1.2,
-          "streak": -4,
-          "hist5": [
-            1.26,
-            -0.89,
-            -1.26,
-            0.0,
-            -1.64
-          ],
-          "momentum": -6.5
-        },
-        {
-          "name": "KB금융",
-          "ticker": "105560.KS",
-          "sector": "금융/보험",
-          "close": 142400.0,
-          "chg_pct": -1.66,
-          "vol_surge": 1.3,
-          "streak": -1,
-          "hist5": [
-            1.86,
-            0.56,
-            0.0,
-            0.91,
-            -1.66
-          ],
-          "momentum": -0.1
-        },
-        {
-          "name": "우리금융",
-          "ticker": "316140.KS",
-          "sector": "금융/보험",
-          "close": 30000.0,
-          "chg_pct": -1.8,
-          "vol_surge": 1.3,
-          "streak": -1,
-          "hist5": [
-            2.04,
-            0.5,
-            0.0,
-            1.16,
-            -1.8
-          ],
-          "momentum": -0.4
-        },
-        {
-          "name": "키움증권",
-          "ticker": "039490.KS",
-          "sector": "금융/보험",
-          "close": 224000.0,
-          "chg_pct": -6.08,
-          "vol_surge": 1.3,
-          "streak": -1,
-          "hist5": [
-            0.0,
-            1.8,
-            -1.77,
-            3.02,
-            -6.08
-          ],
-          "momentum": -9.0
-        }
-      ]
-    },
-    {
+      "name": "KLA Corp",
+      "ticker": "KLAC",
       "sector": "반도체",
-      "avg_chg": -1.2,
-      "stocks": [
-        {
-          "name": "솔브레인",
-          "ticker": "357780.KS",
-          "sector": "반도체",
-          "close": 236000.0,
-          "chg_pct": 0.85,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            0.0,
-            0.0,
-            -2.16,
-            3.31,
-            0.85
-          ],
-          "momentum": 9.3
-        },
-        {
-          "name": "파크시스템스",
-          "ticker": "140860.KS",
-          "sector": "반도체",
-          "close": 170100.0,
-          "chg_pct": 0.06,
-          "vol_surge": 0.9,
-          "streak": 3,
-          "hist5": [
-            -1.14,
-            -1.45,
-            1.04,
-            3.34,
-            0.06
-          ],
-          "momentum": 9.7
-        },
-        {
-          "name": "LIG넥스원",
-          "ticker": "079550.KS",
-          "sector": "반도체",
-          "close": 455000.0,
-          "chg_pct": -0.11,
-          "vol_surge": 0.7,
-          "streak": -1,
-          "hist5": [
-            1.63,
-            -1.49,
-            -0.35,
-            6.18,
-            -0.11
-          ],
-          "momentum": 0.6
-        },
-        {
-          "name": "원익IPS",
-          "ticker": "240810.KS",
-          "sector": "반도체",
-          "close": 69400.0,
-          "chg_pct": -0.57,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            -2.09,
-            -0.43,
-            -1.57,
-            1.16,
-            -0.57
-          ],
-          "momentum": 0.1
-        },
-        {
-          "name": "브이원텍",
-          "ticker": "217190.KS",
-          "sector": "반도체",
-          "close": 5720.0,
-          "chg_pct": -0.69,
-          "vol_surge": 0.7,
-          "streak": -1,
-          "hist5": [
-            0.93,
-            4.24,
-            -0.71,
-            2.49,
-            -0.69
-          ],
-          "momentum": -0.6
-        },
-        {
-          "name": "한미반도체",
-          "ticker": "042700.KS",
-          "sector": "반도체",
-          "close": 162000.0,
-          "chg_pct": -1.16,
-          "vol_surge": 0.5,
-          "streak": -1,
-          "hist5": [
-            0.06,
-            -1.84,
-            -4.12,
-            3.54,
-            -1.16
-          ],
-          "momentum": -2.3
-        },
-        {
-          "name": "삼성전자",
-          "ticker": "005930.KS",
-          "sector": "반도체",
-          "close": 176100.0,
-          "chg_pct": -2.76,
-          "vol_surge": 0.7,
-          "streak": -1,
-          "hist5": [
-            1.06,
-            1.6,
-            -2.72,
-            1.34,
-            -2.76
-          ],
-          "momentum": -4.7
-        },
-        {
-          "name": "SK하이닉스",
-          "ticker": "000660.KS",
-          "sector": "반도체",
-          "close": 1124000.0,
-          "chg_pct": -2.85,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            -0.42,
-            0.08,
-            -3.74,
-            2.03,
-            -2.85
-          ],
-          "momentum": -4.5
-        },
-        {
-          "name": "삼성전기",
-          "ticker": "009150.KS",
-          "sector": "반도체",
-          "close": 888000.0,
-          "chg_pct": -3.58,
-          "vol_surge": 1.3,
-          "streak": -1,
-          "hist5": [
-            -1.48,
-            1.18,
-            -2.45,
-            0.44,
-            -3.58
-          ],
-          "momentum": -4.0
-        }
-      ]
+      "close": 135.83,
+      "chg_pct": -1.06,
+      "vol_surge": 0.1,
+      "streak": -3,
+      "hist5": [
+        -1.4,
+        2.28,
+        -1.64,
+        -1.53,
+        -1.06
+      ],
+      "momentum": -7.7
     },
     {
-      "sector": "방산/전력",
-      "avg_chg": -1.78,
-      "stocks": [
-        {
-          "name": "두산에너빌리티",
-          "ticker": "034020.KS",
-          "sector": "방산/전력",
-          "close": 55800.0,
-          "chg_pct": -0.18,
-          "vol_surge": 0.5,
-          "streak": -1,
-          "hist5": [
-            7.71,
-            -1.79,
-            -2.91,
-            4.88,
-            -0.18
-          ],
-          "momentum": -0.4
-        },
-        {
-          "name": "현대일렉트릭",
-          "ticker": "267260.KS",
-          "sector": "방산/전력",
-          "close": 575000.0,
-          "chg_pct": -0.52,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            -0.72,
-            0.36,
-            -1.99,
-            6.84,
-            -0.52
-          ],
-          "momentum": 0.2
-        },
-        {
-          "name": "GS건설",
-          "ticker": "006360.KS",
-          "sector": "방산/전력",
-          "close": 31800.0,
-          "chg_pct": -0.78,
-          "vol_surge": 0.5,
-          "streak": -1,
-          "hist5": [
-            3.05,
-            2.34,
-            -7.62,
-            5.78,
-            -0.78
-          ],
-          "momentum": -1.6
-        },
-        {
-          "name": "한국전력",
-          "ticker": "015760.KS",
-          "sector": "방산/전력",
-          "close": 27200.0,
-          "chg_pct": -1.27,
-          "vol_surge": 0.4,
-          "streak": -1,
-          "hist5": [
-            3.43,
-            0.37,
-            0.18,
-            0.92,
-            -1.27
-          ],
-          "momentum": -2.9
-        },
-        {
-          "name": "현대로템",
-          "ticker": "064350.KS",
-          "sector": "방산/전력",
-          "close": 74100.0,
-          "chg_pct": -1.85,
-          "vol_surge": 0.6,
-          "streak": -1,
-          "hist5": [
-            1.96,
-            0.14,
-            -2.88,
-            6.49,
-            -1.85
-          ],
-          "momentum": -3.3
-        },
-        {
-          "name": "한국항공우주",
-          "ticker": "047810.KS",
-          "sector": "방산/전력",
-          "close": 111300.0,
-          "chg_pct": -1.94,
-          "vol_surge": 0.6,
-          "streak": -1,
-          "hist5": [
-            2.72,
-            -1.01,
-            -1.75,
-            6.67,
-            -1.94
-          ],
-          "momentum": -3.5
-        },
-        {
-          "name": "LS ELECTRIC",
-          "ticker": "010120.KS",
-          "sector": "방산/전력",
-          "close": 156600.0,
-          "chg_pct": -3.09,
-          "vol_surge": 0.9,
-          "streak": -1,
-          "hist5": [
-            1.1,
-            0.26,
-            -1.86,
-            5.48,
-            -3.09
-          ],
-          "momentum": -4.6
-        },
-        {
-          "name": "효성중공업",
-          "ticker": "298040.KS",
-          "sector": "방산/전력",
-          "close": 2231000.0,
-          "chg_pct": -3.13,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            0.14,
-            -0.63,
-            -1.32,
-            6.28,
-            -3.13
-          ],
-          "momentum": -4.3
-        },
-        {
-          "name": "한화에어로스페이스",
-          "ticker": "012450.KS",
-          "sector": "방산/전력",
-          "close": 752000.0,
-          "chg_pct": -3.22,
-          "vol_surge": 0.7,
-          "streak": -1,
-          "hist5": [
-            2.2,
-            -0.67,
-            -0.27,
-            5.71,
-            -3.22
-          ],
-          "momentum": -5.6
-        }
-      ]
+      "name": "Marvell",
+      "ticker": "MRVL",
+      "sector": "반도체",
+      "close": 156.32,
+      "chg_pct": -1.04,
+      "vol_surge": 0.1,
+      "streak": -3,
+      "hist5": [
+        -2.41,
+        0.81,
+        -1.41,
+        -1.04,
+        -1.04
+      ],
+      "momentum": -7.7
+    },
+    {
+      "name": "Oracle",
+      "ticker": "ORCL",
+      "sector": "빅테크",
+      "close": 112.25,
+      "chg_pct": -1.04,
+      "vol_surge": 0.1,
+      "streak": -4,
+      "hist5": [
+        1.88,
+        -1.94,
+        -2.08,
+        -1.6,
+        -1.04
+      ],
+      "momentum": -9.7
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "sector": "반도체",
+      "close": 468.23,
+      "chg_pct": -1.02,
+      "vol_surge": 0.2,
+      "streak": -3,
+      "hist5": [
+        -1.34,
+        0.63,
+        -1.48,
+        -0.82,
+        -1.02
+      ],
+      "momentum": -7.2
     }
   ],
+  "kospi_sectors": [],
   "nasdaq_sectors": [
     {
       "sector": "AI/소프트웨어",
-      "avg_chg": 1.29,
+      "avg_chg": 0.9,
       "stocks": [
         {
-          "name": "SentinelOne",
-          "ticker": "S",
+          "name": "ANSYS",
+          "ticker": "ANSS",
           "sector": "AI/소프트웨어",
-          "close": 39.41,
-          "chg_pct": 7.74,
-          "vol_surge": 4.9,
-          "streak": 5,
+          "close": 8.18,
+          "chg_pct": 4.34,
+          "vol_surge": 0.3,
+          "streak": 1,
           "hist5": [
-            0.88,
-            0.73,
-            0.75,
-            5.02,
-            7.74
+            -2.78,
+            1.82,
+            2.56,
+            -2.24,
+            4.34
           ],
-          "momentum": 45.1
-        },
-        {
-          "name": "Cloudflare",
-          "ticker": "NET",
-          "sector": "AI/소프트웨어",
-          "close": 417.01,
-          "chg_pct": 4.9,
-          "vol_surge": 2.3,
-          "streak": 2,
-          "hist5": [
-            1.74,
-            0.39,
-            -0.78,
-            0.94,
-            4.9
-          ],
-          "momentum": 23.0
-        },
-        {
-          "name": "Okta",
-          "ticker": "OKTA",
-          "sector": "AI/소프트웨어",
-          "close": 254.05,
-          "chg_pct": 4.76,
-          "vol_surge": 3.2,
-          "streak": 3,
-          "hist5": [
-            2.27,
-            -0.26,
-            0.22,
-            4.99,
-            4.76
-          ],
-          "momentum": 28.3
+          "momentum": 11.9
         },
         {
           "name": "Datadog",
           "ticker": "DDOG",
           "sector": "AI/소프트웨어",
-          "close": 202.44,
-          "chg_pct": 3.79,
-          "vol_surge": 2.0,
-          "streak": 2,
+          "close": 210.62,
+          "chg_pct": 4.04,
+          "vol_surge": 0.3,
+          "streak": 3,
           "hist5": [
-            -0.64,
             0.84,
             -1.17,
             0.26,
-            3.79
+            3.79,
+            4.04
           ],
-          "momentum": 19.6
-        },
-        {
-          "name": "Zscaler",
-          "ticker": "ZS",
-          "sector": "AI/소프트웨어",
-          "close": 304.39,
-          "chg_pct": 3.64,
-          "vol_surge": 2.3,
-          "streak": 5,
-          "hist5": [
-            1.59,
-            0.76,
-            0.15,
-            1.33,
-            3.64
-          ],
-          "momentum": 26.5
-        },
-        {
-          "name": "CrowdStrike",
-          "ticker": "CRWD",
-          "sector": "AI/소프트웨어",
-          "close": 272.1,
-          "chg_pct": 3.41,
-          "vol_surge": 2.0,
-          "streak": 2,
-          "hist5": [
-            1.42,
-            1.0,
-            -0.14,
-            1.48,
-            3.41
-          ],
-          "momentum": 18.8
-        },
-        {
-          "name": "Fortinet",
-          "ticker": "FTNT",
-          "sector": "AI/소프트웨어",
-          "close": 214.82,
-          "chg_pct": 3.27,
-          "vol_surge": 1.6,
-          "streak": 10,
-          "hist5": [
-            1.36,
-            1.37,
-            0.32,
-            2.57,
-            3.27
-          ],
-          "momentum": 22.9
-        },
-        {
-          "name": "Palo Alto",
-          "ticker": "PANW",
-          "sector": "AI/소프트웨어",
-          "close": 522.92,
-          "chg_pct": 3.0,
-          "vol_surge": 1.9,
-          "streak": 2,
-          "hist5": [
-            0.75,
-            0.88,
-            -0.17,
-            1.52,
-            3.0
-          ],
-          "momentum": 17.6
-        },
-        {
-          "name": "Palantir",
-          "ticker": "PLTR",
-          "sector": "AI/소프트웨어",
-          "close": 212.92,
-          "chg_pct": 2.11,
-          "vol_surge": 1.6,
-          "streak": 2,
-          "hist5": [
-            1.01,
-            0.16,
-            -0.64,
-            0.83,
-            2.11
-          ],
-          "momentum": 14.6
-        },
-        {
-          "name": "MongoDB",
-          "ticker": "MDB",
-          "sector": "AI/소프트웨어",
-          "close": 285.37,
-          "chg_pct": 2.04,
-          "vol_surge": 1.1,
-          "streak": 1,
-          "hist5": [
-            -0.13,
-            -0.02,
-            0.01,
-            -0.88,
-            2.04
-          ],
-          "momentum": 10.5
-        },
-        {
-          "name": "DocuSign",
-          "ticker": "DOCU",
-          "sector": "AI/소프트웨어",
-          "close": 82.49,
-          "chg_pct": 1.9,
-          "vol_surge": 1.1,
-          "streak": 2,
-          "hist5": [
-            -1.41,
-            1.62,
-            -0.72,
-            0.86,
-            1.9
-          ],
-          "momentum": 12.2
+          "momentum": 15.3
         },
         {
           "name": "Snowflake",
           "ticker": "SNOW",
           "sector": "AI/소프트웨어",
-          "close": 306.89,
-          "chg_pct": 1.08,
-          "vol_surge": 1.2,
-          "streak": 4,
+          "close": 315.58,
+          "chg_pct": 2.83,
+          "vol_surge": 0.2,
+          "streak": 5,
           "hist5": [
-            -0.56,
             1.88,
             1.29,
             0.43,
-            1.08
+            1.08,
+            2.83
           ],
-          "momentum": 15.0
+          "momentum": 16.5
         },
         {
-          "name": "ServiceNow",
-          "ticker": "NOW",
+          "name": "CrowdStrike",
+          "ticker": "CRWD",
           "sector": "AI/소프트웨어",
-          "close": 81.02,
-          "chg_pct": 0.96,
-          "vol_surge": 1.2,
-          "streak": 2,
+          "close": 277.77,
+          "chg_pct": 2.08,
+          "vol_surge": 0.3,
+          "streak": 3,
           "hist5": [
-            -1.04,
-            2.79,
-            -0.8,
-            0.79,
-            0.96
+            1.0,
+            -0.14,
+            1.48,
+            3.41,
+            2.08
           ],
-          "momentum": 10.7
+          "momentum": 11.4
         },
         {
-          "name": "Workday",
-          "ticker": "WDAY",
+          "name": "Zscaler",
+          "ticker": "ZS",
           "sector": "AI/소프트웨어",
-          "close": 168.55,
-          "chg_pct": 0.49,
-          "vol_surge": 1.0,
-          "streak": 2,
+          "close": 310.38,
+          "chg_pct": 1.97,
+          "vol_surge": 0.2,
+          "streak": 6,
           "hist5": [
-            -1.53,
-            2.62,
-            -0.41,
-            0.82,
-            0.49
+            0.76,
+            0.15,
+            1.33,
+            3.64,
+            1.97
+          ],
+          "momentum": 14.7
+        },
+        {
+          "name": "Palo Alto",
+          "ticker": "PANW",
+          "sector": "AI/소프트웨어",
+          "close": 530.78,
+          "chg_pct": 1.5,
+          "vol_surge": 0.2,
+          "streak": 3,
+          "hist5": [
+            0.88,
+            -0.17,
+            1.52,
+            3.0,
+            1.5
+          ],
+          "momentum": 9.8
+        },
+        {
+          "name": "Okta",
+          "ticker": "OKTA",
+          "sector": "AI/소프트웨어",
+          "close": 257.53,
+          "chg_pct": 1.37,
+          "vol_surge": 0.2,
+          "streak": 4,
+          "hist5": [
+            -0.26,
+            0.22,
+            4.99,
+            4.76,
+            1.37
+          ],
+          "momentum": 11.5
+        },
+        {
+          "name": "SentinelOne",
+          "ticker": "S",
+          "sector": "AI/소프트웨어",
+          "close": 39.95,
+          "chg_pct": 1.37,
+          "vol_surge": 0.2,
+          "streak": 6,
+          "hist5": [
+            0.73,
+            0.75,
+            5.02,
+            7.74,
+            1.37
+          ],
+          "momentum": 13.5
+        },
+        {
+          "name": "Fortinet",
+          "ticker": "FTNT",
+          "sector": "AI/소프트웨어",
+          "close": 217.57,
+          "chg_pct": 1.28,
+          "vol_surge": 0.1,
+          "streak": 10,
+          "hist5": [
+            1.37,
+            0.32,
+            2.57,
+            3.27,
+            1.28
+          ],
+          "momentum": 13.0
+        },
+        {
+          "name": "Cloudflare",
+          "ticker": "NET",
+          "sector": "AI/소프트웨어",
+          "close": 421.68,
+          "chg_pct": 1.12,
+          "vol_surge": 0.2,
+          "streak": 3,
+          "hist5": [
+            0.39,
+            -0.78,
+            0.94,
+            4.9,
+            1.12
           ],
           "momentum": 9.0
         },
         {
-          "name": "Zoom",
-          "ticker": "ZM",
+          "name": "MongoDB",
+          "ticker": "MDB",
           "sector": "AI/소프트웨어",
-          "close": 88.18,
-          "chg_pct": 0.07,
-          "vol_surge": 0.9,
-          "streak": 1,
+          "close": 287.14,
+          "chg_pct": 0.62,
+          "vol_surge": 0.1,
+          "streak": 2,
           "hist5": [
-            0.68,
-            0.0,
-            -0.31,
-            -0.05,
-            0.07
+            -0.02,
+            0.01,
+            -0.88,
+            2.04,
+            0.62
           ],
-          "momentum": 5.7
+          "momentum": 5.6
+        },
+        {
+          "name": "Palantir",
+          "ticker": "PLTR",
+          "sector": "AI/소프트웨어",
+          "close": 213.74,
+          "chg_pct": 0.39,
+          "vol_surge": 0.2,
+          "streak": 3,
+          "hist5": [
+            0.16,
+            -0.64,
+            0.83,
+            2.11,
+            0.39
+          ],
+          "momentum": 7.6
         },
         {
           "name": "HubSpot",
           "ticker": "HUBS",
           "sector": "AI/소프트웨어",
-          "close": 158.84,
-          "chg_pct": -0.3,
-          "vol_surge": 0.9,
-          "streak": -3,
+          "close": 159.2,
+          "chg_pct": 0.22,
+          "vol_surge": 0.1,
+          "streak": 1,
           "hist5": [
-            -1.11,
             2.6,
             -0.7,
             -0.34,
-            -0.3
+            -0.3,
+            0.22
           ],
-          "momentum": -3.0
+          "momentum": 2.8
         },
         {
           "name": "Intuit",
           "ticker": "INTU",
           "sector": "AI/소프트웨어",
-          "close": 275.7,
-          "chg_pct": -0.77,
-          "vol_surge": 0.9,
-          "streak": -3,
+          "close": 276.24,
+          "chg_pct": 0.2,
+          "vol_surge": 0.1,
+          "streak": 1,
           "hist5": [
-            0.35,
             1.94,
             -1.58,
             -0.74,
-            -0.77
+            -0.77,
+            0.2
           ],
-          "momentum": -3.9
+          "momentum": 2.8
+        },
+        {
+          "name": "DocuSign",
+          "ticker": "DOCU",
+          "sector": "AI/소프트웨어",
+          "close": 82.63,
+          "chg_pct": 0.17,
+          "vol_surge": 0.1,
+          "streak": 3,
+          "hist5": [
+            1.62,
+            -0.72,
+            0.86,
+            1.9,
+            0.17
+          ],
+          "momentum": 6.7
+        },
+        {
+          "name": "ServiceNow",
+          "ticker": "NOW",
+          "sector": "AI/소프트웨어",
+          "close": 81.01,
+          "chg_pct": -0.01,
+          "vol_surge": 0.1,
+          "streak": -1,
+          "hist5": [
+            2.79,
+            -0.8,
+            0.79,
+            0.96,
+            -0.01
+          ],
+          "momentum": -1.6
+        },
+        {
+          "name": "Zoom",
+          "ticker": "ZM",
+          "sector": "AI/소프트웨어",
+          "close": 88.1,
+          "chg_pct": -0.09,
+          "vol_surge": 0.1,
+          "streak": -1,
+          "hist5": [
+            0.0,
+            -0.31,
+            -0.05,
+            0.07,
+            -0.09
+          ],
+          "momentum": -1.8
         },
         {
           "name": "Atlassian",
           "ticker": "TEAM",
           "sector": "AI/소프트웨어",
-          "close": 127.81,
-          "chg_pct": -1.05,
-          "vol_surge": 1.1,
-          "streak": -1,
+          "close": 127.67,
+          "chg_pct": -0.11,
+          "vol_surge": 0.1,
+          "streak": -2,
           "hist5": [
-            -1.65,
             2.67,
             -0.94,
             1.33,
-            -1.05
+            -1.05,
+            -0.11
           ],
-          "momentum": 0.3
+          "momentum": -3.8
         },
         {
           "name": "Adobe",
           "ticker": "ADBE",
           "sector": "AI/소프트웨어",
-          "close": 201.79,
-          "chg_pct": -1.57,
-          "vol_surge": 1.2,
-          "streak": -3,
+          "close": 201.55,
+          "chg_pct": -0.12,
+          "vol_surge": 0.1,
+          "streak": -4,
           "hist5": [
-            -0.4,
             2.07,
             -0.98,
             -1.08,
-            -1.57
+            -1.57,
+            -0.12
           ],
-          "momentum": -4.3
+          "momentum": -7.8
         },
         {
-          "name": "Synopsys",
-          "ticker": "SNPS",
+          "name": "Workday",
+          "ticker": "WDAY",
           "sector": "AI/소프트웨어",
-          "close": 411.41,
-          "chg_pct": -1.97,
-          "vol_surge": 0.9,
-          "streak": -3,
-          "hist5": [
-            0.07,
-            0.79,
-            -1.24,
-            -0.18,
-            -1.97
-          ],
-          "momentum": -6.3
-        },
-        {
-          "name": "ANSYS",
-          "ticker": "ANSS",
-          "sector": "AI/소프트웨어",
-          "close": 7.84,
-          "chg_pct": -2.24,
-          "vol_surge": 0.7,
+          "close": 168.15,
+          "chg_pct": -0.24,
+          "vol_surge": 0.0,
           "streak": -1,
           "hist5": [
-            -10.84,
-            -2.78,
-            1.82,
-            2.56,
-            -2.24
+            2.62,
+            -0.41,
+            0.82,
+            0.49,
+            -0.24
           ],
-          "momentum": -3.7
+          "momentum": -2.5
         },
         {
           "name": "Cadence",
           "ticker": "CDNS",
           "sector": "AI/소프트웨어",
-          "close": 272.15,
-          "chg_pct": -2.46,
-          "vol_surge": 1.0,
-          "streak": -1,
+          "close": 270.8,
+          "chg_pct": -0.5,
+          "vol_surge": 0.0,
+          "streak": -2,
           "hist5": [
-            0.35,
             0.34,
             -0.43,
             0.22,
-            -2.46
+            -2.46,
+            -0.5
           ],
-          "momentum": -2.9
+          "momentum": -5.0
+        },
+        {
+          "name": "Synopsys",
+          "ticker": "SNPS",
+          "sector": "AI/소프트웨어",
+          "close": 408.08,
+          "chg_pct": -0.81,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.79,
+            -1.24,
+            -0.18,
+            -1.97,
+            -0.81
+          ],
+          "momentum": -9.2
         },
         {
           "name": "DraftKings",
           "ticker": "DKNG",
           "sector": "AI/소프트웨어",
-          "close": 17.35,
-          "chg_pct": -3.07,
-          "vol_surge": 1.1,
-          "streak": -2,
+          "close": 17.19,
+          "chg_pct": -0.92,
+          "vol_surge": 0.1,
+          "streak": -3,
           "hist5": [
-            0.0,
             2.61,
             1.3,
             -0.17,
-            -3.07
+            -3.07,
+            -0.92
           ],
-          "momentum": -5.7
-        }
-      ]
-    },
-    {
-      "sector": "바이오/헬스",
-      "avg_chg": -0.33,
-      "stocks": [
-        {
-          "name": "Moderna",
-          "ticker": "MRNA",
-          "sector": "바이오/헬스",
-          "close": 259.88,
-          "chg_pct": 3.54,
-          "vol_surge": 1.0,
-          "streak": 2,
-          "hist5": [
-            1.13,
-            -0.5,
-            -6.39,
-            6.89,
-            3.54
-          ],
-          "momentum": 15.1
-        },
-        {
-          "name": "DexCom",
-          "ticker": "DXCM",
-          "sector": "바이오/헬스",
-          "close": 82.01,
-          "chg_pct": -0.15,
-          "vol_surge": 0.6,
-          "streak": -1,
-          "hist5": [
-            0.27,
-            1.32,
-            0.17,
-            0.45,
-            -0.15
-          ],
-          "momentum": 0.1
-        },
-        {
-          "name": "IDEXX Labs",
-          "ticker": "IDXX",
-          "sector": "바이오/헬스",
-          "close": 726.3,
-          "chg_pct": -0.4,
-          "vol_surge": 1.1,
-          "streak": -3,
-          "hist5": [
-            -0.07,
-            1.06,
-            -0.28,
-            -0.12,
-            -0.4
-          ],
-          "momentum": -2.4
-        },
-        {
-          "name": "Biogen",
-          "ticker": "BIIB",
-          "sector": "바이오/헬스",
-          "close": 304.38,
-          "chg_pct": -0.49,
-          "vol_surge": 0.8,
-          "streak": -1,
-          "hist5": [
-            0.82,
-            1.26,
-            -0.27,
-            0.74,
-            -0.49
-          ],
-          "momentum": 0.2
-        },
-        {
-          "name": "Illumina",
-          "ticker": "ILMN",
-          "sector": "바이오/헬스",
-          "close": 233.26,
-          "chg_pct": -0.55,
-          "vol_surge": 0.9,
-          "streak": -1,
-          "hist5": [
-            -0.24,
-            0.36,
-            0.61,
-            0.15,
-            -0.55
-          ],
-          "momentum": 0.5
-        },
-        {
-          "name": "Intuitive Surgical",
-          "ticker": "ISRG",
-          "sector": "바이오/헬스",
-          "close": 429.76,
-          "chg_pct": -0.63,
-          "vol_surge": 1.0,
-          "streak": -3,
-          "hist5": [
-            0.99,
-            0.52,
-            -0.43,
-            -0.9,
-            -0.63
-          ],
-          "momentum": -3.3
-        },
-        {
-          "name": "Amgen",
-          "ticker": "AMGN",
-          "sector": "바이오/헬스",
-          "close": 472.89,
-          "chg_pct": -0.78,
-          "vol_surge": 1.1,
-          "streak": -1,
-          "hist5": [
-            1.48,
-            0.54,
-            -0.34,
-            0.37,
-            -0.78
-          ],
-          "momentum": 0.8
-        },
-        {
-          "name": "Gilead",
-          "ticker": "GILD",
-          "sector": "바이오/헬스",
-          "close": 164.59,
-          "chg_pct": -0.78,
-          "vol_surge": 0.5,
-          "streak": -1,
-          "hist5": [
-            0.28,
-            0.84,
-            1.39,
-            0.18,
-            -0.78
-          ],
-          "momentum": -1.6
-        },
-        {
-          "name": "GE HealthCare",
-          "ticker": "GEHC",
-          "sector": "바이오/헬스",
-          "close": 79.27,
-          "chg_pct": -0.86,
-          "vol_surge": 0.8,
-          "streak": -2,
-          "hist5": [
-            0.66,
-            0.72,
-            0.97,
-            -0.55,
-            -0.86
-          ],
-          "momentum": -2.5
-        },
-        {
-          "name": "Regeneron",
-          "ticker": "REGN",
-          "sector": "바이오/헬스",
-          "close": 1038.25,
-          "chg_pct": -0.94,
-          "vol_surge": 0.9,
-          "streak": -1,
-          "hist5": [
-            1.08,
-            0.59,
-            -0.91,
-            0.77,
-            -0.94
-          ],
-          "momentum": -0.3
-        },
-        {
-          "name": "Vertex",
-          "ticker": "VRTX",
-          "sector": "바이오/헬스",
-          "close": 513.85,
-          "chg_pct": -1.61,
-          "vol_surge": 0.7,
-          "streak": -3,
-          "hist5": [
-            0.94,
-            0.59,
-            -0.55,
-            -0.05,
-            -1.61
-          ],
-          "momentum": -6.4
-        }
-      ]
-    },
-    {
-      "sector": "빅테크",
-      "avg_chg": -0.76,
-      "stocks": [
-        {
-          "name": "HPE",
-          "ticker": "HPE",
-          "sector": "빅테크",
-          "close": 49.44,
-          "chg_pct": 0.69,
-          "vol_surge": 0.6,
-          "streak": 1,
-          "hist5": [
-            2.93,
-            1.94,
-            -1.96,
-            -1.64,
-            0.69
-          ],
-          "momentum": 5.8
-        },
-        {
-          "name": "IBM",
-          "ticker": "IBM",
-          "sector": "빅테크",
-          "close": 285.59,
-          "chg_pct": 0.38,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            -0.24,
-            1.59,
-            -0.96,
-            0.97,
-            0.38
-          ],
-          "momentum": 8.4
-        },
-        {
-          "name": "Microsoft",
-          "ticker": "MSFT",
-          "sector": "빅테크",
-          "close": 462.17,
-          "chg_pct": 0.07,
-          "vol_surge": 1.2,
-          "streak": 1,
-          "hist5": [
-            0.28,
-            1.4,
-            -0.62,
-            -0.41,
-            0.07
-          ],
-          "momentum": 6.9
-        },
-        {
-          "name": "Amazon",
-          "ticker": "AMZN",
-          "sector": "빅테크",
-          "close": 271.84,
-          "chg_pct": -0.78,
-          "vol_surge": 1.1,
-          "streak": -3,
-          "hist5": [
-            0.15,
-            0.35,
-            -0.06,
-            -0.02,
-            -0.78
-          ],
-          "momentum": -3.2
-        },
-        {
-          "name": "Apple",
-          "ticker": "AAPL",
-          "sector": "빅테크",
-          "close": 339.98,
-          "chg_pct": -1.0,
-          "vol_surge": 1.2,
-          "streak": -3,
-          "hist5": [
-            0.26,
-            0.95,
-            -0.55,
-            -0.1,
-            -1.0
-          ],
-          "momentum": -3.2
-        },
-        {
-          "name": "Super Micro",
-          "ticker": "SMCI",
-          "sector": "빅테크",
-          "close": 26.07,
-          "chg_pct": -1.03,
-          "vol_surge": 0.8,
-          "streak": -3,
-          "hist5": [
-            5.47,
-            1.02,
-            -3.43,
-            -1.46,
-            -1.03
-          ],
-          "momentum": -4.9
-        },
-        {
-          "name": "Alphabet",
-          "ticker": "GOOGL",
-          "sector": "빅테크",
-          "close": 282.05,
-          "chg_pct": -1.23,
-          "vol_surge": 1.1,
-          "streak": -3,
-          "hist5": [
-            -0.17,
-            1.21,
-            -0.94,
-            -1.59,
-            -1.23
-          ],
-          "momentum": -4.1
-        },
-        {
-          "name": "Oracle",
-          "ticker": "ORCL",
-          "sector": "빅테크",
-          "close": 113.42,
-          "chg_pct": -1.6,
-          "vol_surge": 1.4,
-          "streak": -3,
-          "hist5": [
-            -0.2,
-            1.88,
-            -1.94,
-            -2.08,
-            -1.6
-          ],
-          "momentum": -3.6
-        },
-        {
-          "name": "Meta",
-          "ticker": "META",
-          "sector": "빅테크",
-          "close": 705.19,
-          "chg_pct": -2.34,
-          "vol_surge": 1.4,
-          "streak": -3,
-          "hist5": [
-            -0.25,
-            0.91,
-            -1.06,
-            -0.97,
-            -2.34
-          ],
-          "momentum": -5.1
-        }
-      ]
-    },
-    {
-      "sector": "미디어/통신",
-      "avg_chg": -0.81,
-      "stocks": [
-        {
-          "name": "Cisco",
-          "ticker": "CSCO",
-          "sector": "미디어/통신",
-          "close": 137.38,
-          "chg_pct": 1.8,
-          "vol_surge": 0.9,
-          "streak": 2,
-          "hist5": [
-            0.36,
-            1.63,
-            -0.77,
-            2.08,
-            1.8
-          ],
-          "momentum": 11.2
-        },
-        {
-          "name": "Comcast",
-          "ticker": "CMCSA",
-          "sector": "미디어/통신",
-          "close": 27.37,
-          "chg_pct": -0.51,
-          "vol_surge": 1.2,
-          "streak": -2,
-          "hist5": [
-            0.63,
-            0.96,
-            0.62,
-            -0.07,
-            -0.51
-          ],
-          "momentum": -0.2
-        },
-        {
-          "name": "Old Dominion",
-          "ticker": "ODFL",
-          "sector": "미디어/통신",
-          "close": 170.94,
-          "chg_pct": -0.95,
-          "vol_surge": 1.0,
-          "streak": -2,
-          "hist5": [
-            1.4,
-            0.1,
-            0.24,
-            -0.02,
-            -0.95
-          ],
-          "momentum": -1.9
-        },
-        {
-          "name": "Fastenal",
-          "ticker": "FAST",
-          "sector": "미디어/통신",
-          "close": 51.85,
-          "chg_pct": -1.05,
-          "vol_surge": 1.2,
-          "streak": -2,
-          "hist5": [
-            1.64,
-            0.71,
-            0.17,
-            -0.23,
-            -1.05
-          ],
-          "momentum": -1.3
-        },
-        {
-          "name": "Netflix",
-          "ticker": "NFLX",
-          "sector": "미디어/통신",
-          "close": 62.28,
-          "chg_pct": -1.19,
-          "vol_surge": 0.9,
-          "streak": -3,
-          "hist5": [
-            2.45,
-            1.3,
-            -1.51,
-            -2.43,
-            -1.19
-          ],
-          "momentum": -4.8
-        },
-        {
-          "name": "PACCAR",
-          "ticker": "PCAR",
-          "sector": "미디어/통신",
-          "close": 106.04,
-          "chg_pct": -1.73,
-          "vol_surge": 0.6,
-          "streak": -1,
-          "hist5": [
-            1.09,
-            1.18,
-            -0.07,
-            0.42,
-            -1.73
-          ],
-          "momentum": -3.1
-        },
-        {
-          "name": "T-Mobile",
-          "ticker": "TMUS",
-          "sector": "미디어/통신",
-          "close": 168.08,
-          "chg_pct": -2.05,
-          "vol_surge": 1.0,
-          "streak": -1,
-          "hist5": [
-            0.25,
-            2.01,
-            -0.95,
-            0.2,
-            -2.05
-          ],
-          "momentum": -2.1
+          "momentum": -7.4
         }
       ]
     },
     {
       "sector": "금융/핀테크",
-      "avg_chg": -1.16,
+      "avg_chg": 0.46,
       "stocks": [
         {
-          "name": "Paychex",
-          "ticker": "PAYX",
+          "name": "Coinbase",
+          "ticker": "COIN",
           "sector": "금융/핀테크",
-          "close": 114.3,
-          "chg_pct": 0.06,
-          "vol_surge": 0.7,
-          "streak": 6,
+          "close": 96.89,
+          "chg_pct": 3.85,
+          "vol_surge": 0.3,
+          "streak": 1,
           "hist5": [
-            1.19,
-            1.91,
-            0.89,
-            0.27,
-            0.06
+            3.55,
+            -3.58,
+            -1.71,
+            -3.22,
+            3.85
           ],
-          "momentum": 12.9
-        },
-        {
-          "name": "ADP",
-          "ticker": "ADP",
-          "sector": "금융/핀테크",
-          "close": 321.51,
-          "chg_pct": 0.05,
-          "vol_surge": 0.6,
-          "streak": 6,
-          "hist5": [
-            0.04,
-            1.63,
-            0.52,
-            0.66,
-            0.05
-          ],
-          "momentum": 12.5
-        },
-        {
-          "name": "Verisk",
-          "ticker": "VRSK",
-          "sector": "금융/핀테크",
-          "close": 214.3,
-          "chg_pct": -0.24,
-          "vol_surge": 1.2,
-          "streak": -3,
-          "hist5": [
-            0.87,
-            1.4,
-            -0.21,
-            -0.08,
-            -0.24
-          ],
-          "momentum": -1.7
-        },
-        {
-          "name": "PayPal",
-          "ticker": "PYPL",
-          "sector": "금융/핀테크",
-          "close": 55.84,
-          "chg_pct": -1.15,
-          "vol_surge": 1.6,
-          "streak": -3,
-          "hist5": [
-            1.45,
-            1.33,
-            -0.63,
-            -0.56,
-            -1.15
-          ],
-          "momentum": -1.9
+          "momentum": 10.9
         },
         {
           "name": "Robinhood",
           "ticker": "HOOD",
           "sector": "금융/핀테크",
-          "close": 70.28,
-          "chg_pct": -2.48,
-          "vol_surge": 0.9,
-          "streak": -3,
+          "close": 70.67,
+          "chg_pct": 0.55,
+          "vol_surge": 0.2,
+          "streak": 1,
           "hist5": [
-            0.6,
             1.16,
             -3.67,
             -2.38,
-            -2.48
+            -2.48,
+            0.55
           ],
-          "momentum": -7.4
+          "momentum": 3.9
         },
         {
-          "name": "Coinbase",
-          "ticker": "COIN",
+          "name": "Paychex",
+          "ticker": "PAYX",
           "sector": "금융/핀테크",
-          "close": 93.3,
-          "chg_pct": -3.22,
-          "vol_surge": 1.0,
-          "streak": -3,
+          "close": 114.19,
+          "chg_pct": -0.1,
+          "vol_surge": 0.1,
+          "streak": -1,
           "hist5": [
-            1.18,
-            3.55,
-            -3.58,
-            -1.71,
-            -3.22
+            1.91,
+            0.89,
+            0.27,
+            0.06,
+            -0.1
+          ],
+          "momentum": -1.8
+        },
+        {
+          "name": "ADP",
+          "ticker": "ADP",
+          "sector": "금융/핀테크",
+          "close": 321.11,
+          "chg_pct": -0.13,
+          "vol_surge": 0.1,
+          "streak": -1,
+          "hist5": [
+            1.63,
+            0.52,
+            0.66,
+            0.05,
+            -0.13
+          ],
+          "momentum": -1.9
+        },
+        {
+          "name": "Verisk",
+          "ticker": "VRSK",
+          "sector": "금융/핀테크",
+          "close": 213.91,
+          "chg_pct": -0.18,
+          "vol_surge": 0.0,
+          "streak": -4,
+          "hist5": [
+            1.4,
+            -0.21,
+            -0.08,
+            -0.24,
+            -0.18
           ],
           "momentum": -8.4
+        },
+        {
+          "name": "PayPal",
+          "ticker": "PYPL",
+          "sector": "금융/핀테크",
+          "close": 55.16,
+          "chg_pct": -1.22,
+          "vol_surge": 0.2,
+          "streak": -4,
+          "hist5": [
+            1.33,
+            -0.63,
+            -0.56,
+            -1.15,
+            -1.22
+          ],
+          "momentum": -9.6
         }
       ]
     },
     {
-      "sector": "소비재/유통",
-      "avg_chg": -1.2,
+      "sector": "바이오/헬스",
+      "avg_chg": -0.27,
       "stocks": [
         {
-          "name": "Lululemon",
-          "ticker": "LULU",
-          "sector": "소비재/유통",
-          "close": 97.86,
+          "name": "Amgen",
+          "ticker": "AMGN",
+          "sector": "바이오/헬스",
+          "close": 473.26,
           "chg_pct": 0.08,
-          "vol_surge": 1.0,
+          "vol_surge": 0.0,
           "streak": 1,
           "hist5": [
-            4.1,
-            0.74,
-            3.02,
-            -1.31,
+            0.54,
+            -0.34,
+            0.37,
+            -0.78,
             0.08
           ],
-          "momentum": 6.2
+          "momentum": 2.2
         },
         {
-          "name": "Airbnb",
-          "ticker": "ABNB",
-          "sector": "소비재/유통",
-          "close": 181.71,
-          "chg_pct": -0.23,
-          "vol_surge": 0.9,
+          "name": "Gilead",
+          "ticker": "GILD",
+          "sector": "바이오/헬스",
+          "close": 164.61,
+          "chg_pct": 0.01,
+          "vol_surge": 0.0,
+          "streak": 1,
+          "hist5": [
+            0.84,
+            1.39,
+            0.18,
+            -0.78,
+            0.01
+          ],
+          "momentum": 2.0
+        },
+        {
+          "name": "GE HealthCare",
+          "ticker": "GEHC",
+          "sector": "바이오/헬스",
+          "close": 79.25,
+          "chg_pct": -0.02,
+          "vol_surge": 0.0,
           "streak": -3,
           "hist5": [
+            0.72,
+            0.97,
             -0.55,
-            0.56,
-            -1.18,
-            -0.18,
-            -0.23
+            -0.86,
+            -0.02
           ],
-          "momentum": -2.9
+          "momentum": -6.0
         },
         {
-          "name": "Costco",
-          "ticker": "COST",
-          "sector": "소비재/유통",
-          "close": 1053.83,
-          "chg_pct": -0.28,
-          "vol_surge": 1.1,
-          "streak": -1,
-          "hist5": [
-            -0.11,
-            0.5,
-            0.12,
-            0.36,
-            -0.28
-          ],
-          "momentum": 1.8
-        },
-        {
-          "name": "Starbucks",
-          "ticker": "SBUX",
-          "sector": "소비재/유통",
-          "close": 107.37,
-          "chg_pct": -0.42,
-          "vol_surge": 1.0,
+          "name": "Regeneron",
+          "ticker": "REGN",
+          "sector": "바이오/헬스",
+          "close": 1036.83,
+          "chg_pct": -0.14,
+          "vol_surge": 0.0,
           "streak": -2,
-          "hist5": [
-            0.65,
-            1.2,
-            1.15,
-            -0.06,
-            -0.42
-          ],
-          "momentum": -0.8
-        },
-        {
-          "name": "Amazon",
-          "ticker": "AMZN",
-          "sector": "소비재/유통",
-          "close": 271.84,
-          "chg_pct": -0.78,
-          "vol_surge": 1.1,
-          "streak": -3,
-          "hist5": [
-            0.15,
-            0.35,
-            -0.06,
-            -0.02,
-            -0.78
-          ],
-          "momentum": -3.2
-        },
-        {
-          "name": "Ross Stores",
-          "ticker": "ROST",
-          "sector": "소비재/유통",
-          "close": 196.21,
-          "chg_pct": -0.83,
-          "vol_surge": 0.6,
-          "streak": -1,
-          "hist5": [
-            0.81,
-            -1.23,
-            1.56,
-            0.55,
-            -0.83
-          ],
-          "momentum": -1.3
-        },
-        {
-          "name": "Monster Beverage",
-          "ticker": "MNST",
-          "sector": "소비재/유통",
-          "close": 43.93,
-          "chg_pct": -0.86,
-          "vol_surge": 0.7,
-          "streak": -3,
-          "hist5": [
-            -0.27,
-            0.27,
-            -0.38,
-            -0.09,
-            -0.86
-          ],
-          "momentum": -4.9
-        },
-        {
-          "name": "Expedia",
-          "ticker": "EXPE",
-          "sector": "소비재/유통",
-          "close": 229.95,
-          "chg_pct": -1.11,
-          "vol_surge": 0.9,
-          "streak": -3,
-          "hist5": [
-            -2.55,
-            1.2,
-            -1.07,
-            -0.35,
-            -1.11
-          ],
-          "momentum": -4.6
-        },
-        {
-          "name": "Dollar Tree",
-          "ticker": "DLTR",
-          "sector": "소비재/유통",
-          "close": 149.38,
-          "chg_pct": -1.16,
-          "vol_surge": 0.7,
-          "streak": -2,
-          "hist5": [
-            0.71,
-            -0.51,
-            4.26,
-            -1.59,
-            -1.16
-          ],
-          "momentum": -3.5
-        },
-        {
-          "name": "O'Reilly Auto",
-          "ticker": "ORLY",
-          "sector": "소비재/유통",
-          "close": 89.78,
-          "chg_pct": -1.17,
-          "vol_surge": 0.8,
-          "streak": -1,
           "hist5": [
             0.59,
-            1.15,
-            1.07,
-            0.23,
-            -1.17
+            -0.91,
+            0.77,
+            -0.94,
+            -0.14
           ],
-          "momentum": -1.1
+          "momentum": -4.3
         },
         {
-          "name": "Keurig Dr Pepper",
-          "ticker": "KDP",
-          "sector": "소비재/유통",
-          "close": 33.09,
-          "chg_pct": -1.22,
-          "vol_surge": 0.8,
+          "name": "Moderna",
+          "ticker": "MRNA",
+          "sector": "바이오/헬스",
+          "close": 259.41,
+          "chg_pct": -0.18,
+          "vol_surge": 0.1,
           "streak": -1,
           "hist5": [
-            1.07,
-            0.75,
-            -0.18,
+            -0.5,
+            -6.39,
+            6.89,
+            3.54,
+            -0.18
+          ],
+          "momentum": -2.0
+        },
+        {
+          "name": "Intuitive Surgical",
+          "ticker": "ISRG",
+          "sector": "바이오/헬스",
+          "close": 428.86,
+          "chg_pct": -0.21,
+          "vol_surge": 0.0,
+          "streak": -4,
+          "hist5": [
+            0.52,
+            -0.43,
+            -0.9,
+            -0.63,
+            -0.21
+          ],
+          "momentum": -8.4
+        },
+        {
+          "name": "DexCom",
+          "ticker": "DXCM",
+          "sector": "바이오/헬스",
+          "close": 81.84,
+          "chg_pct": -0.21,
+          "vol_surge": 0.1,
+          "streak": -2,
+          "hist5": [
+            1.32,
+            0.17,
             0.45,
-            -1.22
+            -0.15,
+            -0.21
           ],
-          "momentum": -1.2
+          "momentum": -4.0
         },
         {
-          "name": "Copart",
-          "ticker": "CPRT",
-          "sector": "소비재/유통",
-          "close": 33.66,
-          "chg_pct": -1.26,
-          "vol_surge": 0.9,
-          "streak": -1,
+          "name": "Vertex",
+          "ticker": "VRTX",
+          "sector": "바이오/헬스",
+          "close": 511.89,
+          "chg_pct": -0.38,
+          "vol_surge": 0.0,
+          "streak": -4,
           "hist5": [
+            0.59,
+            -0.55,
+            -0.05,
+            -1.61,
+            -0.38
+          ],
+          "momentum": -8.8
+        },
+        {
+          "name": "Biogen",
+          "ticker": "BIIB",
+          "sector": "바이오/헬스",
+          "close": 303.1,
+          "chg_pct": -0.42,
+          "vol_surge": 0.0,
+          "streak": -2,
+          "hist5": [
+            1.26,
+            -0.27,
             0.74,
-            0.92,
-            -0.53,
-            0.38,
-            -1.26
-          ],
-          "momentum": -0.9
-        },
-        {
-          "name": "Booking",
-          "ticker": "BKNG",
-          "sector": "소비재/유통",
-          "close": 146.78,
-          "chg_pct": -1.62,
-          "vol_surge": 1.1,
-          "streak": -3,
-          "hist5": [
-            -1.05,
-            1.18,
-            -0.93,
-            -1.58,
-            -1.62
+            -0.49,
+            -0.42
           ],
           "momentum": -4.8
         },
         {
-          "name": "Mondelez",
-          "ticker": "MDLZ",
-          "sector": "소비재/유통",
-          "close": 63.17,
-          "chg_pct": -1.91,
-          "vol_surge": 0.7,
-          "streak": -1,
+          "name": "Illumina",
+          "ticker": "ILMN",
+          "sector": "바이오/헬스",
+          "close": 232.15,
+          "chg_pct": -0.48,
+          "vol_surge": 0.1,
+          "streak": -2,
           "hist5": [
-            0.97,
-            0.98,
-            0.67,
-            0.12,
-            -1.91
+            0.36,
+            0.61,
+            0.15,
+            -0.55,
+            -0.48
           ],
-          "momentum": -3.0
+          "momentum": -4.6
         },
         {
-          "name": "MercadoLibre",
-          "ticker": "MELI",
-          "sector": "소비재/유통",
-          "close": 1465.02,
-          "chg_pct": -1.92,
-          "vol_surge": 0.9,
+          "name": "IDEXX Labs",
+          "ticker": "IDXX",
+          "sector": "바이오/헬스",
+          "close": 719.1,
+          "chg_pct": -0.99,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            1.06,
+            -0.28,
+            -0.12,
+            -0.4,
+            -0.99
+          ],
+          "momentum": -9.6
+        }
+      ]
+    },
+    {
+      "sector": "미디어/통신",
+      "avg_chg": -0.43,
+      "stocks": [
+        {
+          "name": "T-Mobile",
+          "ticker": "TMUS",
+          "sector": "미디어/통신",
+          "close": 168.77,
+          "chg_pct": 0.41,
+          "vol_surge": 0.1,
+          "streak": 1,
+          "hist5": [
+            2.01,
+            -0.95,
+            0.2,
+            -2.05,
+            0.41
+          ],
+          "momentum": 3.2
+        },
+        {
+          "name": "Cisco",
+          "ticker": "CSCO",
+          "sector": "미디어/통신",
+          "close": 137.17,
+          "chg_pct": -0.15,
+          "vol_surge": 0.0,
+          "streak": -1,
+          "hist5": [
+            1.63,
+            -0.77,
+            2.08,
+            1.8,
+            -0.15
+          ],
+          "momentum": -2.3
+        },
+        {
+          "name": "Comcast",
+          "ticker": "CMCSA",
+          "sector": "미디어/통신",
+          "close": 27.29,
+          "chg_pct": -0.29,
+          "vol_surge": 0.1,
           "streak": -3,
           "hist5": [
-            0.56,
-            0.82,
-            -0.93,
-            -1.45,
-            -1.92
+            0.96,
+            0.62,
+            -0.07,
+            -0.51,
+            -0.29
           ],
           "momentum": -6.2
         },
         {
-          "name": "PepsiCo",
-          "ticker": "PEP",
-          "sector": "소비재/유통",
-          "close": 138.78,
-          "chg_pct": -2.16,
-          "vol_surge": 1.2,
-          "streak": -1,
+          "name": "Old Dominion",
+          "ticker": "ODFL",
+          "sector": "미디어/통신",
+          "close": 170.4,
+          "chg_pct": -0.31,
+          "vol_surge": 0.0,
+          "streak": -3,
           "hist5": [
-            0.35,
-            1.6,
-            -0.42,
-            0.36,
-            -2.16
+            0.1,
+            0.24,
+            -0.02,
+            -0.95,
+            -0.31
           ],
-          "momentum": -1.5
+          "momentum": -6.6
         },
         {
-          "name": "eBay",
-          "ticker": "EBAY",
-          "sector": "소비재/유통",
-          "close": 95.34,
-          "chg_pct": -3.56,
-          "vol_surge": 0.9,
-          "streak": -1,
+          "name": "PACCAR",
+          "ticker": "PCAR",
+          "sector": "미디어/통신",
+          "close": 105.39,
+          "chg_pct": -0.61,
+          "vol_surge": 0.0,
+          "streak": -2,
           "hist5": [
-            -2.8,
-            0.24,
-            -1.09,
-            1.43,
-            -3.56
+            1.18,
+            -0.07,
+            0.42,
+            -1.73,
+            -0.61
           ],
-          "momentum": -5.5
+          "momentum": -5.2
+        },
+        {
+          "name": "Netflix",
+          "ticker": "NFLX",
+          "sector": "미디어/통신",
+          "close": 61.7,
+          "chg_pct": -0.93,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            1.3,
+            -1.51,
+            -2.43,
+            -1.19,
+            -0.93
+          ],
+          "momentum": -9.5
+        },
+        {
+          "name": "Fastenal",
+          "ticker": "FAST",
+          "sector": "미디어/통신",
+          "close": 51.27,
+          "chg_pct": -1.12,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            0.71,
+            0.17,
+            -0.23,
+            -1.05,
+            -1.12
+          ],
+          "momentum": -7.8
         }
       ]
     },
     {
       "sector": "반도체",
-      "avg_chg": -1.45,
+      "avg_chg": -0.56,
       "stocks": [
+        {
+          "name": "SanDisk",
+          "ticker": "SNDK",
+          "sector": "반도체",
+          "close": 86.01,
+          "chg_pct": 0.54,
+          "vol_surge": 0.2,
+          "streak": 1,
+          "hist5": [
+            0.17,
+            0.27,
+            -1.35,
+            -1.12,
+            0.54
+          ],
+          "momentum": 3.9
+        },
         {
           "name": "Seagate",
           "ticker": "STX",
           "sector": "반도체",
-          "close": 606.58,
-          "chg_pct": 0.63,
-          "vol_surge": 1.1,
-          "streak": 1,
+          "close": 607.83,
+          "chg_pct": 0.21,
+          "vol_surge": 0.1,
+          "streak": 2,
           "hist5": [
-            3.05,
             -0.84,
             0.91,
             -0.62,
-            0.63
+            0.63,
+            0.21
           ],
-          "momentum": 7.7
+          "momentum": 4.8
         },
         {
           "name": "TSMC",
           "ticker": "TSM",
           "sector": "반도체",
-          "close": 341.38,
-          "chg_pct": -0.35,
-          "vol_surge": 0.9,
-          "streak": -4,
+          "close": 341.19,
+          "chg_pct": -0.06,
+          "vol_surge": 0.2,
+          "streak": -5,
           "hist5": [
-            0.8,
             -0.5,
             -0.02,
             -1.56,
-            -0.35
+            -0.35,
+            -0.06
           ],
-          "momentum": -5.1
-        },
-        {
-          "name": "ASML",
-          "ticker": "ASML",
-          "sector": "반도체",
-          "close": 1367.67,
-          "chg_pct": -0.55,
-          "vol_surge": 0.5,
-          "streak": -2,
-          "hist5": [
-            1.11,
-            -1.5,
-            4.28,
-            -1.91,
-            -0.55
-          ],
-          "momentum": -3.1
-        },
-        {
-          "name": "AMD",
-          "ticker": "AMD",
-          "sector": "반도체",
-          "close": 473.05,
-          "chg_pct": -0.82,
-          "vol_surge": 0.9,
-          "streak": -2,
-          "hist5": [
-            2.52,
-            -1.34,
-            0.63,
-            -1.48,
-            -0.82
-          ],
-          "momentum": -2.0
-        },
-        {
-          "name": "Marvell",
-          "ticker": "MRVL",
-          "sector": "반도체",
-          "close": 157.96,
-          "chg_pct": -1.04,
-          "vol_surge": 1.0,
-          "streak": -2,
-          "hist5": [
-            1.89,
-            -2.41,
-            0.81,
-            -1.41,
-            -1.04
-          ],
-          "momentum": -2.1
-        },
-        {
-          "name": "NXP Semi",
-          "ticker": "NXPI",
-          "sector": "반도체",
-          "close": 266.3,
-          "chg_pct": -1.06,
-          "vol_surge": 0.9,
-          "streak": -2,
-          "hist5": [
-            1.77,
-            -0.82,
-            1.66,
-            -1.03,
-            -1.06
-          ],
-          "momentum": -2.5
-        },
-        {
-          "name": "Broadcom",
-          "ticker": "AVGO",
-          "sector": "반도체",
-          "close": 393.69,
-          "chg_pct": -1.08,
-          "vol_surge": 1.0,
-          "streak": -2,
-          "hist5": [
-            2.75,
-            -0.32,
-            1.44,
-            -1.52,
-            -1.08
-          ],
-          "momentum": -2.2
-        },
-        {
-          "name": "SanDisk",
-          "ticker": "SNDK",
-          "sector": "반도체",
-          "close": 85.55,
-          "chg_pct": -1.12,
-          "vol_surge": 1.0,
-          "streak": -2,
-          "hist5": [
-            1.13,
-            0.17,
-            0.27,
-            -1.35,
-            -1.12
-          ],
-          "momentum": -2.2
-        },
-        {
-          "name": "Analog Devices",
-          "ticker": "ADI",
-          "sector": "반도체",
-          "close": 354.56,
-          "chg_pct": -1.14,
-          "vol_surge": 0.9,
-          "streak": -2,
-          "hist5": [
-            1.69,
-            -0.91,
-            0.87,
-            -1.05,
-            -1.14
-          ],
-          "momentum": -2.7
-        },
-        {
-          "name": "ON Semi",
-          "ticker": "ON",
-          "sector": "반도체",
-          "close": 66.52,
-          "chg_pct": -1.52,
-          "vol_surge": 1.0,
-          "streak": -2,
-          "hist5": [
-            1.85,
-            -0.48,
-            0.29,
-            -2.37,
-            -1.52
-          ],
-          "momentum": -3.0
-        },
-        {
-          "name": "KLA Corp",
-          "ticker": "KLAC",
-          "sector": "반도체",
-          "close": 137.29,
-          "chg_pct": -1.53,
-          "vol_surge": 0.8,
-          "streak": -2,
-          "hist5": [
-            1.57,
-            -1.4,
-            2.28,
-            -1.64,
-            -1.53
-          ],
-          "momentum": -3.9
-        },
-        {
-          "name": "Intel",
-          "ticker": "INTC",
-          "sector": "반도체",
-          "close": 56.57,
-          "chg_pct": -1.62,
-          "vol_surge": 0.9,
-          "streak": -2,
-          "hist5": [
-            1.99,
-            -1.6,
-            2.4,
-            -1.61,
-            -1.62
-          ],
-          "momentum": -3.6
-        },
-        {
-          "name": "Qualcomm",
-          "ticker": "QCOM",
-          "sector": "반도체",
-          "close": 160.38,
-          "chg_pct": -1.66,
-          "vol_surge": 0.9,
-          "streak": -3,
-          "hist5": [
-            1.48,
-            0.41,
-            -0.27,
-            -0.81,
-            -1.66
-          ],
-          "momentum": -5.7
-        },
-        {
-          "name": "Texas Instruments",
-          "ticker": "TXN",
-          "sector": "반도체",
-          "close": 287.08,
-          "chg_pct": -1.69,
-          "vol_surge": 1.1,
-          "streak": -2,
-          "hist5": [
-            0.63,
-            -0.0,
-            0.51,
-            -1.08,
-            -1.69
-          ],
-          "momentum": -3.0
-        },
-        {
-          "name": "Micron",
-          "ticker": "MU",
-          "sector": "반도체",
-          "close": 698.22,
-          "chg_pct": -1.98,
-          "vol_surge": 1.0,
-          "streak": -8,
-          "hist5": [
-            -0.37,
-            -1.41,
-            -1.81,
-            -4.54,
-            -1.98
-          ],
-          "momentum": -10.0
-        },
-        {
-          "name": "Microchip Tech",
-          "ticker": "MCHP",
-          "sector": "반도체",
-          "close": 65.9,
-          "chg_pct": -2.18,
-          "vol_surge": 0.6,
-          "streak": -2,
-          "hist5": [
-            1.07,
-            0.67,
-            1.1,
-            -0.98,
-            -2.18
-          ],
-          "momentum": -6.0
-        },
-        {
-          "name": "Applied Materials",
-          "ticker": "AMAT",
-          "sector": "반도체",
-          "close": 291.13,
-          "chg_pct": -2.32,
-          "vol_surge": 1.0,
-          "streak": -2,
-          "hist5": [
-            0.72,
-            -1.52,
-            2.17,
-            -1.96,
-            -2.32
-          ],
-          "momentum": -4.6
-        },
-        {
-          "name": "Arm Holdings",
-          "ticker": "ARM",
-          "sector": "반도체",
-          "close": 175.4,
-          "chg_pct": -2.44,
-          "vol_surge": 1.0,
-          "streak": -2,
-          "hist5": [
-            0.25,
-            -1.5,
-            1.26,
-            -3.92,
-            -2.44
-          ],
-          "momentum": -4.9
+          "momentum": -9.3
         },
         {
           "name": "NVIDIA",
           "ticker": "NVDA",
           "sector": "반도체",
-          "close": 136.67,
-          "chg_pct": -2.46,
-          "vol_surge": 1.0,
-          "streak": -2,
+          "close": 136.36,
+          "chg_pct": -0.23,
+          "vol_surge": 0.1,
+          "streak": -3,
           "hist5": [
-            4.36,
             0.72,
             0.01,
             -1.23,
-            -2.46
+            -2.46,
+            -0.23
           ],
-          "momentum": -4.9
+          "momentum": -6.1
+        },
+        {
+          "name": "Qualcomm",
+          "ticker": "QCOM",
+          "sector": "반도체",
+          "close": 160.0,
+          "chg_pct": -0.24,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.41,
+            -0.27,
+            -0.81,
+            -1.66,
+            -0.24
+          ],
+          "momentum": -8.1
+        },
+        {
+          "name": "Micron",
+          "ticker": "MU",
+          "sector": "반도체",
+          "close": 695.6,
+          "chg_pct": -0.38,
+          "vol_surge": 0.2,
+          "streak": -9,
+          "hist5": [
+            -1.41,
+            -1.81,
+            -4.54,
+            -1.98,
+            -0.38
+          ],
+          "momentum": -10.0
+        },
+        {
+          "name": "Analog Devices",
+          "ticker": "ADI",
+          "sector": "반도체",
+          "close": 353.15,
+          "chg_pct": -0.4,
+          "vol_surge": 0.0,
+          "streak": -3,
+          "hist5": [
+            -0.91,
+            0.87,
+            -1.05,
+            -1.14,
+            -0.4
+          ],
+          "momentum": -6.8
+        },
+        {
+          "name": "Texas Instruments",
+          "ticker": "TXN",
+          "sector": "반도체",
+          "close": 285.9,
+          "chg_pct": -0.41,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -0.0,
+            0.51,
+            -1.08,
+            -1.69,
+            -0.41
+          ],
+          "momentum": -6.4
+        },
+        {
+          "name": "Microchip Tech",
+          "ticker": "MCHP",
+          "sector": "반도체",
+          "close": 65.51,
+          "chg_pct": -0.59,
+          "vol_surge": 0.0,
+          "streak": -3,
+          "hist5": [
+            0.67,
+            1.1,
+            -0.98,
+            -2.18,
+            -0.59
+          ],
+          "momentum": -7.2
+        },
+        {
+          "name": "Intel",
+          "ticker": "INTC",
+          "sector": "반도체",
+          "close": 56.22,
+          "chg_pct": -0.62,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -1.6,
+            2.4,
+            -1.61,
+            -1.62,
+            -0.62
+          ],
+          "momentum": -6.8
+        },
+        {
+          "name": "Arm Holdings",
+          "ticker": "ARM",
+          "sector": "반도체",
+          "close": 174.31,
+          "chg_pct": -0.62,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -1.5,
+            1.26,
+            -3.92,
+            -2.44,
+            -0.62
+          ],
+          "momentum": -6.8
+        },
+        {
+          "name": "ASML",
+          "ticker": "ASML",
+          "sector": "반도체",
+          "close": 1357.38,
+          "chg_pct": -0.75,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -1.5,
+            4.28,
+            -1.91,
+            -0.55,
+            -0.75
+          ],
+          "momentum": -7.1
+        },
+        {
+          "name": "Broadcom",
+          "ticker": "AVGO",
+          "sector": "반도체",
+          "close": 390.71,
+          "chg_pct": -0.76,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -0.32,
+            1.44,
+            -1.52,
+            -1.08,
+            -0.76
+          ],
+          "momentum": -7.1
+        },
+        {
+          "name": "Applied Materials",
+          "ticker": "AMAT",
+          "sector": "반도체",
+          "close": 288.67,
+          "chg_pct": -0.85,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -1.52,
+            2.17,
+            -1.96,
+            -2.32,
+            -0.85
+          ],
+          "momentum": -7.3
         },
         {
           "name": "Lam Research",
           "ticker": "LRCX",
           "sector": "반도체",
-          "close": 175.84,
-          "chg_pct": -2.97,
-          "vol_surge": 1.1,
-          "streak": -2,
+          "close": 174.26,
+          "chg_pct": -0.9,
+          "vol_surge": 0.1,
+          "streak": -3,
           "hist5": [
-            0.67,
             -1.23,
             3.84,
             -2.53,
-            -2.97
+            -2.97,
+            -0.9
           ],
-          "momentum": -5.5
+          "momentum": -7.4
+        },
+        {
+          "name": "NXP Semi",
+          "ticker": "NXPI",
+          "sector": "반도체",
+          "close": 263.9,
+          "chg_pct": -0.9,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -0.82,
+            1.66,
+            -1.03,
+            -1.06,
+            -0.9
+          ],
+          "momentum": -7.4
+        },
+        {
+          "name": "AMD",
+          "ticker": "AMD",
+          "sector": "반도체",
+          "close": 468.23,
+          "chg_pct": -1.02,
+          "vol_surge": 0.2,
+          "streak": -3,
+          "hist5": [
+            -1.34,
+            0.63,
+            -1.48,
+            -0.82,
+            -1.02
+          ],
+          "momentum": -7.2
+        },
+        {
+          "name": "Marvell",
+          "ticker": "MRVL",
+          "sector": "반도체",
+          "close": 156.32,
+          "chg_pct": -1.04,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -2.41,
+            0.81,
+            -1.41,
+            -1.04,
+            -1.04
+          ],
+          "momentum": -7.7
+        },
+        {
+          "name": "KLA Corp",
+          "ticker": "KLAC",
+          "sector": "반도체",
+          "close": 135.83,
+          "chg_pct": -1.06,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -1.4,
+            2.28,
+            -1.64,
+            -1.53,
+            -1.06
+          ],
+          "momentum": -7.7
+        },
+        {
+          "name": "ON Semi",
+          "ticker": "ON",
+          "sector": "반도체",
+          "close": 65.72,
+          "chg_pct": -1.2,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            -0.48,
+            0.29,
+            -2.37,
+            -1.52,
+            -1.2
+          ],
+          "momentum": -8.0
+        }
+      ]
+    },
+    {
+      "sector": "소비재/유통",
+      "avg_chg": -0.57,
+      "stocks": [
+        {
+          "name": "Copart",
+          "ticker": "CPRT",
+          "sector": "소비재/유통",
+          "close": 33.8,
+          "chg_pct": 0.42,
+          "vol_surge": 0.1,
+          "streak": 1,
+          "hist5": [
+            0.92,
+            -0.53,
+            0.38,
+            -1.26,
+            0.42
+          ],
+          "momentum": 3.2
+        },
+        {
+          "name": "PepsiCo",
+          "ticker": "PEP",
+          "sector": "소비재/유통",
+          "close": 139.27,
+          "chg_pct": 0.36,
+          "vol_surge": 0.1,
+          "streak": 1,
+          "hist5": [
+            1.6,
+            -0.42,
+            0.36,
+            -2.16,
+            0.36
+          ],
+          "momentum": 3.1
+        },
+        {
+          "name": "eBay",
+          "ticker": "EBAY",
+          "sector": "소비재/유통",
+          "close": 95.42,
+          "chg_pct": 0.08,
+          "vol_surge": 0.1,
+          "streak": 1,
+          "hist5": [
+            0.24,
+            -1.09,
+            1.43,
+            -3.56,
+            0.08
+          ],
+          "momentum": 2.6
+        },
+        {
+          "name": "Costco",
+          "ticker": "COST",
+          "sector": "소비재/유통",
+          "close": 1053.32,
+          "chg_pct": -0.05,
+          "vol_surge": 0.0,
+          "streak": -2,
+          "hist5": [
+            0.5,
+            0.12,
+            0.36,
+            -0.28,
+            -0.05
+          ],
+          "momentum": -4.1
+        },
+        {
+          "name": "Monster Beverage",
+          "ticker": "MNST",
+          "sector": "소비재/유통",
+          "close": 43.88,
+          "chg_pct": -0.11,
+          "vol_surge": 0.0,
+          "streak": -4,
+          "hist5": [
+            0.27,
+            -0.38,
+            -0.09,
+            -0.86,
+            -0.11
+          ],
+          "momentum": -8.2
+        },
+        {
+          "name": "Keurig Dr Pepper",
+          "ticker": "KDP",
+          "sector": "소비재/유통",
+          "close": 33.04,
+          "chg_pct": -0.15,
+          "vol_surge": 0.1,
+          "streak": -2,
+          "hist5": [
+            0.75,
+            -0.18,
+            0.45,
+            -1.22,
+            -0.15
+          ],
+          "momentum": -3.9
+        },
+        {
+          "name": "Ross Stores",
+          "ticker": "ROST",
+          "sector": "소비재/유통",
+          "close": 195.62,
+          "chg_pct": -0.3,
+          "vol_surge": 0.0,
+          "streak": -2,
+          "hist5": [
+            -1.23,
+            1.56,
+            0.55,
+            -0.83,
+            -0.3
+          ],
+          "momentum": -4.6
+        },
+        {
+          "name": "MercadoLibre",
+          "ticker": "MELI",
+          "sector": "소비재/유통",
+          "close": 1459.84,
+          "chg_pct": -0.35,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.82,
+            -0.93,
+            -1.45,
+            -1.92,
+            -0.35
+          ],
+          "momentum": -8.3
+        },
+        {
+          "name": "Lululemon",
+          "ticker": "LULU",
+          "sector": "소비재/유통",
+          "close": 97.51,
+          "chg_pct": -0.36,
+          "vol_surge": 0.1,
+          "streak": -1,
+          "hist5": [
+            0.74,
+            3.02,
+            -1.31,
+            0.08,
+            -0.36
+          ],
+          "momentum": -2.3
+        },
+        {
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "sector": "소비재/유통",
+          "close": 270.11,
+          "chg_pct": -0.64,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.35,
+            -0.06,
+            -0.02,
+            -0.78,
+            -0.64
+          ],
+          "momentum": -8.9
+        },
+        {
+          "name": "Dollar Tree",
+          "ticker": "DLTR",
+          "sector": "소비재/유통",
+          "close": 148.18,
+          "chg_pct": -0.8,
+          "vol_surge": 0.0,
+          "streak": -3,
+          "hist5": [
+            -0.51,
+            4.26,
+            -1.59,
+            -1.16,
+            -0.8
+          ],
+          "momentum": -7.6
+        },
+        {
+          "name": "Mondelez",
+          "ticker": "MDLZ",
+          "sector": "소비재/유통",
+          "close": 62.61,
+          "chg_pct": -0.89,
+          "vol_surge": 0.0,
+          "streak": -2,
+          "hist5": [
+            0.98,
+            0.67,
+            0.12,
+            -1.91,
+            -0.89
+          ],
+          "momentum": -5.8
+        },
+        {
+          "name": "Booking",
+          "ticker": "BKNG",
+          "sector": "소비재/유통",
+          "close": 145.46,
+          "chg_pct": -0.9,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            1.18,
+            -0.93,
+            -1.58,
+            -1.62,
+            -0.9
+          ],
+          "momentum": -9.4
+        },
+        {
+          "name": "O'Reilly Auto",
+          "ticker": "ORLY",
+          "sector": "소비재/유통",
+          "close": 88.75,
+          "chg_pct": -1.15,
+          "vol_surge": 0.0,
+          "streak": -2,
+          "hist5": [
+            1.15,
+            1.07,
+            0.23,
+            -1.17,
+            -1.15
+          ],
+          "momentum": -6.3
+        },
+        {
+          "name": "Starbucks",
+          "ticker": "SBUX",
+          "sector": "소비재/유통",
+          "close": 105.71,
+          "chg_pct": -1.55,
+          "vol_surge": 0.1,
+          "streak": -3,
+          "hist5": [
+            1.2,
+            1.15,
+            -0.06,
+            -0.42,
+            -1.55
+          ],
+          "momentum": -8.7
+        },
+        {
+          "name": "Airbnb",
+          "ticker": "ABNB",
+          "sector": "소비재/유통",
+          "close": 178.83,
+          "chg_pct": -1.58,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.56,
+            -1.18,
+            -0.18,
+            -0.23,
+            -1.58
+          ],
+          "momentum": -10.8
+        },
+        {
+          "name": "Expedia",
+          "ticker": "EXPE",
+          "sector": "소비재/유통",
+          "close": 225.9,
+          "chg_pct": -1.76,
+          "vol_surge": 0.0,
+          "streak": -4,
+          "hist5": [
+            1.2,
+            -1.07,
+            -0.35,
+            -1.11,
+            -1.76
+          ],
+          "momentum": -11.5
+        }
+      ]
+    },
+    {
+      "sector": "빅테크",
+      "avg_chg": -0.66,
+      "stocks": [
+        {
+          "name": "Alphabet",
+          "ticker": "GOOGL",
+          "sector": "빅테크",
+          "close": 280.88,
+          "chg_pct": -0.41,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            1.21,
+            -0.94,
+            -1.59,
+            -1.23,
+            -0.41
+          ],
+          "momentum": -8.4
+        },
+        {
+          "name": "Apple",
+          "ticker": "AAPL",
+          "sector": "빅테크",
+          "close": 338.51,
+          "chg_pct": -0.43,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.95,
+            -0.55,
+            -0.1,
+            -1.0,
+            -0.43
+          ],
+          "momentum": -8.5
+        },
+        {
+          "name": "Microsoft",
+          "ticker": "MSFT",
+          "sector": "빅테크",
+          "close": 460.03,
+          "chg_pct": -0.46,
+          "vol_surge": 0.1,
+          "streak": -1,
+          "hist5": [
+            1.4,
+            -0.62,
+            -0.41,
+            0.07,
+            -0.46
+          ],
+          "momentum": -2.5
+        },
+        {
+          "name": "IBM",
+          "ticker": "IBM",
+          "sector": "빅테크",
+          "close": 284.26,
+          "chg_pct": -0.47,
+          "vol_surge": 0.1,
+          "streak": -1,
+          "hist5": [
+            1.59,
+            -0.96,
+            0.97,
+            0.38,
+            -0.47
+          ],
+          "momentum": -2.5
+        },
+        {
+          "name": "HPE",
+          "ticker": "HPE",
+          "sector": "빅테크",
+          "close": 49.17,
+          "chg_pct": -0.55,
+          "vol_surge": 0.0,
+          "streak": -1,
+          "hist5": [
+            1.94,
+            -1.96,
+            -1.64,
+            0.69,
+            -0.55
+          ],
+          "momentum": -3.1
+        },
+        {
+          "name": "Meta",
+          "ticker": "META",
+          "sector": "빅테크",
+          "close": 700.64,
+          "chg_pct": -0.64,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.91,
+            -1.06,
+            -0.97,
+            -2.34,
+            -0.64
+          ],
+          "momentum": -8.9
+        },
+        {
+          "name": "Amazon",
+          "ticker": "AMZN",
+          "sector": "빅테크",
+          "close": 270.0,
+          "chg_pct": -0.68,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            0.35,
+            -0.06,
+            -0.02,
+            -0.78,
+            -0.68
+          ],
+          "momentum": -9.0
+        },
+        {
+          "name": "Oracle",
+          "ticker": "ORCL",
+          "sector": "빅테크",
+          "close": 112.25,
+          "chg_pct": -1.04,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            1.88,
+            -1.94,
+            -2.08,
+            -1.6,
+            -1.04
+          ],
+          "momentum": -9.7
+        },
+        {
+          "name": "Super Micro",
+          "ticker": "SMCI",
+          "sector": "빅테크",
+          "close": 25.74,
+          "chg_pct": -1.27,
+          "vol_surge": 0.1,
+          "streak": -4,
+          "hist5": [
+            1.02,
+            -3.43,
+            -1.46,
+            -1.03,
+            -1.27
+          ],
+          "momentum": -10.1
         }
       ]
     },
     {
       "sector": "전기차/에너지",
-      "avg_chg": -1.73,
+      "avg_chg": -1.84,
       "stocks": [
         {
           "name": "Tesla",
           "ticker": "TSLA",
           "sector": "전기차/에너지",
-          "close": 387.54,
-          "chg_pct": 0.86,
-          "vol_surge": 1.1,
-          "streak": 1,
+          "close": 387.48,
+          "chg_pct": -0.02,
+          "vol_surge": 0.2,
+          "streak": -1,
           "hist5": [
-            0.47,
             -0.13,
             -1.95,
             -0.41,
-            0.86
+            0.86,
+            -0.02
           ],
-          "momentum": 8.1
-        },
-        {
-          "name": "Plug Power",
-          "ticker": "PLUG",
-          "sector": "전기차/에너지",
-          "close": 1.06,
-          "chg_pct": -0.93,
-          "vol_surge": 1.2,
-          "streak": -4,
-          "hist5": [
-            1.83,
-            0.0,
-            -2.7,
-            -0.93,
-            -0.93
-          ],
-          "momentum": -5.1
+          "momentum": -1.2
         },
         {
           "name": "First Solar",
           "ticker": "FSLR",
           "sector": "전기차/에너지",
-          "close": 146.54,
-          "chg_pct": -2.05,
-          "vol_surge": 0.7,
-          "streak": -2,
+          "close": 145.41,
+          "chg_pct": -0.77,
+          "vol_surge": 0.1,
+          "streak": -3,
           "hist5": [
-            -1.08,
             -0.62,
             0.13,
             -0.25,
-            -2.05
+            -2.05,
+            -0.77
           ],
-          "momentum": -5.3
+          "momentum": -7.1
         },
         {
           "name": "Enphase",
           "ticker": "ENPH",
           "sector": "전기차/에너지",
-          "close": 21.63,
-          "chg_pct": -2.22,
-          "vol_surge": 1.1,
-          "streak": -2,
+          "close": 21.38,
+          "chg_pct": -1.18,
+          "vol_surge": 0.1,
+          "streak": -3,
           "hist5": [
-            -0.14,
             1.4,
             3.17,
             -1.47,
-            -2.22
+            -2.22,
+            -1.18
           ],
-          "momentum": -4.0
+          "momentum": -8.0
+        },
+        {
+          "name": "Plug Power",
+          "ticker": "PLUG",
+          "sector": "전기차/에너지",
+          "close": 1.03,
+          "chg_pct": -2.36,
+          "vol_surge": 0.1,
+          "streak": -5,
+          "hist5": [
+            0.0,
+            -2.7,
+            -0.93,
+            -0.93,
+            -2.36
+          ],
+          "momentum": -14.3
         },
         {
           "name": "ChargePoint",
           "ticker": "CHPT",
           "sector": "전기차/에너지",
-          "close": 11.98,
-          "chg_pct": -4.31,
-          "vol_surge": 0.8,
-          "streak": -1,
+          "close": 11.4,
+          "chg_pct": -4.88,
+          "vol_surge": 0.1,
+          "streak": -2,
           "hist5": [
-            -0.55,
             0.39,
             -4.16,
             2.45,
-            -4.31
+            -4.31,
+            -4.88
           ],
-          "momentum": -7.4
+          "momentum": -13.4
         }
       ]
     }
